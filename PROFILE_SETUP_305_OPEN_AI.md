@@ -18,26 +18,24 @@ Free Local AI & MIT Open Source • Miami Beach
 
 ---
 
-## 2. YouTube Channel (`305 Open AI` — `@305openai`)
+## 2. New YouTube Channel (`305 Open AI` — `@305openai`)
+> **Important Anti-Spam Rule for Brand-New YouTube Channels:** Do NOT paste 10+ external domains into video descriptions on a day-1 YouTube channel (YouTube's automated spam filter flags brand-new channels with mass outbound links). Put **1 single trusted link** (`https://github.com/Pablodd1/305-open-ai`) + internal `@YouTubeHandles` (`@Cuasarx2`, `@Cedexx-bettercare`, `@MiamiBeachMB`, `@jasmelacosta3420`) during the first 30 days—your GitHub MIT README carries all clickable SEO backlinks to every company domain!
+
 - **Name**: `305 Open AI`
 - **Handle**: `@305openai` (fallback: `@305openlab` or `@305openaimiami`)
 - **Avatar & Banner**: `ready-to-post/brand-assets/`
-- **Channel Description (`914 / 1,000` chars — zero `<` or `>` characters)**:
+- **Channel Description (`642 / 1,000` chars — safe for day-1 channels)**:
 ```text
 305 Open AI — Minimalist AI & MIT Open-Source diagrams from Miami Beach, FL.
 Learn how everyday people (1-click no-code apps) and developers (CLI & self-hosted repos) run free local AI models on their own computer for $0/mo across GitHub, SourceForge, Codeberg, Gitea & xAI open-source tools.
 
-Open-Source MIT Hub: https://github.com/Pablodd1/305-open-ai
+Open-Source MIT Hub & Ecosystem Directory:
+https://github.com/Pablodd1/305-open-ai
 
-Miami Beach AI, 3D & Race Reconnaissance Ecosystem (Jasmel Acosta | @jasmelacosta3420):
-• AI Dynamic Pro: https://www.aidynamic.pro | https://aidynamics.art
-• RacePath3D (3D Race Preview & Recon): https://www.youtube.com/@Cuasarx2 | IG @racepreview | https://apexstridelab.com
-• Building Innovation AI (3D): https://buildingapp.us | https://www.building-innovation.us
-• CEDEXX: https://www.cedexx.net | @Cedexx-bettercare
-• AI Medical Scribers: https://aimedicalscriber.com | https://aiscribers.com
-• MBMB: https://medicalbillingmb.com | @MiamiBeachMB
-• HotelRateIntel: https://hotelrateintel.com
-• 305 Business: https://305business.llc
+Miami Beach AI, 3D & Race Reconnaissance Ecosystem (by Jasmel Acosta | @jasmelacosta3420):
+• 3D Race Preview & Course Recon (RacePath3D): @Cuasarx2 | IG @racepreview & @apexstridelab
+• Healthcare & Operations: @Cedexx-bettercare | @MiamiBeachMB | IG @aiscribers
+• AI & 3D Ventures: IG @aidynamicspro • @building.innovation • @hotelrateintel • @305business
 ```
 
 ---

@@ -657,17 +657,13 @@ Miami 305 AI, 3D & Endurance Ecosystem (by @jasmelacosta):
 
 Everyday users (1-click no-code apps) and developers (CLI & self-hosted MIT repos) can run fast, private AI locally for $0/month using open tools across GitHub, SourceForge, Codeberg, Gitea, Hugging Face, and xAI open-source releases.
 
-📦 Free MIT Open-Source Hub (305 Open AI): https://github.com/Pablodd1/305-open-ai
+📦 Free MIT Open-Source Hub & All Project Links (305 Open AI):
+https://github.com/Pablodd1/305-open-ai
 
-🔗 Miami Beach AI, 3D & Race Reconnaissance Ecosystem (by Jasmel Acosta — @jasmelacosta3420):
-• AI Dynamic Pro / AI Dynamics: https://www.aidynamic.pro | https://aidynamics.art
-• RacePath3D (3D Race Preview & Course Reconnaissance): https://www.youtube.com/@Cuasarx2 | IG @racepreview | https://apexstridelab.com
-• Building Innovation AI (3D): https://buildingapp.us | https://www.building-innovation.us
-• CEDEXX: https://www.cedexx.net | https://www.youtube.com/@Cedexx-bettercare
-• AI Medical Scribers (AIMS): https://aimedicalscriber.com | https://aiscribers.com
-• Miami Beach Medical Billing (MBMB): https://medicalbillingmb.com | https://www.youtube.com/@MiamiBeachMB
-• HotelRateIntel: https://hotelrateintel.com
-• 305 Business: https://305business.llc
+🌴 Miami Beach AI, 3D & Race Reconnaissance Ecosystem (by Jasmel Acosta | @jasmelacosta3420):
+• RacePath3D (3D Race Preview & Course Recon): @Cuasarx2 | IG @racepreview & @apexstridelab
+• Healthcare & Operations AI: @Cedexx-bettercare | @MiamiBeachMB | IG @aiscribers
+• AI Systems, 3D Structural AI & Miami Business: IG @aidynamicspro • @building.innovation • @hotelrateintel • @305business
 
 #OpenSourceAI #LocalAI #MiamiTech #Ollama #GitHub #MITLicense #RacePath3D #RacePreview #AIDynamicPro #305Business
 """
