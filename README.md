@@ -1,7 +1,7 @@
-# 305 Open AI — Free Local Models, MIT Tools & Minimalist Diagram Studio 🌴
+# 305 Open AI Lab — Free-Core Local AI, Verified Open-Source Guide & Minimalist Diagram Studio 🌴
 
-> **Free Core Tools • MIT Licensed • Runs Locally on Your Laptop • Built in Miami Beach (`305`) for Everyday Users & Developers**
-> **Public Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **Web Hub (GitHub Pages):** [https://pablodd1.github.io/305-open-ai/](https://pablodd1.github.io/305-open-ai/) | **YouTube & IG:** `@305openai`
+> **MIT-Licensed Repository • Local-First Guides • Humanized Voice + Mild Latin Bossa Audio • Built in Miami Beach (`305`)**
+> **Public Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **Web Hub (GitHub Pages):** [https://pablodd1.github.io/305-open-ai/](https://pablodd1.github.io/305-open-ai/) | **Instagram:** `@305openai` *(pending optional rename to `@305openailab`)* | **YouTube:** On Hold *(no replacement channel)*
 
 Many teams compare paid cloud subscriptions against running **MIT and Apache-2.0 open-source AI models locally for $0**—privately, offline, and without sending personal or business data to third-party servers.
 
@@ -14,13 +14,15 @@ This open-source repository provides:
 
 ## 🧭 1. Run Free Local AI Today (Everyday Users vs. Developers)
 
-| What You Want to Do | Everyday User (No Coding — 1-Click App) | Developer / Builder (CLI & Self-Hosted) | License |
+| What You Want to Do | Everyday User (No Coding — Desktop App) | Developer / Builder (CLI & Self-Hosted) | Verified License |
 | :--- | :--- | :--- | :--- |
-| **Local AI Chat on Your Laptop** | [**LM Studio**](https://lmstudio.ai) or [**Jan.ai**](https://jan.ai) *(AGPL/Apache)* | [**Ollama**](https://github.com/ollama/ollama) (`ollama run qwen3`) + [**Open WebUI**](https://github.com/open-webui/open-webui) | **MIT** (Ollama) |
-| **Transcribe Meetings, Audio & Video** | **Buzz** (offline desktop speech-to-text) | [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) (`distil-large-v3`) | **MIT** |
+| **Local AI Chat on Your Laptop** | [**LM Studio**](https://lmstudio.ai) *(Proprietary Freeware; internal biz OK)* or [**Jan.ai**](https://github.com/janhq/jan) *(Apache-2.0)* | [**Ollama**](https://github.com/ollama/ollama) (`ollama run qwen3`) + [**Open WebUI**](https://github.com/open-webui/open-webui) *(branding clause >50 users)* | **MIT** (Ollama) / **Apache-2.0** (Jan) |
+| **Transcribe Meetings, Audio & Video** | [**Buzz**](https://github.com/chidiwilliams/buzz) *(MIT desktop speech-to-text)* | [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) (`distil-large-v3`) | **MIT** |
+| **Local Workflows & Automation** | [**n8n**](https://github.com/n8n-io/n8n) *(internal use OK; no hosted workflow SaaS)* | n8n + Ollama + [**AnythingLLM**](https://github.com/Mintplex-Labs/anything-llm) | **SUL** (n8n) / **MIT** (AnythingLLM) |
+| **Visuals, 3D & Video** | [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) *(GPL-3.0)* & [**Blender**](https://www.blender.org) *(GPL)* | [**FLUX.1-schnell**](https://github.com/black-forest-labs/flux) *(Apache-2.0; `dev` is non-commercial)* + FFmpeg | **GPL-3.0** / **Apache-2.0** |
 | **Host Your Own Code & Docs** | [**Codeberg.org**](https://codeberg.org) / [**SourceForge**](https://sourceforge.net) | [**Gitea**](https://github.com/go-gitea/gitea) (self-hosted in 1 binary) | **MIT** (Gitea) |
-| **AI Coding & Agentic Repos** | Desktop AI editors connected to local Ollama | [**xAI Grok Build**](https://github.com/xai-org) / **Origin** & local CLI agents | **Apache 2.0 / MIT** |
-| **Fast Local Search & Web Analytics** | Self-hosted dashboard templates | [**Meilisearch**](https://github.com/meilisearch/meilisearch) & [**Umami**](https://github.com/umami-software/umami) | **MIT** |
+| **AI Coding & Agentic Repos** | Desktop AI editors connected to local Ollama | [**xAI Grok Build**](https://github.com/xai-org/grok-build) & **Grok-1** | **Apache-2.0** |
+| **Fast Local Search & Web Analytics** | Self-hosted dashboard templates | [**Meilisearch**](https://github.com/meilisearch/meilisearch) *(MIT core / BSL-1.1 EE)* & [**Umami**](https://github.com/umami-software/umami) *(MIT)* | **MIT core** / **MIT** |
 
 ---
 
@@ -75,4 +77,4 @@ Created in **Miami Beach, FL (`305`)** by **Jasmel Acosta** ([`@jasmelacosta`](h
 
 Released under the [**MIT License**](./LICENSE) — free for commercial, personal, educational, and local use.
 
-> **Disclaimer:** 305 Open AI is an independent educational community project based in Miami Beach, FL. It is **not affiliated with, sponsored by, or endorsed by** OpenAI, Inc., xAI, Microsoft, GitHub, SourceForge, Codeberg, or any other listed third-party organization. All product names and trademarks belong to their respective owners. Guides are informational only and do not constitute legal, medical, regulatory, or financial compliance advice; always review software licenses and organizational policies before deployment.
+> **Disclaimer:** **305 Open AI Lab** is an independent educational community project based in Miami Beach, FL. It is **not affiliated with, sponsored by, or endorsed by** OpenAI, Inc., xAI, Microsoft, GitHub, SourceForge, Codeberg, or any other listed third-party organization. All product names and trademarks belong to their respective owners. Guides are informational only and do not constitute legal, medical, regulatory, or financial compliance advice; always review software licenses and organizational policies before deployment.

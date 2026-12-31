@@ -42,10 +42,11 @@ def render_avatar(out_path: Path) -> None:
     draw.rounded_rectangle((tx0, 275 * s, tx0 + tw, 338 * s), radius=30 * s, fill=ACCENT_ORANGE)
     _draw_centered_text(draw, w // 2, 285 * s, tag, f_tag, PILL_WHITE)
 
-    # Giant "305" + "OPEN AI"
-    _draw_centered_text(draw, w // 2, 368 * s, "305", _load_font(230 * s, "bold"), TEXT_LIGHT)
-    _draw_centered_text(draw, w // 2, 628 * s, "OPEN AI", _load_font(86 * s, "bold"), ACCENT_GOLD)
-    _draw_centered_text(draw, w // 2, 748 * s, "MIT  •  LOCAL  •  FREE", _load_font(32 * s, "mono"), (180, 174, 164))
+    # Giant "305" + "OPEN AI LAB" (Option 1 Editorial Sand & Obsidian)
+    _draw_centered_text(draw, w // 2, 340 * s, "305", _load_font(232 * s, "bold"), TEXT_LIGHT)
+    draw.rounded_rectangle((310 * s, 602 * s, 770 * s, 610 * s), radius=4 * s, fill=ACCENT_ORANGE)
+    _draw_centered_text(draw, w // 2, 642 * s, "OPEN AI LAB", _load_font(68 * s, "bold"), ACCENT_GOLD)
+    _draw_centered_text(draw, w // 2, 748 * s, "MIT  •  EN  •  ES  •  HT", _load_font(29 * s, "mono"), (188, 182, 172))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").resize((1080, 1080), Image.Resampling.LANCZOS).save(out_path, quality=95)
@@ -58,8 +59,8 @@ def render_youtube_banner(out_path: Path) -> None:
     _paste_shadow_box(img, (290, 385, w - 290, 767), 36, CARD_DARK, blur=24, offset_y=12, shadow_alpha=65)
     draw = ImageDraw.Draw(img)
 
-    _draw_centered_text(draw, w // 2, 430, "MIAMI BEACH  •  MIT OPEN SOURCE  •  FREE LOCAL AI", _load_font(24, "bold"), ACCENT_ORANGE)
-    _draw_centered_text(draw, w // 2, 476, "305 Open AI", _load_font(92, "bold"), TEXT_LIGHT)
+    _draw_centered_text(draw, w // 2, 430, "MIAMI BEACH  •  INDEPENDENT MIT OPEN-SOURCE GUIDE", _load_font(22, "bold"), ACCENT_ORANGE)
+    _draw_centered_text(draw, w // 2, 474, "305 Open AI Lab", _load_font(90, "bold"), TEXT_LIGHT)
 
     hl = "Simple AI Diagrams for Everyday People & Developers  •  Open-Source Local Guides"
     f_sub = _load_font(26, "semibold")
@@ -93,7 +94,9 @@ def stage_ready_to_post() -> None:
     brand_dir = ready / "brand-assets"
     brand_dir.mkdir(parents=True, exist_ok=True)
     render_avatar(brand_dir / "avatar_305_open_ai_1080x1080.png")
+    render_avatar(brand_dir / "avatar_305_open_ai_lab_1080x1080.png")
     render_youtube_banner(brand_dir / "youtube_banner_305_open_ai_2048x1152.png")
+    render_youtube_banner(brand_dir / "banner_305_open_ai_lab_2048x1152.png")
 
     outputs = ROOT / "outputs"
     for pack_dir in sorted(outputs.iterdir()):

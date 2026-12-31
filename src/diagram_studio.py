@@ -16,6 +16,13 @@ import subprocess
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from latin_audio import generate_mild_latin_bossa_wav
+from voiceover import (
+    DEFAULT_PITCH,
+    DEFAULT_RATE,
+    DEFAULT_VOICE,
+    mix_voiceover_with_ducked_music,
+    synthesize_voiceover_segments,
+)
 
 # Palette (Miami Sand + Editorial Charcoal + Sunset Terracotta + Coastal Teal)
 BG_CREAM = (239, 236, 228)
@@ -27,6 +34,7 @@ CARD_INNER = (33, 31, 28)
 CARD_BORDER = (58, 54, 49)
 PILL_WHITE = (252, 250, 245)
 ACCENT_ORANGE = (224, 90, 43)
+INK_ORANGE_AA = (181, 61, 21)  # 5.2:1 WCAG AA contrast on PILL_WHITE
 ACCENT_GOLD = (233, 196, 106)
 ACCENT_TEAL = (110, 198, 202)
 INK_TEAL_DARK = (31, 106, 112)
@@ -38,12 +46,12 @@ REEL_W, REEL_H = 1080, 1920          # 9:16 vertical Reels & YouTube Shorts
 SCALE = 2                            # 2x supersampling for crisp typography & curves
 
 REEL_STAGES: list[tuple[int, bool, float]] = [
-    (0, False, 3.0),  # Hook + trilingual intro
-    (1, False, 4.0),  # Step 1
-    (2, False, 4.0),  # Step 2
-    (3, False, 4.0),  # Step 3
-    (4, False, 4.2),  # Step 4
-    (4, True, 4.3),   # Trilingual Save/Comment CTA
+    (0, False, 4.5),  # Hook + trilingual intro (WCAG/SRT <= 20 CPS)
+    (1, False, 4.5),  # Step 1
+    (2, False, 4.5),  # Step 2
+    (3, False, 4.5),  # Step 3
+    (4, False, 4.5),  # Step 4
+    (4, True, 4.8),   # Trilingual Save/Comment CTA
 ]
 
 
@@ -367,7 +375,7 @@ def render_item_slide(topic: dict, item: dict, slide_idx: int, total_slides: int
         rx0, ry0, rx1, ry1 = 92 * SCALE, 398 * SCALE, w - 92 * SCALE, 474 * SCALE
         draw.rounded_rectangle((rx0, ry0, rx1, ry1), radius=16 * SCALE, fill=PILL_WHITE, outline=(216, 210, 199), width=2 * SCALE)
         if item.get("sub_es"):
-            _draw_centered_text(draw, w // 2, ry0 + 10 * SCALE, item["sub_es"], f_tri, ACCENT_ORANGE)
+            _draw_centered_text(draw, w // 2, ry0 + 10 * SCALE, item["sub_es"], f_tri, INK_ORANGE_AA)
         if item.get("sub_ht"):
             _draw_centered_text(draw, w // 2, ry0 + 40 * SCALE, item["sub_ht"], f_tri, INK_TEAL_DARK)
 
@@ -635,13 +643,18 @@ def _fmt_srt_time(seconds: float) -> str:
     return f"{hrs:02d}:{mins:02d}:{secs:02d},{ms:03d}"
 
 
-def write_trilingual_srt_files(topic: dict, out_dir: Path) -> None:
-    """Write time-synced subtitles_en.srt, subtitles_es.srt, and subtitles_ht.srt for YouTube/Reels."""
+def write_trilingual_srt_files(
+    topic: dict,
+    out_dir: Path,
+    stage_durations: list[float] | None = None,
+) -> None:
+    """Write time-synced subtitles_en.srt, subtitles_es.srt, and subtitles_ht.srt for accessible captions."""
     reel = topic["reel"]
+    durations = stage_durations if stage_durations else [d for _, _, d in REEL_STAGES]
     for lang in ("en", "es", "ht"):
         entries: list[str] = []
         t_cursor = 0.0
-        for idx, (vis, cta, dur_s) in enumerate(REEL_STAGES, start=1):
+        for idx, ((vis, cta, _), dur_s) in enumerate(zip(REEL_STAGES, durations), start=1):
             subs = _current_reel_subs(reel, vis, cta)
             t_end = t_cursor + dur_s
             entries.append(f"{idx}\n{_fmt_srt_time(t_cursor)} --> {_fmt_srt_time(t_end)}\n{subs[lang]}\n")
@@ -649,14 +662,44 @@ def write_trilingual_srt_files(topic: dict, out_dir: Path) -> None:
         (out_dir / f"subtitles_{lang}.srt").write_text("\n".join(entries), encoding="utf-8")
 
 
-def encode_animated_diagram_reel(topic: dict, out_dir: Path, fps: int = 30) -> Path:
-    """Render progressive cross-faded 9:16 diagram explanation video + mild Latin bossa audio."""
+def encode_animated_diagram_reel(
+    topic: dict,
+    out_dir: Path,
+    fps: int = 30,
+    with_voice: bool = True,
+    voice: str = DEFAULT_VOICE,
+    rate: str = DEFAULT_RATE,
+    pitch: str = DEFAULT_PITCH,
+) -> Path:
+    """Render progressive cross-faded 9:16 diagram video + humanized voiceover + ducked Latin bossa."""
     keyframes = [render_reel_keyframe(topic, vis, cta) for vis, cta, _ in REEL_STAGES]
-    total_duration = sum(d for _, _, d in REEL_STAGES)
+    base_durations = [d for _, _, d in REEL_STAGES]
 
-    wav_path = out_dir / f"mild_latin_{topic['slug']}.wav"
-    generate_mild_latin_bossa_wav(wav_path, duration_s=total_duration, bpm=84.0)
-    write_trilingual_srt_files(topic, out_dir)
+    if with_voice:
+        voice_dir = out_dir / "_voice_segments"
+        voice_segs, stage_durations, voice_script = synthesize_voiceover_segments(
+            topic,
+            work_dir=voice_dir,
+            voice=voice,
+            rate=rate,
+            pitch=pitch,
+            fallback_durations=base_durations,
+        )
+        (out_dir / "voice_script_en.txt").write_text("\n".join(voice_script) + "\n", encoding="utf-8")
+    else:
+        voice_segs = []
+        stage_durations = base_durations
+
+    total_duration = sum(stage_durations)
+    music_wav_path = out_dir / f"mild_latin_{topic['slug']}.wav"
+    generate_mild_latin_bossa_wav(music_wav_path, duration_s=total_duration, bpm=84.0)
+    write_trilingual_srt_files(topic, out_dir, stage_durations=stage_durations)
+
+    if with_voice:
+        audio_track_path = out_dir / f"audio_mix_{topic['slug']}.wav"
+        mix_voiceover_with_ducked_music(voice_segs, stage_durations, music_wav_path, audio_track_path)
+    else:
+        audio_track_path = music_wav_path
 
     mp4_path = out_dir / f"reel_{topic['slug']}.mp4"
     cmd = [
@@ -676,7 +719,7 @@ def encode_animated_diagram_reel(topic: dict, out_dir: Path, fps: int = 30) -> P
         "-i",
         "-",
         "-i",
-        str(wav_path),
+        str(audio_track_path),
         "-c:v",
         "libx264",
         "-preset",
@@ -700,7 +743,7 @@ def encode_animated_diagram_reel(topic: dict, out_dir: Path, fps: int = 30) -> P
     fade_frames = int(0.45 * fps)
 
     try:
-        for idx, (_, _, dur_s) in enumerate(REEL_STAGES):
+        for idx, dur_s in enumerate(stage_durations):
             n_frames = int(round(dur_s * fps))
             curr_img = keyframes[idx]
             curr_bytes = curr_img.tobytes()
@@ -795,7 +838,12 @@ https://github.com/Pablodd1/305-open-ai
     (out_dir / "caption_youtube.txt").write_text(yt_caption.strip() + "\n", encoding="utf-8")
 
 
-def build_topic_pack(topic_path: Path, out_dir: Path) -> dict[str, str]:
+def build_topic_pack(
+    topic_path: Path,
+    out_dir: Path,
+    with_voice: bool = True,
+    voice: str = DEFAULT_VOICE,
+) -> dict[str, str]:
     topic = json.loads(topic_path.read_text(encoding="utf-8"))
     carousel_dir = out_dir / "carousel"
     carousel_dir.mkdir(parents=True, exist_ok=True)
@@ -813,22 +861,26 @@ def build_topic_pack(topic_path: Path, out_dir: Path) -> dict[str, str]:
     cta_path = carousel_dir / f"slide_{total_slides:02d}_cta.png"
     render_cta_slide(topic, total_slides).save(cta_path, quality=95)
 
-    mp4_path = encode_animated_diagram_reel(topic, out_dir)
+    mp4_path = encode_animated_diagram_reel(topic, out_dir, with_voice=with_voice, voice=voice)
     write_social_captions(topic, out_dir)
     return {
         "carousel_dir": str(carousel_dir),
         "cover_slide": str(cover_path),
         "reel_mp4": str(mp4_path),
+        "voice_enabled": str(with_voice),
+        "voice_name": voice if with_voice else "none",
         "trilingual_caption": str(out_dir / "caption_trilingual_305.txt"),
     }
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Render 3:4 trilingual carousels & 9:16 Latin-chill diagram reels.")
+    parser = argparse.ArgumentParser(description="Render 3:4 trilingual carousels & 9:16 voiced Latin-chill diagram reels.")
     parser.add_argument("--topic", type=Path, required=True, help="Path to topic JSON file.")
     parser.add_argument("--out", type=Path, required=True, help="Output folder for rendered assets.")
+    parser.add_argument("--no-voice", action="store_true", help="Render pure instrumental mild Latin bossa audio.")
+    parser.add_argument("--voice", default=DEFAULT_VOICE, help="Neural voice name for edge-tts narration.")
     args = parser.parse_args()
-    summary = build_topic_pack(args.topic, args.out)
+    summary = build_topic_pack(args.topic, args.out, with_voice=not args.no_voice, voice=args.voice)
     print(json.dumps(summary, indent=2))
 
 

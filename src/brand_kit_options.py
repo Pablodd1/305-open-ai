@@ -95,10 +95,10 @@ def render_logo_01(out_path: Path) -> None:
     _draw_centered_text(draw, w // 2, 273 * s, tag, f_tag, WARM_WHITE)
 
     # Clean geometric 3-bar accent beside numeral
-    _draw_centered_text(draw, w // 2, 344 * s, "305", _load_font(236 * s, "bold"), WARM_WHITE)
-    draw.rounded_rectangle((330 * s, 608 * s, 750 * s, 616 * s), radius=4 * s, fill=TERRACOTTA)
-    _draw_centered_text(draw, w // 2, 642 * s, "OPEN AI", _load_font(82 * s, "bold"), GOLD)
-    _draw_centered_text(draw, w // 2, 756 * s, "MIT  •  EN  •  ES  •  HT", _load_font(30 * s, "mono"), (188, 182, 172))
+    _draw_centered_text(draw, w // 2, 340 * s, "305", _load_font(232 * s, "bold"), WARM_WHITE)
+    draw.rounded_rectangle((310 * s, 602 * s, 770 * s, 610 * s), radius=4 * s, fill=TERRACOTTA)
+    _draw_centered_text(draw, w // 2, 642 * s, "OPEN AI LAB", _load_font(68 * s, "bold"), GOLD)
+    _draw_centered_text(draw, w // 2, 748 * s, "MIT  •  EN  •  ES  •  HT", _load_font(29 * s, "mono"), (188, 182, 172))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").resize((1080, 1080), Image.Resampling.LANCZOS).save(out_path, quality=95)
@@ -179,7 +179,7 @@ def render_banner_01(out_path: Path) -> None:
     draw = ImageDraw.Draw(img)
 
     _draw_centered_text(draw, w // 2, 418, "MIAMI BEACH  •  INDEPENDENT MIT OPEN-SOURCE GUIDE", _load_font(22, "bold"), TERRACOTTA)
-    _draw_centered_text(draw, w // 2, 462, "305 Open AI", _load_font(90, "bold"), WARM_WHITE)
+    _draw_centered_text(draw, w // 2, 462, "305 Open AI Lab", _load_font(90, "bold"), WARM_WHITE)
 
     hl = "Simple Local AI Diagrams for Everyday People & Developers  •  EN • ES • Kreyòl"
     f_sub = _load_font(25, "semibold")

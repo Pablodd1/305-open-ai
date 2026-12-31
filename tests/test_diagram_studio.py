@@ -229,6 +229,17 @@ class TestDiagramStudio(unittest.TestCase):
                 log = subprocess.run(["git", "--git-dir", str(bare), "rev-parse", "refs/heads/main"], capture_output=True, text=True)
                 self.assertEqual(log.returncode, 0, f"Branch main not pushed to {bare}")
 
+    def test_voiceover_script_builder_and_no_risk_words(self) -> None:
+        from voiceover import _default_stage_script
+
+        for tf in self.topic_files:
+            topic = json.loads(tf.read_text(encoding="utf-8"))
+            lines = _default_stage_script(topic)
+            self.assertGreaterEqual(len(lines), 6, f"{tf.name} expected >= 6 voiced stages")
+            joined = " ".join(lines)
+            for bad in ("HIPAA", "zero leak", "100% private", "ChatGPT", "Elon", "Musk"):
+                self.assertNotIn(bad.lower(), joined.lower(), f"Risky word {bad} in voice script for {tf.name}")
+
     def test_no_compromising_phrases_in_public_content(self) -> None:
         forbidden = re.compile(
             r"\bHIPAA\b|zero\s+leak|data\s+leak|cloud\s+leak|100%\s*(private|offline|free|yours|logged)"
