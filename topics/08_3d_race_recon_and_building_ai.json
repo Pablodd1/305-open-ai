@@ -1,0 +1,195 @@
+{
+  "slug": "3d-race-recon-and-building-ai",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "3D",
+  "cover": {
+    "kicker": "OPEN 3D, GIS & SPATIAL AI • MIAMI 305",
+    "title_line_1": "4 Open 3D & Recon Pipelines",
+    "subtitle_line_1": "turn GPS, elevation & CAD into",
+    "subtitle_highlight": "3D race & building intelligence",
+    "trilingual_tag": "ES: 4 flujos abiertos de 3D y reconocimiento  •  HT: 4 zouti 3D ak rekonesans kous ouvè",
+    "bars": [
+      { "rank": 1, "label": "Open DEM", "short": "DM", "score": 40 },
+      { "rank": 2, "label": "RacePath3D", "short": "RP", "score": 62 },
+      { "rank": 3, "label": "Build 3D AI", "short": "BI", "score": 82 },
+      { "rank": 4, "label": "4K Flyover", "short": "4K", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
+    "hook_title": "How Open 3D Maps Races & Buildings",
+    "hook_highlight": "RacePath3D • Structural AI • Open GIS",
+    "card_title": "Spatial 3D Reconnaissance Pipeline",
+    "card_badge": "Endurance Athletes • Structural Engineers • Devs",
+    "hook_subs": {
+      "en": "How we turn raw GPS & CAD into 3D race & building previews.",
+      "es": "Cómo convertimos GPS y CAD en vistas 3D de carreras y edificios.",
+      "ht": "Kijan nou fè GPS ak plan CAD tounen videyo 3D kous ak bilding."
+    },
+    "steps": [
+      {
+        "step": "01",
+        "name": "Open Elevation & GPX Data",
+        "detail": "Pull public USGS / Copernicus terrain & route GPX",
+        "tag": "Open GIS",
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. Load open elevation terrain + official GPX course data.",
+          "es": "1. Carga terreno abierto y rutas GPX oficiales del evento.",
+          "ht": "1. Chaje done elevasyon ouvè ak tras GPX ofisyèl kous la."
+        }
+      },
+      {
+        "step": "02",
+        "name": "3D Mesh & Grade Analysis",
+        "detail": "Compute climbs, bridge grades & pacing zones in Python",
+        "tag": "RacePath3D",
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "2. RacePath3D maps every climb, turn & bridge grade in 3D.",
+          "es": "2. RacePath3D modela cada subida, curva y puente en 3D.",
+          "ht": "2. RacePath3D montre chak mòn, viraj ak pon an 3D klè."
+        }
+      },
+      {
+        "step": "03",
+        "name": "3D Building & Structural AI",
+        "detail": "Inspect facades, roofs & floor plans with local vision AI",
+        "tag": "Building AI",
+        "color": "#E9C46A",
+        "subs": {
+          "en": "3. Building Innovation AI inspects 3D structural models fast.",
+          "es": "3. Building Innovation AI analiza modelos 3D de edificios.",
+          "ht": "3. Building Innovation AI enspekte modèl 3D bilding yo vit."
+        }
+      },
+      {
+        "step": "04",
+        "name": "Automated 3D Video Export",
+        "detail": "Render camera flythroughs + HUD telemetry via FFmpeg",
+        "tag": "4K Recon",
+        "color": "#E05A2B",
+        "subs": {
+          "en": "4. Export crisp 3D flythroughs with elevation HUDs locally.",
+          "es": "4. Exporta recorridos 3D con telemetría en tu propia PC.",
+          "ht": "4. Ekspòte videyo 3D ak done elevasyon sou pwòp PC w."
+        }
+      }
+    ],
+    "cta_subs": {
+      "en": "Save this pipeline & comment \"3D\" for our open-source links.",
+      "es": "Guarda esto y comenta \"3D\" para los enlaces abiertos.",
+      "ht": "Anrejistre sa epi kòmante \"3D\" pou lyen kòd ouvè yo."
+    },
+    "everyday_cmd": "Watch live 3D: @racepreview • @apexstridelab • @building.innovation",
+    "dev_cmd": "Stack: Python + Open DEM + Blender + FFmpeg (Open)",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"3D\""
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "RP",
+      "name": "RacePath3D Course Recon",
+      "badge": "3D Race Preview • Marathons & Triathlons",
+      "subtitle": "Know every hill, bridge, aid station, and wind exposure in 3D before race morning.",
+      "sub_es": "ES: Conoce cada subida, puente y estación de hidratación en 3D antes del día de la carrera.",
+      "sub_ht": "HT: Wè chak mòn, pon ak estasyon dlo an 3D anvan maten maraton oswa triyatlon an.",
+      "window_status": "3D terrain + pacing telemetry active",
+      "pipeline": ["course GPX", "open DEM", "3D terrain", "grade HUD", "flythrough", "race plan"],
+      "active_index": 3,
+      "center_headline": "Preview the Course Before Toe-ing the Line",
+      "center_metrics": [
+        { "label": "Channel", "value": "@racepreview" },
+        { "label": "YouTube", "value": "@Cuasarx2" },
+        { "label": "Lab", "value": "ApexStride" }
+      ],
+      "cursors": [
+        { "label": "Runners", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Triathletes", "color": "#5B9BD5", "pos": "top_right" },
+        { "label": "RacePath3D", "color": "#E05A2B", "pos": "bottom_right" },
+        { "label": "Open GIS", "color": "#E9C46A", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Follow: @racepreview • @apexstridelab • @miamiendurancetesting",
+      "dev_path": "Data: Open GPX + USGS DEM + Python elevation smoothing"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "BI",
+      "name": "Building Innovation 3D AI",
+      "badge": "3D Structural & Property AI • Miami Built",
+      "subtitle": "Pair 3D architectural visualization with local AI checklists for faster project reviews.",
+      "sub_es": "ES: Combina visualización 3D de edificios con IA local para revisiones estructurales rápidas.",
+      "sub_ht": "HT: Mete vizyalizasyon bilding 3D ansanm ak IA lokal pou enspeksyon pwojè pi rapid.",
+      "window_status": "3D structural viewer + AI report",
+      "pipeline": ["site scan", "3D model", "vision AI", "flag items", "3D report", "client share"],
+      "active_index": 4,
+      "center_headline": "3D Structural Clarity for Modern Buildings",
+      "center_metrics": [
+        { "label": "Platform", "value": "buildingapp.us" },
+        { "label": "Instagram", "value": "@building" },
+        { "label": "Region", "value": "Miami 305" }
+      ],
+      "cursors": [
+        { "label": "Architects", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Owners", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "3D Models", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Local AI", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Explore: buildingapp.us & @building.innovation",
+      "dev_path": "Stack: Three.js / Blender + Python + Local Vision LLM"
+    },
+    {
+      "rank": 3,
+      "icon_letters": "OS",
+      "name": "Open GIS + FFmpeg Telemetry",
+      "badge": "100% Open Tooling • Zero Proprietary Lock-In",
+      "subtitle": "Combine open elevation datasets, Blender camera paths, and FFmpeg overlays on any PC.",
+      "sub_es": "ES: Une datos abiertos de elevación, cámaras en Blender y overlays FFmpeg en tu PC.",
+      "sub_ht": "HT: Konekte done elevasyon ouvè, kamera Blender ak videyo FFmpeg sou pwòp PC w.",
+      "window_status": "reproducible 3D render pipeline",
+      "pipeline": ["open DEM", "Python math", "Blender 3D", "HUD overlay", "FFmpeg 60fps", "share 3D"],
+      "active_index": 4,
+      "center_headline": "Open-Source Spatial Video Engine",
+      "center_metrics": [
+        { "label": "Cost", "value": "$0.00" },
+        { "label": "Frame Rate", "value": "60 FPS" },
+        { "label": "License", "value": "Open Stack" }
+      ],
+      "cursors": [
+        { "label": "Devs", "color": "#E05A2B", "pos": "top_left" },
+        { "label": "GIS Pros", "color": "#7BAE7F", "pos": "top_right" },
+        { "label": "Creators", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Miami 305", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Watch finished 3D recon on YT @Cuasarx2 & IG @racepreview",
+      "dev_path": "GitHub Hub: github.com/Pablodd1/305-open-ai"
+    }
+  ],
+  "captions": {
+    "en": {
+      "hook": "How Open-Source 3D & Local AI Power Marathon Course Recon & Structural Previews.",
+      "body": "Using open elevation data, Python, Blender 3D, and FFmpeg, our Miami Beach ecosystem builds 3D marathon & triathlon course reconnaissance (@racepreview / RacePath3D / YT @Cuasarx2 / @apexstridelab) and 3D building intelligence (@building.innovation).",
+      "cta": "Save this 3D stack & comment \"3D\" for the open-source tools (bio @305openai).",
+      "hashtags": ["#RacePath3D", "#RacePreview", "#RaceReconnaissance", "#OpenSourceAI", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "Cómo el 3D abierto y la IA local crean recorridos de maratón y vistas de edificios.",
+      "body": "Con datos abiertos de elevación, Python, Blender 3D y FFmpeg, creamos reconocimiento 3D de carreras (@racepreview / RacePath3D / YT @Cuasarx2 / @apexstridelab) e inteligencia estructural 3D (@building.innovation) desde Miami Beach.",
+      "cta": "Guarda este flujo y comenta \"3D\" para las herramientas abiertas (bio @305openai).",
+      "hashtags": ["#RacePath3D", "#RacePreview", "#Diseno3D", "#TecnologiaMiami", "#MiamiBeach"]
+    },
+    "ht": {
+      "hook": "Kijan 3D kòd ouvè ak IA lokal kreye videyo kous maraton ak bilding 3D.",
+      "body": "Avèk done elevasyon ouvè, Python, Blender 3D ak FFmpeg, ekip Miami Beach nou an bati rekonesans kous 3D (@racepreview / RacePath3D / YT @Cuasarx2 / @apexstridelab) ak enspeksyon bilding 3D (@building.innovation).",
+      "cta": "Anrejistre gid sa a epi kòmante \"3D\" pou zouti kòd ouvè yo (bio @305openai).",
+      "hashtags": ["#RacePath3D", "#RacePreview", "#Teknoloji", "#Kreyol", "#MiamiBeach"]
+    }
+  },
+  "cta_slide": {
+    "title": "See Every Course & Structure in 3D",
+    "highlight": "EN • ESPAÑOL • KREYÒL — RacePath3D & Building AI",
+    "subtitle": "Built in Miami Beach combining open-source 3D pipelines with real-world testing.",
+    "keyword": "3D",
+    "ventures_line": "@racepreview (RacePath3D) • @apexstridelab • @miamiendurancetesting • @building.innovation • @aidynamicspro • @cedexx • @aiscribers • @305business"
+  }
+}

@@ -1,7 +1,7 @@
 # 305 Open AI — Free Local Models, MIT Tools & Minimalist Diagram Studio 🌴
 
 > **100% Free • MIT Licensed • Runs Locally on Your Laptop • Built in Miami Beach (`305`) for Everyday Users & Developers**
-> **Official Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **YouTube & IG:** `@305openai`
+> **Official Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **Web Hub (GitHub Pages):** [https://pablodd1.github.io/305-open-ai/](https://pablodd1.github.io/305-open-ai/) | **YouTube & IG:** `@305openai`
 
 Most people still pay $100–$300/month for cloud AI subscriptions without realizing they can run powerful **MIT and Apache-2.0 open-source AI models locally for $0**—privately, offline, and without sending personal or business data to third-party servers.
 
@@ -51,6 +51,8 @@ python src/diagram_studio.py --topic topics/01_free_local_ai_stack.json --out ou
 - `outputs/<slug>/caption_trilingual_305.txt` — Unified Miami `EN + ES + KREYÒL` caption (plus `caption_01_english.txt`, `caption_02_espanol.txt`, `caption_03_kreyol.txt`, and `caption_youtube.txt`, each obeying 2026's 5-hashtag classification cap).
 - `outputs/<slug>/subtitles_en.srt`, `subtitles_es.srt`, `subtitles_ht.srt` — Time-synced closed-caption tracks for YouTube Multi-Language Subtitles.
 - See [`TRILINGUAL_MIAMI_STRATEGY.md`](./TRILINGUAL_MIAMI_STRATEGY.md) for the full Miami `EN / ES / HT` retention & hashtag research study.
+- See [`POSTING_CALENDAR_30_DAYS.md`](./POSTING_CALENDAR_30_DAYS.md) for the 30-day anti-ban rollout across all **10 trilingual topic packs (`topics/01_*.json` – `topics/10_*.json`)**.
+- Mirror to GitHub, Codeberg, SourceForge & self-hosted Gitea with [`scripts/mirror_sync.ps1`](./scripts/mirror_sync.ps1) (`.\scripts\mirror_sync.ps1 -DryRun`).
 
 ---
 

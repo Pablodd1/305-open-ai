@@ -1,0 +1,195 @@
+{
+  "slug": "free-local-image-and-video-ai",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "VISUAL",
+  "cover": {
+    "kicker": "OPEN CREATIVE STACK • $0/MO LOCAL STUDIO",
+    "title_line_1": "4 Free Local Visual AI Tools",
+    "subtitle_line_1": "generate images, diagrams & 3D",
+    "subtitle_highlight": "videos on your own PC for $0/mo",
+    "trilingual_tag": "ES: 4 herramientas gratis de imagen y video  •  HT: 4 zouti imaj ak videyo IA gratis",
+    "bars": [
+      { "rank": 1, "label": "Flux Open", "short": "FX", "score": 42 },
+      { "rank": 2, "label": "ComfyUI", "short": "CF", "score": 61 },
+      { "rank": 3, "label": "Blender 3D", "short": "BL", "score": 81 },
+      { "rank": 4, "label": "FFmpeg", "short": "FF", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
+    "hook_title": "Create Studio Visuals Locally for $0",
+    "hook_highlight": "No Watermarks • No Monthly Credits",
+    "card_title": "Open-Source Visual & 3D Pipeline",
+    "card_badge": "Creators • Marketers • 3D Builders",
+    "hook_subs": {
+      "en": "Stop burning monthly credits: 4 free local visual & 3D tools.",
+      "es": "Deja de pagar créditos: 4 apps locales gratis de imagen y 3D.",
+      "ht": "Sispann peye kredi: 4 zouti imaj ak videyo 3D gratis lakay ou."
+    },
+    "steps": [
+      {
+        "step": "01",
+        "name": "Flux.1 Schnell (Apache 2.0)",
+        "detail": "Fast commercial-safe local image generation",
+        "tag": "Open Weights",
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. Flux.1 Schnell (Apache 2.0): fast local images, $0 credits.",
+          "es": "1. Flux.1 Schnell (Apache 2.0): imágenes locales rápidas gratis.",
+          "ht": "1. Flux.1 Schnell (Apache 2.0): kreye bèl imaj lokal gratis."
+        }
+      },
+      {
+        "step": "02",
+        "name": "ComfyUI Node Studio",
+        "detail": "Visual drag-and-drop workflows for repeatable art",
+        "tag": "Node Graph",
+        "color": "#E07A5F",
+        "subs": {
+          "en": "2. ComfyUI: reusable visual node pipelines on your GPU.",
+          "es": "2. ComfyUI: flujos visuales reutilizables en tu propia PC.",
+          "ht": "2. ComfyUI: bati modèl vizyèl ou ka reitilize sou òdinatè w."
+        }
+      },
+      {
+        "step": "03",
+        "name": "Blender Open 3D",
+        "detail": "Free 3D modeling, camera flythroughs & renders",
+        "tag": "3D Engine",
+        "color": "#E9C46A",
+        "subs": {
+          "en": "3. Blender 3D: build architectural & race flythroughs free.",
+          "es": "3. Blender 3D: recorridos 3D de edificios y rutas gratis.",
+          "ht": "3. Blender 3D: kreye videyo 3D pou bilding ak kous gratis."
+        }
+      },
+      {
+        "step": "04",
+        "name": "FFmpeg + Python Studio",
+        "detail": "Automate 9:16 reels, subtitles & audio in seconds",
+        "tag": "Auto Video",
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "4. FFmpeg + Python: batch-render crisp 9:16 reels locally.",
+          "es": "4. FFmpeg + Python: renderiza reels 9:16 en lote gratis.",
+          "ht": "4. FFmpeg + Python: pwodui reels 9:16 otomatikman gratis."
+        }
+      }
+    ],
+    "cta_subs": {
+      "en": "Save this stack & comment \"VISUAL\" for our free MIT studio.",
+      "es": "Guarda esto y comenta \"VISUAL\" para el estudio MIT gratis.",
+      "ht": "Anrejistre sa epi kòmante \"VISUAL\" pou estidyo MIT gratis la."
+    },
+    "everyday_cmd": "Everyday: ComfyUI Desktop + Blender 1-click installers",
+    "dev_cmd": "Dev: python src/diagram_studio.py --topic ... (MIT)",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"VISUAL\""
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "FX",
+      "name": "Flux.1 Schnell + ComfyUI",
+      "badge": "Apache 2.0 Weights • Local Node Studio • $0",
+      "subtitle": "Generate crisp product visuals, brand mockups, and thumbnails with zero per-image fees.",
+      "sub_es": "ES: Genera imágenes de marca y miniaturas localmente con cero pagos por créditos.",
+      "sub_ht": "HT: Kreye bèl imaj ak afich pou biznis ou lakay ou san peye okenn kredi.",
+      "window_status": "local diffusion pipeline • commercial-safe",
+      "pipeline": ["prompt", "Flux Schnell", "upscale", "brand style", "batch save", "$0 credits"],
+      "active_index": 3,
+      "center_headline": "Unlimited Local Visual Generation",
+      "center_metrics": [
+        { "label": "Flux License", "value": "Apache 2.0" },
+        { "label": "Per-Image Fee", "value": "$0.00" },
+        { "label": "Watermarks", "value": "None" }
+      ],
+      "cursors": [
+        { "label": "Designers", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Creators", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Node Flow", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Local GPU", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Install ComfyUI Desktop -> load Flux template",
+      "dev_path": "API: Run headless ComfyUI workflow JSON via Python"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "BL",
+      "name": "Blender 3D + Python",
+      "badge": "Free Open-Source 3D • Cinema-Grade Renders",
+      "subtitle": "Build 3D structural previews, product turntables, and terrain flythroughs with scripts.",
+      "sub_es": "ES: Crea vistas 3D de edificios, productos y recorridos de terreno sin licencias caras.",
+      "sub_ht": "HT: Bati modèl 3D pou bilding, pwodui ak wout kous san peye lisans chè.",
+      "window_status": "3D scene + camera path ready",
+      "pipeline": ["3D model", "lighting", "camera rail", "Python script", "render PNG", "MP4 reel"],
+      "active_index": 4,
+      "center_headline": "Programmable 3D Studio for $0/Year",
+      "center_metrics": [
+        { "label": "Annual Cost", "value": "$0.00" },
+        { "label": "Automation", "value": "Python API" },
+        { "label": "3D Output", "value": "4K Ready" }
+      ],
+      "cursors": [
+        { "label": "3D Builders", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "RacePath3D", "color": "#5B9BD5", "pos": "top_right" },
+        { "label": "Buildings", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Open Source", "color": "#E05A2B", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Download: blender.org (Mac / Windows / Linux)",
+      "dev_path": "CLI: blender -b scene.blend -P render_flythrough.py"
+    },
+    {
+      "rank": 3,
+      "icon_letters": "FF",
+      "name": "FFmpeg + Pillow MIT Studio",
+      "badge": "MIT Template Included • Batch Carousels & Reels",
+      "subtitle": "Turn JSON blueprints into 3:4 carousels, 9:16 videos, and SRT captions automatically.",
+      "sub_es": "ES: Convierte plantillas JSON en carruseles 3:4, reels 9:16 y subtítulos automáticamente.",
+      "sub_ht": "HT: Transfòme fichye JSON an karousèl 3:4, videyo 9:16 ak soutit otomatikman.",
+      "window_status": "batch encoder active • 1080p H.264",
+      "pipeline": ["topic JSON", "Pillow 2x", "bossa audio", "FFmpeg H264", "SRT tracks", "ready pack"],
+      "active_index": 3,
+      "center_headline": "This Entire Video Was Rendered With MIT Code",
+      "center_metrics": [
+        { "label": "Repo License", "value": "MIT Open" },
+        { "label": "Audio Rights", "value": "100% Yours" },
+        { "label": "Render Cost", "value": "$0.00" }
+      ],
+      "cursors": [
+        { "label": "Agencies", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Developers", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Batch Scale", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "305 Open AI", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Clone our MIT repo & edit 1 JSON file to render",
+      "dev_path": "GitHub: github.com/Pablodd1/305-open-ai"
+    }
+  ],
+  "captions": {
+    "en": {
+      "hook": "4 Free Local Visual & 3D AI Tools — Zero Monthly Credits, Zero Watermarks.",
+      "body": "Build studio images, 3D building & race flythroughs, and automated 9:16 reels right on your own PC using Flux.1 Schnell (Apache 2.0), ComfyUI, Blender 3D, and our MIT FFmpeg + Pillow diagram studio from Miami Beach.",
+      "cta": "Save this stack & comment \"VISUAL\" for our free MIT repo (bio @305openai).",
+      "hashtags": ["#OpenSourceAI", "#ComfyUI", "#Blender3D", "#MiamiTech", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "4 herramientas locales gratis de imagen, video y 3D — sin créditos mensuales ni marcas de agua.",
+      "body": "Crea imágenes, recorridos 3D de edificios y maratones, y reels 9:16 en tu propia PC con Flux.1 Schnell (Apache 2.0), ComfyUI, Blender 3D y nuestro estudio MIT con FFmpeg desde Miami Beach.",
+      "cta": "Guarda esta guía y comenta \"VISUAL\" para el repo MIT (bio @305openai).",
+      "hashtags": ["#InteligenciaArtificial", "#Diseno3D", "#CodigoAbierto", "#TecnologiaMiami", "#MiamiBeach"]
+    },
+    "ht": {
+      "hook": "4 zouti imaj, videyo ak 3D lokal gratis — san kredi chak mwa epi san mak dlo.",
+      "body": "Kreye imaj, videyo 3D pou bilding ak kous, ak reels 9:16 sou pwòp PC w ak Flux.1 Schnell (Apache 2.0), ComfyUI, Blender 3D ak estidyo MIT FFmpeg nou an depi Miami Beach.",
+      "cta": "Anrejistre gid sa a epi kòmante \"VISUAL\" pou kòd MIT a (bio @305openai).",
+      "hashtags": ["#Teknoloji", "#Kreyate", "#BiznisMiami", "#Kreyol", "#MiamiBeach"]
+    }
+  },
+  "cta_slide": {
+    "title": "Own Your Visual & 3D Pipeline",
+    "highlight": "EN • ESPAÑOL • KREYÒL — Open Visual Studio",
+    "subtitle": "Clone our MIT diagram & video generator on GitHub and start rendering locally today.",
+    "keyword": "VISUAL",
+    "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"
+  }
+}

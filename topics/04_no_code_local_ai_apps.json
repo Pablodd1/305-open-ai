@@ -1,0 +1,196 @@
+{
+  "slug": "no-code-local-ai-apps",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "NOCODE",
+  "cover": {
+    "kicker": "ZERO CODING NEEDED • 1-CLICK OFFLINE AI",
+    "title_line_1": "5 No-Code Local AI Apps",
+    "subtitle_line_1": "install in 60 seconds on any",
+    "subtitle_highlight": "Mac or Windows laptop for $0/mo",
+    "trilingual_tag": "ES: 5 apps de IA local sin programar  •  HT: 5 aplikasyon IA gratis san kòd",
+    "bars": [
+      { "rank": 1, "label": "Jan.ai", "short": "JN", "score": 38 },
+      { "rank": 2, "label": "LM Studio", "short": "LM", "score": 54 },
+      { "rank": 3, "label": "Buzz Voice", "short": "BZ", "score": 70 },
+      { "rank": 4, "label": "AnythingLLM", "short": "AL", "score": 85 },
+      { "rank": 5, "label": "Open WebUI", "short": "OW", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
+    "hook_title": "Run Private AI With Zero Coding",
+    "hook_highlight": "1-Click Desktop Apps • $0/Month",
+    "card_title": "Everyday Offline AI Starter Stack",
+    "card_badge": "Mac & Windows Installers • No Terminal Required",
+    "hook_subs": {
+      "en": "No coding needed: 4 free 1-click AI apps that run offline.",
+      "es": "Sin programar: 4 apps de IA gratis de 1 clic sin internet.",
+      "ht": "San kòd: 4 aplikasyon IA gratis 1 klik ki mache san entènèt."
+    },
+    "steps": [
+      {
+        "step": "01",
+        "name": "Jan.ai & LM Studio",
+        "detail": "1-click private ChatGPT on Windows or Mac",
+        "tag": "Private Chat",
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. Jan.ai & LM Studio: click once to chat with offline AI.",
+          "es": "1. Jan.ai y LM Studio: un clic para tu ChatGPT sin internet.",
+          "ht": "1. Jan.ai ak LM Studio: 1 klik pou ChatGPT prive san entènèt."
+        }
+      },
+      {
+        "step": "02",
+        "name": "Buzz Desktop (MIT)",
+        "detail": "Drag & drop audio or video for instant transcripts",
+        "tag": "Voice Notes",
+        "color": "#E07A5F",
+        "subs": {
+          "en": "2. Buzz Desktop: drag audio/video for free offline transcripts.",
+          "es": "2. Buzz Desktop: arrastra audios para transcribir sin internet.",
+          "ht": "2. Buzz Desktop: mete odyo oswa videyo pou tèks gratis."
+        }
+      },
+      {
+        "step": "03",
+        "name": "AnythingLLM (MIT)",
+        "detail": "Drop PDFs, invoices & leases for instant Q&A",
+        "tag": "PDF Brain",
+        "color": "#E9C46A",
+        "subs": {
+          "en": "3. AnythingLLM: drop PDFs & contracts for instant answers.",
+          "es": "3. AnythingLLM: sube PDFs y contratos para respuestas rápidas.",
+          "ht": "3. AnythingLLM: mete PDF ak kontra pou jwenn repons touswit."
+        }
+      },
+      {
+        "step": "04",
+        "name": "Open WebUI Workspace",
+        "detail": "Browser chat + team prompts connected to Ollama",
+        "tag": "Team Ready",
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "4. Open WebUI: clean browser workspace powered by Ollama.",
+          "es": "4. Open WebUI: interfaz limpia conectada a tu Ollama local.",
+          "ht": "4. Open WebUI: bèl espas travay ki konekte ak Ollama lokal."
+        }
+      }
+    ],
+    "cta_subs": {
+      "en": "Save this guide & comment \"NOCODE\" for all 1-click links.",
+      "es": "Guarda esto y comenta \"NOCODE\" para los enlaces de 1 clic.",
+      "ht": "Anrejistre sa epi kòmante \"NOCODE\" pou tout lyen 1 klik yo."
+    },
+    "everyday_cmd": "Everyday: Download installer -> pick Qwen 3 -> chat offline",
+    "dev_cmd": "Upgrade later: ollama serve + Open WebUI local API",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"NOCODE\""
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "JN",
+      "name": "Jan.ai + LM Studio",
+      "badge": "1-Click Desktop Apps • Mac & Windows • $0/mo",
+      "subtitle": "Install in 60 seconds, pick an open model like Qwen 3 or Llama, and chat 100% offline.",
+      "sub_es": "ES: Instala en 60 segundos, elige Qwen 3 o Llama y chatea sin internet ni suscripciones.",
+      "sub_ht": "HT: Enstale an 60 segonn, chwazi Qwen 3 oswa Llama epi pale ak IA san entènèt.",
+      "window_status": "offline desktop chat • zero account needed",
+      "pipeline": ["download", "install app", "pick Qwen3", "turn off Wi-Fi", "private chat", "$0/mo"],
+      "active_index": 4,
+      "center_headline": "1-Click Offline AI for Everyday Laptops",
+      "center_metrics": [
+        { "label": "Setup Time", "value": "60 Secs" },
+        { "label": "Coding Needed", "value": "Zero" },
+        { "label": "Monthly Fee", "value": "$0.00" }
+      ],
+      "cursors": [
+        { "label": "Students", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Small Biz", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Offline", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Zero Cloud", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Download Jan.ai or LM Studio -> click Download Model",
+      "dev_path": "Bonus: Enable local OpenAI-compatible server on port 1234"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "AL",
+      "name": "AnythingLLM Desktop",
+      "badge": "MIT License • Drag-and-Drop Private PDF Brain",
+      "subtitle": "Drop contracts, class notes, and receipts into a folder and ask questions offline.",
+      "sub_es": "ES: Arrastra contratos, apuntes y recibos para hacer preguntas sin subir datos a la nube.",
+      "sub_ht": "HT: Mete kontra, nòt lekòl ak resi nan yon dosye epi poze kesyon san entènèt.",
+      "window_status": "local document workspace • MIT open source",
+      "pipeline": ["drop PDFs", "local index", "ask question", "cited page", "export note", "100% private"],
+      "active_index": 3,
+      "center_headline": "Chat With Your Files Without Cloud Leaks",
+      "center_metrics": [
+        { "label": "License", "value": "MIT Open" },
+        { "label": "Data Upload", "value": "None" },
+        { "label": "File Types", "value": "PDF/DOCX" }
+      ],
+      "cursors": [
+        { "label": "Everyday", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Founders", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Cited Pages", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "MIT Code", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Install AnythingLLM Desktop -> drag files in",
+      "dev_path": "Connect: Point directly to local Ollama or LM Studio"
+    },
+    {
+      "rank": 3,
+      "icon_letters": "BZ",
+      "name": "Buzz Desktop Transcriber",
+      "badge": "MIT License • Powered by Whisper • Offline",
+      "subtitle": "Convert voice memos, interviews, and Zoom recordings into clean text and SRT captions.",
+      "sub_es": "ES: Convierte notas de voz, entrevistas y grabaciones en texto y subtítulos SRT gratis.",
+      "sub_ht": "HT: Transfòme nòt vokal, entèvyou ak anrejistreman an tèks ak soutit SRT gratis.",
+      "window_status": "offline speech-to-text • EN / ES / HT ready",
+      "pipeline": ["drop MP3/MP4", "pick model", "local CPU", "EN/ES/HT", "export TXT", "export SRT"],
+      "active_index": 3,
+      "center_headline": "Free Offline Transcription & Captions",
+      "center_metrics": [
+        { "label": "License", "value": "MIT Free" },
+        { "label": "Languages", "value": "99+ Langs" },
+        { "label": "Per-Min Cost", "value": "$0.00" }
+      ],
+      "cursors": [
+        { "label": "Creators", "color": "#D48C9A", "pos": "top_left" },
+        { "label": "Teams", "color": "#7BAE7F", "pos": "top_right" },
+        { "label": "Offline", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "SRT Export", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Drag any MP3/MP4 into Buzz -> Export TXT/SRT",
+      "dev_path": "Source: github.com/chidiwilliams/buzz (MIT)"
+    }
+  ],
+  "captions": {
+    "en": {
+      "hook": "5 Free Local AI Apps Anyone Can Use — Zero Coding, $0/Month, 100% Offline.",
+      "body": "You don't need to be a programmer to own private AI. Download Jan.ai or LM Studio for 1-click offline chat, AnythingLLM (MIT) to search your PDFs, and Buzz (MIT) to transcribe audio & video locally in Miami Beach.",
+      "cta": "Save this list & comment \"NOCODE\" for every 1-click link (bio @305openai).",
+      "hashtags": ["#NoCodeAI", "#LocalLLM", "#MiamiTech", "#FreeAITools", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "5 apps de IA local gratis que cualquiera puede usar — sin programar y sin internet.",
+      "body": "No necesitas saber código para tener tu propia IA privada. Usa Jan.ai o LM Studio para chatear offline, AnythingLLM (MIT) para leer tus PDFs y Buzz (MIT) para transcribir audios gratis desde Miami Beach.",
+      "cta": "Guarda esta lista y comenta \"NOCODE\" para los enlaces (bio @305openai).",
+      "hashtags": ["#InteligenciaArtificial", "#SinCodigo", "#NegociosMiami", "#HerramientasGratis", "#MiamiBeach"]
+    },
+    "ht": {
+      "hook": "5 aplikasyon IA lokal gratis nenpòt moun ka itilize — san kòd epi san entènèt.",
+      "body": "Ou pa bezwen konn pwograme pou gen pwòp IA prive w. Telechaje Jan.ai oswa LM Studio pou chat offline, AnythingLLM (MIT) pou PDF ou yo, ak Buzz (MIT) pou transkri odyo gratis nan Miami Beach.",
+      "cta": "Anrejistre lis sa a epi kòmante \"NOCODE\" pou lyen yo (bio @305openai).",
+      "hashtags": ["#Teknoloji", "#BiznisMiami", "#IA", "#Kreyol", "#MiamiBeach"]
+    }
+  },
+  "cta_slide": {
+    "title": "Zero Code. 100% Private AI.",
+    "highlight": "EN • ESPAÑOL • KREYÒL — Everyday 305 Starter Kit",
+    "subtitle": "Built in Miami Beach so everyday people and developers both win with open-source AI.",
+    "keyword": "NOCODE",
+    "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"
+  }
+}

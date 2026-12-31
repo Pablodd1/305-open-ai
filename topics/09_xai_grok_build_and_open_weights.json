@@ -1,0 +1,195 @@
+{
+  "slug": "xai-grok-build-and-open-weights",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "GROK",
+  "cover": {
+    "kicker": "XAI & OPEN-WEIGHT ECOSYSTEM • APACHE 2.0",
+    "title_line_1": "4 Open-Weight AI Releases",
+    "subtitle_line_1": "from xAI Grok Build & Origin to",
+    "subtitle_highlight": "local Qwen 3 & Llama on your PC",
+    "trilingual_tag": "ES: Ecosistema abierto xAI y pesos locales  •  HT: Kòd ouvè xAI ak modèl IA gratis",
+    "bars": [
+      { "rank": 1, "label": "Grok-1 MoE", "short": "G1", "score": 44 },
+      { "rank": 2, "label": "Grok Build", "short": "GB", "score": 64 },
+      { "rank": 3, "label": "Qwen/Llama", "short": "QL", "score": 82 },
+      { "rank": 4, "label": "Origin Git", "short": "OR", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
+    "hook_title": "xAI Open Source & Free Local Weights",
+    "hook_highlight": "Apache 2.0 • Auditable • Zero Lock-In",
+    "card_title": "Open-Weight & Agentic Coding Map",
+    "card_badge": "xAI Grok Build • Hugging Face • Local Ollama",
+    "hook_subs": {
+      "en": "Inside xAI's open-source push & the best free local AI weights.",
+      "es": "El ecosistema abierto de xAI y los mejores modelos locales gratis.",
+      "ht": "Dekouvri kòd ouvè xAI yo ak pi bon modèl IA lokal gratis yo."
+    },
+    "steps": [
+      {
+        "step": "01",
+        "name": "Grok-1 Open Weights",
+        "detail": "314B Mixture-of-Experts released under Apache 2.0",
+        "tag": "Apache 2.0",
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. Grok-1: 314B open MoE weights released under Apache 2.0.",
+          "es": "1. Grok-1: pesos abiertos de 314B bajo licencia Apache 2.0.",
+          "ht": "1. Grok-1: modèl ouvè 314B ki pibliye anba lisans Apache 2.0."
+        }
+      },
+      {
+        "step": "02",
+        "name": "xAI Grok Build CLI",
+        "detail": "Auditable open-source Rust coding agent (Apache 2.0)",
+        "tag": "Rust Agent",
+        "color": "#E05A2B",
+        "subs": {
+          "en": "2. Grok Build: open-source Rust coding agent you can audit.",
+          "es": "2. Grok Build: agente de código en Rust abierto y auditable.",
+          "ht": "2. Grok Build: ajan pwogramasyon Rust ouvè ou ka verifye."
+        }
+      },
+      {
+        "step": "03",
+        "name": "Laptop-Sized Open Weights",
+        "detail": "Qwen 3 & Llama 4-8B run smoothly on everyday laptops",
+        "tag": "Laptop Ready",
+        "color": "#E9C46A",
+        "subs": {
+          "en": "3. Qwen 3 & Llama: fast open weights that fit on your laptop.",
+          "es": "3. Qwen 3 y Llama: modelos abiertos que corren en tu laptop.",
+          "ht": "3. Qwen 3 ak Llama: modèl ouvè rapid ki mache sou laptop ou."
+        }
+      },
+      {
+        "step": "04",
+        "name": "Origin & Multi-Hub Mirrors",
+        "detail": "Ship across GitHub, Codeberg, SourceForge & Gitea MIT",
+        "tag": "Agent Git",
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "4. Mirror across GitHub, Codeberg, SourceForge & Origin Git.",
+          "es": "4. Publica en GitHub, Codeberg, SourceForge y Origin Git.",
+          "ht": "4. Pataje sou GitHub, Codeberg, SourceForge ak Origin Git."
+        }
+      }
+    ],
+    "cta_subs": {
+      "en": "Save this map & comment \"GROK\" for the open-weights directory.",
+      "es": "Guarda esto y comenta \"GROK\" para el directorio abierto.",
+      "ht": "Anrejistre sa epi kòmante \"GROK\" pou lis modèl ouvè yo."
+    },
+    "everyday_cmd": "Everyday: Browse Grokipedia & HuggingFace free model cards",
+    "dev_cmd": "Dev: github.com/xai-org  |  ollama run qwen3:8b",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"GROK\""
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "GB",
+      "name": "xAI Grok Build & Grok-1",
+      "badge": "Apache 2.0 • Open Weights & Rust Agent CLI",
+      "subtitle": "Inspect real production agent architecture and open MoE weights without black-box lock-in.",
+      "sub_es": "ES: Audita agentes reales en Rust y pesos abiertos MoE bajo licencia Apache 2.0.",
+      "sub_ht": "HT: Gade epi verifye kòd ajan Rust ak modèl ouvè xAI anba lisans Apache 2.0.",
+      "window_status": "xai-org apache 2.0 repositories",
+      "pipeline": ["clone repo", "audit Rust", "local tests", "custom tools", "open weights", "ship safe"],
+      "active_index": 3,
+      "center_headline": "Auditable Open-Source Agent Engineering",
+      "center_metrics": [
+        { "label": "License", "value": "Apache 2.0" },
+        { "label": "Grok-1", "value": "314B MoE" },
+        { "label": "Transparency", "value": "Full Code" }
+      ],
+      "cursors": [
+        { "label": "Rust Devs", "color": "#E05A2B", "pos": "top_left" },
+        { "label": "AI Builders", "color": "#7BAE7F", "pos": "top_right" },
+        { "label": "Grokipedia", "color": "#5B9BD5", "pos": "bottom_right" },
+        { "label": "Open Weights", "color": "#E9C46A", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Explore: Grokipedia & Hugging Face xai-org releases",
+      "dev_path": "GitHub: github.com/xai-org"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "QL",
+      "name": "Qwen 3 & Llama on Your Laptop",
+      "badge": "Free Open Weights • 4B to 32B Local Models",
+      "subtitle": "While 314B models need clusters, 8B open weights run fast on normal 16GB laptops today.",
+      "sub_es": "ES: Los modelos abiertos de 8B corren rápido en laptops normales de 16GB sin internet.",
+      "sub_ht": "HT: Modèl ouvè 8B yo mache rapid sou yon laptop nòmal 16GB san okenn entènèt.",
+      "window_status": "quantized GGUF weights • 16GB RAM ready",
+      "pipeline": ["HuggingFace", "pick 8B GGUF", "Ollama / Jan", "trilingual", "fast tokens", "$0/mo"],
+      "active_index": 4,
+      "center_headline": "Frontier Quality That Fits on a Laptop",
+      "center_metrics": [
+        { "label": "RAM Needed", "value": "8-16 GB" },
+        { "label": "Languages", "value": "EN/ES/HT" },
+        { "label": "Cost", "value": "$0.00" }
+      ],
+      "cursors": [
+        { "label": "Everyday", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Developers", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "GGUF Fast", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Offline", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Search Qwen 3 inside LM Studio or Jan.ai",
+      "dev_path": "CLI: ollama run qwen3:8b"
+    },
+    {
+      "rank": 3,
+      "icon_letters": "OR",
+      "name": "Origin & Multi-Hub Strategy",
+      "badge": "Agent-Era Git • Mirror Everywhere",
+      "subtitle": "Pair next-gen agentic Git workflows with timeless MIT mirrors on Codeberg & SourceForge.",
+      "sub_es": "ES: Combina flujos Git para agentes con espejos MIT en Codeberg, SourceForge y Gitea.",
+      "sub_ht": "HT: Melanje nouvo zouti Git pou ajan IA ak kopi MIT sou Codeberg, SourceForge ak Gitea.",
+      "window_status": "4-hub mirror strategy active",
+      "pipeline": ["local git", "MIT license", "GitHub", "Codeberg", "SourceForge", "Gitea VPS"],
+      "active_index": 4,
+      "center_headline": "Never Depend on One Code Host Again",
+      "center_metrics": [
+        { "label": "Mirrors", "value": "4 Hubs" },
+        { "label": "Sync Time", "value": "1 Command" },
+        { "label": "License", "value": "MIT Pure" }
+      ],
+      "cursors": [
+        { "label": "Teams", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Founders", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Zero Risk", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Open Web", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Browse: SourceForge & Hugging Face for 1-click releases",
+      "dev_path": "Script: ./scripts/mirror_sync.ps1 in our MIT repo"
+    }
+  ],
+  "captions": {
+    "en": {
+      "hook": "xAI Grok Build, Grok-1 & Free Local Weights — How to Actually Run Open AI Today.",
+      "body": "You can audit xAI's Apache-2.0 Grok Build & Grok-1 releases on GitHub, run fast Qwen 3 & Llama 8B weights right on a 16GB laptop via Ollama/Jan.ai, and mirror your MIT code across GitHub, Codeberg, SourceForge & Gitea.",
+      "cta": "Save this map & comment \"GROK\" for the open-weights directory (bio @305openai).",
+      "hashtags": ["#OpenSourceAI", "#xAI", "#LocalLLM", "#MiamiTech", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "xAI Grok Build, Grok-1 y modelos abiertos gratis — cómo correr IA libre hoy en tu laptop.",
+      "body": "Audita los repos Apache-2.0 de xAI (Grok Build y Grok-1), corre Qwen 3 y Llama en una laptop de 16GB con Ollama o Jan.ai, y respalda tu código MIT en GitHub, Codeberg, SourceForge y Gitea desde Miami Beach.",
+      "cta": "Guarda este mapa y comenta \"GROK\" para el directorio abierto (bio @305openai).",
+      "hashtags": ["#InteligenciaArtificial", "#CodigoAbierto", "#TecnologiaMiami", "#Programadores", "#MiamiBeach"]
+    },
+    "ht": {
+      "hook": "xAI Grok Build, Grok-1 ak modèl ouvè gratis — kijan pou kouri IA lib sou laptop ou jodi a.",
+      "body": "Verifye kòd Apache-2.0 xAI yo (Grok Build ak Grok-1), kouri Qwen 3 ak Llama sou yon laptop 16GB ak Ollama oswa Jan.ai, epi sove kòd MIT ou sou GitHub, Codeberg, SourceForge ak Gitea.",
+      "cta": "Anrejistre kat sa a epi kòmante \"GROK\" pou lis modèl ouvè yo (bio @305openai).",
+      "hashtags": ["#Teknoloji", "#Devlope", "#BiznisMiami", "#Kreyol", "#MiamiBeach"]
+    }
+  },
+  "cta_slide": {
+    "title": "Audit Open Weights. Own Your Stack.",
+    "highlight": "EN • ESPAÑOL • KREYÒL — Open Weights Directory",
+    "subtitle": "Miami Beach open-source intelligence connecting xAI, Hugging Face, and local MIT stacks.",
+    "keyword": "GROK",
+    "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"
+  }
+}

@@ -1,0 +1,38 @@
+# 305 Open AI
+
+> Free, MIT-licensed local AI directory, open-source repository guide, and trilingual (English, Español, Kreyòl Ayisyen) diagram studio built in Miami Beach, FL (`305`) for everyday non-technical people and developers.
+
+- **Canonical Web Hub:** https://pablodd1.github.io/305-open-ai/
+- **GitHub Repository (MIT License, $0):** https://github.com/Pablodd1/305-open-ai
+- **Social Handle:** `@305openai` (Instagram & YouTube)
+- **Location:** Miami Beach, Florida, USA (`305`)
+- **Founder:** Jasmel Acosta (`@jasmelacosta` / YouTube `@jasmelacosta3420`)
+- **Pricing:** $0 (100% free MIT-licensed open-source scripts, templates, and guides)
+
+## Core Topics Covered
+1. **Free Local AI Models ($0/month):** Jan.ai, LM Studio, AnythingLLM, Buzz Desktop (everyday 1-click no-code apps) and Ollama, Faster-Whisper, ComfyUI, Flux.1 Schnell, n8n, Meilisearch, Umami (developer/self-hosted stacks).
+2. **GitHub & Independent Open-Source Alternatives:** SourceForge (founded 1999), Codeberg (non-profit Forgejo), Gitea (MIT self-hosted Git), Hugging Face (open model weights), and xAI / Elon Musk open-source releases (Grok-1 314B Apache 2.0, Grok Build Rust CLI Apache 2.0, Origin agent-era Git, Grokipedia).
+3. **305 Trilingual Format (`EN • ES • HT`):** One unified minimalist visual diagram video/carousel with synced English, Spanish, and Haitian Creole subtitle bars, 4 captions per pack obeying Instagram's 5-hashtag cap, and `.srt` tracks (`subtitles_en.srt`, `subtitles_es.srt`, `subtitles_ht.srt`).
+
+## 10 Included Topic Blueprints
+- `01_free_local_ai_stack` (`LOCAL`) — 6 Free Local AI Tools
+- `02_github_alternatives_and_xai` (`HUBS`) — 5 Open-Source Hubs Beyond GitHub
+- `03_local_ai_for_miami_businesses` (`MIAMI`) — 5 Real Local AI Builds for Miami
+- `04_no_code_local_ai_apps` (`NOCODE`) — 5 No-Code Local AI Apps
+- `05_free_local_image_and_video_ai` (`VISUAL`) — 4 Free Local Visual & 3D AI Tools
+- `06_local_ai_workflows_n8n_and_ollama` (`AUTO`) — 4 Local AI Automation Tools (n8n + Ollama)
+- `07_private_healthcare_and_billing_ai` (`CLINIC`) — 4 Privacy-First Local AI Tools for Clinics & Billing
+- `08_3d_race_recon_and_building_ai` (`3D`) — 4 Open 3D, GIS & Race Reconnaissance Pipelines
+- `09_xai_grok_build_and_open_weights` (`GROK`) — xAI Grok Build, Grok-1 & Laptop Open Weights
+- `10_miami_hospitality_and_smb_ai_stack` (`305`) — 4 Local AI Stacks for Miami Hotels & 305 SMBs
+
+## Miami Beach Venture Ecosystem (9 Connected Entities)
+- **AI Dynamic Pro / AI Dynamics:** https://www.aidynamic.pro | https://aidynamics.art | IG `@aidynamicspro`
+- **RacePath3D (3D Race Preview & Course Reconnaissance):** IG `@racepreview` | YouTube `@Cuasarx2` | https://apexstridelab.com | IG `@apexstridelab` & `@miamiendurancetesting`
+- **Building Innovation AI (3D Structural & Property AI):** https://buildingapp.us | https://www.building-innovation.us | IG `@building.innovation`
+- **CEDEXX:** https://www.cedexx.net | IG `@cedexx` | YouTube `@Cedexx-bettercare`
+- **AI Medical Scribers (AIMS):** https://aimedicalscriber.com | https://aiscribers.com | IG `@aiscribers`
+- **Miami Beach Medical Billing (MBMB):** https://medicalbillingmb.com | IG `@medicalbillingmiami` | YouTube `@MiamiBeachMB`
+- **HotelRateIntel:** https://hotelrateintel.com | IG `@hotelrateintel`
+- **305 Business:** https://305business.llc | IG `@305business`
+- **Founder Jasmel Acosta:** IG `@jasmelacosta` | YouTube `@jasmelacosta3420`

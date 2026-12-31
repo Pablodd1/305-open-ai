@@ -1,0 +1,195 @@
+{
+  "slug": "local-ai-workflows-n8n-and-ollama",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "AUTO",
+  "cover": {
+    "kicker": "SELF-HOSTED AUTOMATION • $0 PER TASK",
+    "title_line_1": "4 Local AI Automation Tools",
+    "subtitle_line_1": "replace $300/mo Zapier & cloud",
+    "subtitle_highlight": "bills with your own private stack",
+    "trilingual_tag": "ES: Automatiza gratis con n8n + Ollama  •  HT: Otomatize biznis ou gratis ak n8n + Ollama",
+    "bars": [
+      { "rank": 1, "label": "Ollama API", "short": "OL", "score": 40 },
+      { "rank": 2, "label": "n8n Flows", "short": "N8", "score": 60 },
+      { "rank": 3, "label": "Meilisearch", "short": "MS", "score": 80 },
+      { "rank": 4, "label": "Umami MIT", "short": "UM", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
+    "hook_title": "Automate Your Business Locally for $0",
+    "hook_highlight": "Zero Per-Task Fees • Full Data Control",
+    "card_title": "24/7 Local AI Automation Blueprint",
+    "card_badge": "Visual Flows + MIT Search & Analytics",
+    "hook_subs": {
+      "en": "Replace $300/mo automation bills with 4 free self-hosted tools.",
+      "es": "Reemplaza pagos de $300/mes con 4 herramientas locales gratis.",
+      "ht": "Ranplase bòdwo $300/mwa ak 4 zouti otomatizasyon gratis lakay ou."
+    },
+    "steps": [
+      {
+        "step": "01",
+        "name": "Ollama Local Brain (MIT)",
+        "detail": "Unlimited local AI calls for drafting, sorting & JSON",
+        "tag": "$0 Tokens",
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. Ollama (MIT): unlimited local AI calls with $0 token bills.",
+          "es": "1. Ollama (MIT): llamadas de IA ilimitadas sin pagar tokens.",
+          "ht": "1. Ollama (MIT): apèl IA san limit san peye okenn token."
+        }
+      },
+      {
+        "step": "02",
+        "name": "n8n Visual Workflows",
+        "detail": "Connect email, WhatsApp, sheets & webhooks locally",
+        "tag": "Visual Flow",
+        "color": "#E07A5F",
+        "subs": {
+          "en": "2. n8n: drag-and-drop workflows for email, CRM & webhooks.",
+          "es": "2. n8n: flujos visuales para correo, CRM y webhooks gratis.",
+          "ht": "2. n8n: konekte imèl, CRM ak webhook sou pwòp sèvè w."
+        }
+      },
+      {
+        "step": "03",
+        "name": "Meilisearch (MIT)",
+        "detail": "Sub-50ms typo-tolerant search across all company data",
+        "tag": "Instant Index",
+        "color": "#E9C46A",
+        "subs": {
+          "en": "3. Meilisearch (MIT): instant search over invoices & catalogs.",
+          "es": "3. Meilisearch (MIT): búsqueda en milisegundos en tus datos.",
+          "ht": "3. Meilisearch (MIT): rechèch rapid nan tout fichye biznis ou."
+        }
+      },
+      {
+        "step": "04",
+        "name": "Umami Analytics (MIT)",
+        "detail": "Privacy-first website metrics with zero cookie banners",
+        "tag": "Clean Data",
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "4. Umami (MIT): clean privacy-first site analytics you own.",
+          "es": "4. Umami (MIT): analítica web privada y ligera bajo MIT.",
+          "ht": "4. Umami (MIT): estatistik sit wèb prive ki rete nan men w."
+        }
+      }
+    ],
+    "cta_subs": {
+      "en": "Save this blueprint & comment \"AUTO\" for the Docker stack.",
+      "es": "Guarda esto y comenta \"AUTO\" para el stack de Docker.",
+      "ht": "Anrejistre sa epi kòmante \"AUTO\" pou pake Docker gratis la."
+    },
+    "everyday_cmd": "Everyday: Drag nodes in n8n browser UI -> test 1 click",
+    "dev_cmd": "Dev: docker compose up ollama n8n meilisearch umami",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"AUTO\""
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "N8",
+      "name": "n8n + Ollama Local Agents",
+      "badge": "Self-Hosted Visual Flows • Unlimited Runs",
+      "subtitle": "Triage leads, summarize emails, and update spreadsheets 24/7 with zero per-task pricing.",
+      "sub_es": "ES: Clasifica leads, resume correos y actualiza hojas 24/7 sin pagar por tarea ejecutada.",
+      "sub_ht": "HT: Triye kliyan, rezime imèl epi mete tablo ajou 24/7 san peye pou chak aksyon.",
+      "window_status": "local webhook -> ollama -> CRM active",
+      "pipeline": ["new lead", "n8n trigger", "Ollama Qwen3", "EN/ES/HT", "CRM update", "notify team"],
+      "active_index": 2,
+      "center_headline": "Unlimited AI Workflows Without Per-Task Bills",
+      "center_metrics": [
+        { "label": "Task Limit", "value": "Unlimited" },
+        { "label": "LLM Cost", "value": "$0.00" },
+        { "label": "Hosting", "value": "Local / VPS" }
+      ],
+      "cursors": [
+        { "label": "Ops Teams", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Agencies", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Webhooks", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Zero Lock-In", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Visual Builder: Connect Gmail, Sheets & local Ollama nodes",
+      "dev_path": "CLI: npx n8n  |  docker run n8nio/n8n"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "MS",
+      "name": "Meilisearch Local Engine",
+      "badge": "MIT License • Rust Speed • <50ms Queries",
+      "subtitle": "Add typo-tolerant instant search to your internal docs, inventory, or customer portal.",
+      "sub_es": "ES: Búsqueda instantánea tolerante a errores para tus documentos, inventario o portal.",
+      "sub_ht": "HT: Rechèch ultra-rapid pou dokiman, envantè oswa pòtay kliyan biznis ou.",
+      "window_status": "rust search engine • MIT open source",
+      "pipeline": ["JSON docs", "auto index", "user query", "typo fix", "<50ms hit", "AI context"],
+      "active_index": 4,
+      "center_headline": "Sub-50ms Search Powered by MIT Rust",
+      "center_metrics": [
+        { "label": "Latency", "value": "<50 ms" },
+        { "label": "License", "value": "MIT Open" },
+        { "label": "Language", "value": "Rust" }
+      ],
+      "cursors": [
+        { "label": "E-Commerce", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Developers", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Fast RAG", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "MIT Code", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Use: Built-in web preview to search thousands of records",
+      "dev_path": "Docker: docker run -p 7700:7700 getmeili/meilisearch"
+    },
+    {
+      "rank": 3,
+      "icon_letters": "UM",
+      "name": "Umami Privacy Analytics",
+      "badge": "MIT License • Zero Cookies • Lightweight",
+      "subtitle": "Track real visitors, campaigns, and conversions without Google tracking bloat.",
+      "sub_es": "ES: Mide visitas, campañas y conversiones reales sin cookies invasivas ni rastreo.",
+      "sub_ht": "HT: Swiv vizitè ak konvèsyon sou sit wèb ou san cookie anmèdan epi 100% prive.",
+      "window_status": "2KB script • GDPR & privacy ready",
+      "pipeline": ["2KB tag", "page visit", "source UTM", "live board", "zero cookie", "own SQL"],
+      "active_index": 3,
+      "center_headline": "Own Your Traffic & Campaign Metrics",
+      "center_metrics": [
+        { "label": "Script Size", "value": "2 KB" },
+        { "label": "License", "value": "MIT Free" },
+        { "label": "Cookies", "value": "Zero" }
+      ],
+      "cursors": [
+        { "label": "Founders", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Marketers", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Fast SEO", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Self-Host", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "1-Line Setup: Paste 1 tiny script tag on your website",
+      "dev_path": "GitHub: github.com/umami-software/umami (MIT)"
+    }
+  ],
+  "captions": {
+    "en": {
+      "hook": "4 Free Self-Hosted AI Automation Tools That Replace $300/mo in SaaS Bills.",
+      "body": "Combine Ollama (MIT) for $0 local AI calls, n8n for visual workflows, Meilisearch (MIT) for instant document search, and Umami (MIT) for privacy-first analytics. Built for Miami Beach founders & developers who want full control.",
+      "cta": "Save this blueprint & comment \"AUTO\" for the starter stack (bio @305openai).",
+      "hashtags": ["#AIAutomation", "#n8n", "#OpenSourceAI", "#MiamiTech", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "4 herramientas locales de automatización IA que reemplazan $300/mes en suscripciones.",
+      "body": "Combina Ollama (MIT) para IA local sin costo por tokens, n8n para flujos visuales, Meilisearch (MIT) para búsqueda instantánea y Umami (MIT) para analítica privada desde Miami Beach.",
+      "cta": "Guarda esta guía y comenta \"AUTO\" para el stack inicial (bio @305openai).",
+      "hashtags": ["#Automatizacion", "#InteligenciaArtificial", "#NegociosMiami", "#CodigoAbierto", "#MiamiBeach"]
+    },
+    "ht": {
+      "hook": "4 zouti otomatizasyon IA lokal gratis ki ranplase $300/mwa abònman.",
+      "body": "Mete Ollama (MIT) ansanm ak n8n pou aksyon otomatik, Meilisearch (MIT) pou rechèch rapid, ak Umami (MIT) pou estatistik prive sou pwòp sèvè w depi Miami Beach.",
+      "cta": "Anrejistre gid sa a epi kòmante \"AUTO\" pou pake demaraj la (bio @305openai).",
+      "hashtags": ["#Otomatizasyon", "#Teknoloji", "#BiznisMiami", "#Kreyol", "#MiamiBeach"]
+    }
+  },
+  "cta_slide": {
+    "title": "Automate 24/7. Pay $0 Per Task.",
+    "highlight": "EN • ESPAÑOL • KREYÒL — Self-Hosted 305 Stack",
+    "subtitle": "From solo Miami businesses to engineering teams — own your workflows with MIT tools.",
+    "keyword": "AUTO",
+    "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"
+  }
+}

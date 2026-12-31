@@ -1,0 +1,195 @@
+{
+  "slug": "private-healthcare-and-billing-ai",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "CLINIC",
+  "cover": {
+    "kicker": "PRIVACY-FIRST LOCAL AI • ZERO CLOUD LEAKS",
+    "title_line_1": "4 Local AI Tools for Clinics",
+    "subtitle_line_1": "keep audio, notes & billing SOPs",
+    "subtitle_highlight": "100% on-premise with MIT code",
+    "trilingual_tag": "ES: IA privada para clínicas y facturación  •  HT: IA prive pou klinik ak faktirasyon medikal",
+    "bars": [
+      { "rank": 1, "label": "Whisper MIT", "short": "WH", "score": 42 },
+      { "rank": 2, "label": "Local LLM", "short": "LM", "score": 62 },
+      { "rank": 3, "label": "SOP Search", "short": "SP", "score": 81 },
+      { "rank": 4, "label": "Gitea Audit", "short": "GT", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
+    "hook_title": "Privacy-First AI for Clinics & Billing",
+    "hook_highlight": "Runs On-Premise • Zero Cloud Uploads",
+    "card_title": "Local-First Clinical Ops Architecture",
+    "card_badge": "HIPAA-Conscious Design • MIT Open Components",
+    "hook_subs": {
+      "en": "Why clinics & billing teams run AI locally instead of public clouds.",
+      "es": "Por qué clínicas y facturación usan IA local y no nubes públicas.",
+      "ht": "Poukisa klinik ak biwo faktirasyon kouri IA lokalman an sekirite."
+    },
+    "steps": [
+      {
+        "step": "01",
+        "name": "Offline Voice Capture",
+        "detail": "Faster-Whisper (MIT) transcribes inside your office PC",
+        "tag": "Local Audio",
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. Faster-Whisper (MIT): voice-to-text stays inside your PC.",
+          "es": "1. Faster-Whisper (MIT): voz a texto sin salir de tu oficina.",
+          "ht": "1. Faster-Whisper (MIT): vwa an tèks rete anndan biwo w."
+        }
+      },
+      {
+        "step": "02",
+        "name": "Structured SOAP Drafts",
+        "detail": "Local Ollama models format clean clinician review drafts",
+        "tag": "Human Review",
+        "color": "#E07A5F",
+        "subs": {
+          "en": "2. Local Ollama formats drafts for clinician sign-off.",
+          "es": "2. Ollama local organiza borradores para revisión médica.",
+          "ht": "2. Ollama lokal prepare bouyon klè pou doktè a verifye."
+        }
+      },
+      {
+        "step": "03",
+        "name": "Payer Policy & Denial Search",
+        "detail": "Meilisearch indexes public payer rules & billing SOPs",
+        "tag": "RCM Speed",
+        "color": "#E9C46A",
+        "subs": {
+          "en": "3. Meilisearch finds payer rules & denial checklists in ms.",
+          "es": "3. Meilisearch busca reglas de seguros y apelaciones al instante.",
+          "ht": "3. Meilisearch jwenn règ asirans ak lis verifikasyon touswit."
+        }
+      },
+      {
+        "step": "04",
+        "name": "Auditable Local SOPs",
+        "detail": "Self-hosted Gitea (MIT) versions every clinic template",
+        "tag": "Audit Trail",
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "4. Gitea (MIT): version-control every clinic SOP locally.",
+          "es": "4. Gitea (MIT): historial auditable de cada protocolo local.",
+          "ht": "4. Gitea (MIT): kenbe tras ak vèsyon tout pwotokòl klinik la."
+        }
+      }
+    ],
+    "cta_subs": {
+      "en": "Save this blueprint & comment \"CLINIC\" for the MIT links.",
+      "es": "Guarda esto y comenta \"CLINIC\" para los enlaces MIT.",
+      "ht": "Anrejistre sa epi kòmante \"CLINIC\" pou lyen MIT yo."
+    },
+    "everyday_cmd": "Clinics: Explore @aiscribers, @cedexx & @medicalbillingmiami",
+    "dev_cmd": "Local Stack: faster-whisper + ollama + meilisearch (MIT)",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"CLINIC\""
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "SC",
+      "name": "Ambient Clinical Scribe Flow",
+      "badge": "MIT Audio + Local LLM • Human-in-the-Loop",
+      "subtitle": "Keep voice transcription on-premise so doctors spend time with patients, not keyboards.",
+      "sub_es": "ES: Transcripción local para que el médico dedique más tiempo al paciente y menos al teclado.",
+      "sub_ht": "HT: Transkripsyon lokal pou doktè pase plis tan ak pasyan yo olye yo tape tout jounen.",
+      "window_status": "on-premise audio -> clinician review",
+      "pipeline": ["office mic", "Whisper MIT", "local draft", "MD review", "EHR paste", "zero leak"],
+      "active_index": 3,
+      "center_headline": "Less Charting Burnout, Full Data Ownership",
+      "center_metrics": [
+        { "label": "Cloud Storage", "value": "Zero" },
+        { "label": "Sign-Off", "value": "Clinician" },
+        { "label": "Core Stack", "value": "MIT Open" }
+      ],
+      "cursors": [
+        { "label": "Physicians", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "AI Scribers", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Private", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Miami Med", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Managed Solution: @aiscribers (aimedicalscriber.com)",
+      "dev_path": "Local Prototype: faster-whisper + ollama run qwen3"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "RC",
+      "name": "Revenue Cycle & Denial Prep",
+      "badge": "Private Policy Search • Cleaner First-Pass Claims",
+      "subtitle": "Search public CPT/ICD references, payer bulletins, and internal billing checklists in <50ms.",
+      "sub_es": "ES: Busca guías públicas de codificación, reglas de aseguradoras y checklists en milisegundos.",
+      "sub_ht": "HT: Chèche gid kòd medikal, règ asirans ak lis verifikasyon faktirasyon an kèk milisegonn.",
+      "window_status": "local payer-rule index active",
+      "pipeline": ["payer PDFs", "Meilisearch", "check rules", "flag gaps", "clean claim", "faster pay"],
+      "active_index": 4,
+      "center_headline": "Faster Claim Reviews With Local Search",
+      "center_metrics": [
+        { "label": "Lookup", "value": "<50 ms" },
+        { "label": "Privacy", "value": "On-Prem" },
+        { "label": "Miami RCM", "value": "MBMB" }
+      ],
+      "cursors": [
+        { "label": "Billers", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "MBMB", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "CEDEXX", "color": "#5B9BD5", "pos": "bottom_right" },
+        { "label": "MIT Index", "color": "#E9C46A", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Miami Experts: @medicalbillingmiami & @cedexx",
+      "dev_path": "Self-Host: Meilisearch + local SOP templates"
+    },
+    {
+      "rank": 3,
+      "icon_letters": "GT",
+      "name": "Auditable Clinic SOP Vault",
+      "badge": "MIT Gitea • Versioned Policies & Checklists",
+      "subtitle": "Track every update to intake forms, training guides, and compliance checklists locally.",
+      "sub_es": "ES: Controla cada cambio en formularios, guías del equipo y protocolos de forma auditable.",
+      "sub_ht": "HT: Kenbe tras chak chanjman nan fòm, gid fòmasyon ak pwotokòl ekip klinik ou.",
+      "window_status": "private office git server • MIT",
+      "pipeline": ["write SOP", "peer review", "commit log", "tag v2.1", "team sync", "audit log"],
+      "active_index": 4,
+      "center_headline": "Every Clinic Update Timestamped & Owned",
+      "center_metrics": [
+        { "label": "License", "value": "MIT Free" },
+        { "label": "History", "value": "100% Logged" },
+        { "label": "Hosting", "value": "Private LAN" }
+      ],
+      "cursors": [
+        { "label": "Managers", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Compliance", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Audit Trail", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Gitea MIT", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Clean Web UI: Edit checklists right in your browser",
+      "dev_path": "Self-Host: docker run gitea/gitea:latest"
+    }
+  ],
+  "captions": {
+    "en": {
+      "hook": "4 Privacy-First Local AI Tools for Clinics, Physicians & Medical Billing Teams.",
+      "body": "Never paste sensitive clinic workflows into random public AI tools. On-premise Faster-Whisper (MIT), local Ollama formatting, Meilisearch payer-rule indexing, and Gitea SOP vaults keep operations fast and private — built alongside @aiscribers, @cedexx & @medicalbillingmiami in Miami Beach.",
+      "cta": "Save this blueprint & comment \"CLINIC\" for the MIT links (bio @305openai).",
+      "hashtags": ["#HealthTech", "#MedicalBilling", "#OpenSourceAI", "#MiamiTech", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "4 herramientas de IA local y privada para clínicas, médicos y facturación médica.",
+      "body": "No subas procesos sensibles a nubes públicas. Faster-Whisper (MIT), Ollama local, Meilisearch para reglas de seguros y Gitea para protocolos mantienen tu clínica rápida y privada — junto a @aiscribers, @cedexx y @medicalbillingmiami en Miami Beach.",
+      "cta": "Guarda esta guía y comenta \"CLINIC\" para los enlaces MIT (bio @305openai).",
+      "hashtags": ["#SaludDigital", "#FacturacionMedica", "#InteligenciaArtificial", "#NegociosMiami", "#MiamiBeach"]
+    },
+    "ht": {
+      "hook": "4 zouti IA lokal prive pou klinik, doktè ak ekip faktirasyon medikal.",
+      "body": "Pa mete done sansib klinik ou sou platfòm piblik. Faster-Whisper (MIT), Ollama lokal, Meilisearch ak Gitea kenbe travay ou rapid epi prive — ansanm ak @aiscribers, @cedexx ak @medicalbillingmiami nan Miami Beach.",
+      "cta": "Anrejistre gid sa a epi kòmante \"CLINIC\" pou lyen MIT yo (bio @305openai).",
+      "hashtags": ["#Sante", "#Teknoloji", "#BiznisMiami", "#Kreyol", "#MiamiBeach"]
+    }
+  },
+  "cta_slide": {
+    "title": "Private Clinical & RCM Intelligence",
+    "highlight": "EN • ESPAÑOL • KREYÒL — Miami Beach HealthTech",
+    "subtitle": "Open local-first engineering paired with dedicated Miami healthcare & billing teams.",
+    "keyword": "CLINIC",
+    "ventures_line": "@aiscribers • @cedexx • @medicalbillingmiami • @aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @hotelrateintel • @305business"
+  }
+}

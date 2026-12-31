@@ -1,13 +1,15 @@
-"""Verification tests for the MIT Trilingual Minimalist Diagram & Mild Latin Audio Studio."""
+"""Verification tests for the MIT Trilingual Minimalist Diagram Studio, 10 Topic Packs & SEO/LLMO Hub."""
 
 from __future__ import annotations
 
 import json
 from pathlib import Path
+import re
 import sys
 import tempfile
 import unittest
 import wave
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -16,6 +18,7 @@ from diagram_studio import (  # noqa: E402
     CAROUSEL_H,
     CAROUSEL_W,
     REEL_H,
+    REEL_STAGES,
     REEL_W,
     render_cover_slide,
     render_reel_keyframe,
@@ -27,45 +30,72 @@ from latin_audio import SAMPLE_RATE, generate_mild_latin_bossa_wav  # noqa: E402
 
 class TestDiagramStudio(unittest.TestCase):
     def setUp(self) -> None:
-        self.topic = json.loads((ROOT / "topics" / "01_free_local_ai_stack.json").read_text(encoding="utf-8"))
+        self.topic_files = sorted((ROOT / "topics").glob("*.json"))
+        self.topics = [json.loads(p.read_text(encoding="utf-8")) for p in self.topic_files]
+        self.topic = self.topics[0]
 
-    def test_cover_slide_dimensions(self) -> None:
-        slide = render_cover_slide(self.topic, total_slides=6)
-        self.assertEqual(slide.size, (CAROUSEL_W, CAROUSEL_H))
+    def test_ten_distinct_topic_packs_present(self) -> None:
+        self.assertEqual(len(self.topic_files), 10, "Expected exactly 10 topic packs in topics/")
+        slugs = [t["slug"] for t in self.topics]
+        keywords = [t["keyword"] for t in self.topics]
+        self.assertEqual(len(set(slugs)), 10, "Topic slugs must be unique")
+        self.assertEqual(len(set(keywords)), 10, "Topic CTA keywords must be unique")
 
-    def test_reel_keyframe_dimensions(self) -> None:
-        frame = render_reel_keyframe(self.topic, visible_steps=3, show_cta=False)
-        self.assertEqual(frame.size, (REEL_W, REEL_H))
+    def test_cover_slide_and_reel_dimensions_all_packs(self) -> None:
+        for path, topic in zip(self.topic_files, self.topics):
+            with self.subTest(topic=path.name):
+                total_slides = len(topic["items"]) + 2
+                slide = render_cover_slide(topic, total_slides=total_slides)
+                self.assertEqual(slide.size, (CAROUSEL_W, CAROUSEL_H))
+                frame = render_reel_keyframe(topic, visible_steps=len(topic["reel"]["steps"]), show_cta=True)
+                self.assertEqual(frame.size, (REEL_W, REEL_H))
 
-    def test_trilingual_captions_and_srts(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            out = Path(tmp)
-            write_social_captions(self.topic, out)
-            write_trilingual_srt_files(self.topic, out)
-            for fname in (
-                "caption_trilingual_305.txt",
-                "caption_01_english.txt",
-                "caption_02_espanol.txt",
-                "caption_03_kreyol.txt",
-                "caption_youtube.txt",
-                "subtitles_en.srt",
-                "subtitles_es.srt",
-                "subtitles_ht.srt",
-            ):
-                p = out / fname
-                self.assertTrue(p.exists(), f"Missing {fname}")
-                content = p.read_text(encoding="utf-8")
-                self.assertGreater(len(content), 40)
+    def test_trilingual_captions_and_srts_all_packs(self) -> None:
+        srt_time_re = re.compile(r"^\d{2}:\d{2}:\d{2},\d{3} --> \d{2}:\d{2}:\d{2},\d{3}$")
+        for path, topic in zip(self.topic_files, self.topics):
+            with self.subTest(topic=path.name):
+                with tempfile.TemporaryDirectory() as tmp:
+                    out = Path(tmp)
+                    write_social_captions(topic, out)
+                    write_trilingual_srt_files(topic, out)
 
-            # Verify 2026 Instagram 5-hashtag cap compliance
-            for cap_file in ("caption_trilingual_305.txt", "caption_01_english.txt", "caption_02_espanol.txt", "caption_03_kreyol.txt"):
-                last_line = (out / cap_file).read_text(encoding="utf-8").strip().splitlines()[-1]
-                tags = [tok for tok in last_line.split() if tok.startswith("#")]
-                self.assertEqual(len(tags), 5)
+                    for fname in (
+                        "caption_trilingual_305.txt",
+                        "caption_01_english.txt",
+                        "caption_02_espanol.txt",
+                        "caption_03_kreyol.txt",
+                        "caption_instagram.txt",
+                        "caption_youtube.txt",
+                        "subtitles_en.srt",
+                        "subtitles_es.srt",
+                        "subtitles_ht.srt",
+                    ):
+                        p = out / fname
+                        self.assertTrue(p.exists(), f"Missing {fname} in {path.name}")
+                        self.assertGreater(len(p.read_text(encoding="utf-8")), 40)
 
-            # Verify IG 2200-char limit compliance on unified trilingual caption
-            unified_len = len((out / "caption_trilingual_305.txt").read_text(encoding="utf-8"))
-            self.assertLess(unified_len, 2100)
+                    # Verify 2026 Instagram 5-hashtag cap & <= 2200 char limit across all IG captions
+                    for cap_file in (
+                        "caption_trilingual_305.txt",
+                        "caption_01_english.txt",
+                        "caption_02_espanol.txt",
+                        "caption_03_kreyol.txt",
+                    ):
+                        text = (out / cap_file).read_text(encoding="utf-8").strip()
+                        self.assertLessEqual(len(text), 2200, f"{cap_file} exceeds 2200 chars in {path.name}")
+                        last_line = text.splitlines()[-1]
+                        tags = [tok for tok in last_line.split() if tok.startswith("#")]
+                        self.assertEqual(len(tags), 5, f"{cap_file} must have exactly 5 hashtags in {path.name}")
+
+                    # Verify SRT structure and cue count matches REEL_STAGES
+                    for lang in ("en", "es", "ht"):
+                        srt_text = (out / f"subtitles_{lang}.srt").read_text(encoding="utf-8").strip()
+                        blocks = [b.strip().splitlines() for b in srt_text.split("\n\n") if b.strip()]
+                        self.assertEqual(len(blocks), len(REEL_STAGES))
+                        for idx, lines in enumerate(blocks, start=1):
+                            self.assertEqual(lines[0], str(idx))
+                            self.assertRegex(lines[1], srt_time_re)
+                            self.assertGreater(len(lines[2].strip()), 8)
 
     def test_mild_latin_wav_generation(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -76,6 +106,64 @@ class TestDiagramStudio(unittest.TestCase):
                 self.assertEqual(wf.getnchannels(), 2)
                 self.assertEqual(wf.getframerate(), SAMPLE_RATE)
                 self.assertEqual(wf.getnframes(), SAMPLE_RATE * 2)
+
+    def test_docs_seo_and_llmo_hub_integrity(self) -> None:
+        docs = ROOT / "docs"
+        index_html = (docs / "index.html").read_text(encoding="utf-8")
+        robots_txt = (docs / "robots.txt").read_text(encoding="utf-8")
+        sitemap_xml = (docs / "sitemap.xml").read_text(encoding="utf-8")
+        llms_txt = (docs / "llms.txt").read_text(encoding="utf-8")
+
+        # Validate JSON-LD inside index.html
+        ld_match = re.search(
+            r'<script type="application/ld\+json">(.*?)</script>',
+            index_html,
+            flags=re.DOTALL,
+        )
+        self.assertIsNotNone(ld_match, "Missing JSON-LD script in docs/index.html")
+        ld_data = json.loads(ld_match.group(1))
+        graph_types = {node.get("@type") for node in ld_data.get("@graph", [])}
+        self.assertTrue({"Organization", "SoftwareSourceCode", "FAQPage", "BreadcrumbList"}.issubset(graph_types))
+
+        # Verify no invented AI meta tags
+        for forbidden in ("claude:instructions", "perplexity:source", "openai:title", "ai:bot", "llm-friendly"):
+            self.assertNotIn(forbidden, index_html.lower())
+
+        # Verify all 9 venture ecosystem domains/handles are linked in docs/index.html & docs/llms.txt
+        required_ecosystem = [
+            "aidynamic.pro",
+            "aidynamics.art",
+            "@racepreview",
+            "apexstridelab.com",
+            "buildingapp.us",
+            "cedexx.net",
+            "aimedicalscriber.com",
+            "medicalbillingmb.com",
+            "hotelrateintel.com",
+            "305business.llc",
+            "@jasmelacosta",
+        ]
+        for token in required_ecosystem:
+            self.assertIn(token, index_html, f"Missing {token} in docs/index.html")
+            self.assertIn(token, llms_txt, f"Missing {token} in docs/llms.txt")
+
+        # Verify robots.txt allows major AI crawlers & declares Sitemap
+        for bot in ("GPTBot", "OAI-SearchBot", "PerplexityBot", "ClaudeBot", "Sitemap:"):
+            self.assertIn(bot, robots_txt)
+
+        # Verify sitemap.xml is well-formed XML with canonical URL
+        root_xml = ET.fromstring(sitemap_xml)
+        locs = [el.text for el in root_xml.iter() if el.tag.endswith("loc")]
+        self.assertIn("https://pablodd1.github.io/305-open-ai/", locs)
+
+    def test_calendar_and_mirror_script_present(self) -> None:
+        cal = (ROOT / "POSTING_CALENDAR_30_DAYS.md").read_text(encoding="utf-8")
+        for topic_file in self.topic_files:
+            self.assertIn(topic_file.stem, cal, f"{topic_file.stem} missing from POSTING_CALENDAR_30_DAYS.md")
+        self.assertIn("Day 30", cal)
+        mirror = (ROOT / "scripts" / "mirror_sync.ps1").read_text(encoding="utf-8")
+        for hub in ("CodebergUrl", "SourceForgeUrl", "GiteaUrl", "-DryRun"):
+            self.assertIn(hub, mirror)
 
 
 if __name__ == "__main__":
