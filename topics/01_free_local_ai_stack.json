@@ -3,7 +3,7 @@
   "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
   "keyword": "LOCAL",
   "cover": {
-    "kicker": "GITHUB + OPEN-SOURCE ALTERNATIVES • $0/MO",
+    "kicker": "GITHUB + OPEN-SOURCE ALTERNATIVES • CORE FREE",
     "title_line_1": "6 Free Local AI Tools",
     "subtitle_line_1": "from 1-click everyday apps to",
     "subtitle_highlight": "full autonomous local systems",
@@ -20,20 +20,20 @@
   "reel": {
     "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
     "hook_title": "Run AI Free on Your Laptop",
-    "hook_highlight": "Zero Cloud Bills • MIT Open Source",
+    "hook_highlight": "Free Core Tools • MIT Open Source",
     "card_title": "Local-First AI Blueprint",
     "card_badge": "MIT & Apache 2.0 • Everyday + Dev Friendly",
     "hook_subs": {
-      "en": "Stop paying $200/mo: run private AI free on your laptop.",
-      "es": "Deja de pagar $200/mes: usa IA privada gratis en tu laptop.",
-      "ht": "Sispann peye $200/mwa: kouri IA prive gratis sou laptop ou."
+      "en": "Want lower cloud bills? run private AI free on your laptop.",
+      "es": "¿Buscas reducir costos en la nube? usa IA privada gratis en tu laptop.",
+      "ht": "Ou vle redwi frè sou entènèt? kouri IA prive gratis sou laptop ou."
     },
     "steps": [
       {
         "step": "01",
         "name": "Open Hubs",
         "detail": "GitHub • SourceForge • Codeberg • xAI",
-        "tag": "No Lock-In",
+        "tag": "Open Access",
         "color": "#7BAE7F",
         "subs": {
           "en": "1. Download free MIT tools from GitHub, SourceForge & Codeberg.",
@@ -57,30 +57,30 @@
         "step": "03",
         "name": "Free Weights",
         "detail": "Qwen 3 • Llama • Faster-Whisper Offline",
-        "tag": "100% Private",
+        "tag": "Local-First",
         "color": "#E9C46A",
         "subs": {
-          "en": "3. Run Qwen 3, Llama & Whisper 100% offline — zero data leaks.",
-          "es": "3. Corre Qwen 3, Llama y Whisper sin internet — 100% privado.",
-          "ht": "3. Kouri Qwen 3, Llama ak Whisper san entènèt — 100% prive."
+          "en": "3. Run Qwen 3, Llama & Whisper locally to reduce cloud reliance.",
+          "es": "3. Corre Qwen 3, Llama y Whisper sin internet — de uso local.",
+          "ht": "3. Kouri Qwen 3, Llama ak Whisper san entènèt — pou itilizasyon lokal."
         }
       },
       {
         "step": "04",
         "name": "Own Everything",
-        "detail": "Self-host with Gitea (MIT) • $0/month",
+        "detail": "Self-host with Gitea (MIT) • free core",
         "tag": "Miami 305 Stack",
         "color": "#5B9BD5",
         "subs": {
-          "en": "4. Host your own code & docs with MIT-licensed Gitea at $0/mo.",
-          "es": "4. Aloja tu propio código con Gitea (licencia MIT) por $0/mes.",
-          "ht": "4. Kenbe kòd ak fichye w yo sou Gitea (MIT) pou $0 pa mwa."
+          "en": "4. Host your own code & docs locally using MIT-licensed Gitea.",
+          "es": "4. Aloja tu propio código con Gitea (licencia MIT) con software base gratuito.",
+          "ht": "4. Kenbe kòd ak fichye w yo sou Gitea (MIT) ak lojisyèl baz gratis."
         }
       }
     ],
     "cta_subs": {
       "en": "Save this guide & comment \"LOCAL\" for all free MIT links.",
-      "es": "Guarda esto y comenta \"LOCAL\" para recibir todos los links.",
+      "es": "Guarda esto y comenta \"LOCAL\" para guardar la guía — enlaces en bio.",
       "ht": "Anrejistre gid sa a epi kòmante \"LOCAL\" pou tout lyen gratis yo."
     },
     "everyday_cmd": "Everyday: Jan.ai or LM Studio -> 1-click offline AI",
@@ -92,26 +92,26 @@
       "rank": 1,
       "icon_letters": "OL",
       "name": "Ollama + Open WebUI",
-      "badge": "MIT License • 130k+ GitHub Stars • $0/mo",
-      "subtitle": "Run ChatGPT-class models privately on your own laptop with zero cloud bills or data leaks.",
-      "sub_es": "ES: Tu propio ChatGPT privado en tu laptop sin internet ni pagos mensuales.",
-      "sub_ht": "HT: Pwòp ChatGPT prive w sou laptop ou san entènèt epi san peye chak mwa.",
+      "badge": "MIT License • Popular Open Project • Core Free",
+      "subtitle": "Run open-weight chat models privately on your own laptop with zero cloud bills on your own machine.",
+      "sub_es": "ES: Tu propio asistente IA local en tu laptop sin internet ni pagos mensuales.",
+      "sub_ht": "HT: Pwòp asistan IA lokal w sou laptop ou san entènèt epi san peye chak mwa.",
       "window_status": "local engine active • offline ready",
-      "pipeline": ["download", "pick model", "local GPU/CPU", "private chat", "connect docs", "$0/mo"],
+      "pipeline": ["download", "pick model", "local GPU/CPU", "private chat", "connect docs", "free core"],
       "active_index": 3,
-      "center_headline": "100% Local Private AI Workspace",
+      "center_headline": "Local-First AI Workspace",
       "center_metrics": [
-        { "label": "Monthly Cost", "value": "$0.00" },
-        { "label": "Privacy", "value": "100% Offline" },
+        { "label": "Monthly Cost", "value": "Core Free" },
+        { "label": "Privacy", "value": "Offline-Capable" },
         { "label": "License", "value": "MIT Open" }
       ],
       "cursors": [
         { "label": "Everyday User", "color": "#7BAE7F", "pos": "top_left" },
         { "label": "Developer API", "color": "#E05A2B", "pos": "top_right" },
-        { "label": "Zero Cloud Bill", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "No Core Sub", "color": "#E9C46A", "pos": "bottom_right" },
         { "label": "Local Files", "color": "#5B9BD5", "pos": "bottom_left" }
       ],
-      "everyday_path": "No-Code: Install LM Studio or Jan.ai -> 1-click download",
+      "everyday_path": "No-Code: Try LM Studio or Jan.ai desktop app",
       "dev_path": "CLI: ollama run qwen3:8b"
     },
     {
@@ -125,7 +125,7 @@
       "window_status": "audio engine • 4x faster local inference",
       "pipeline": ["audio/video", "clean voice", "transcribe", "sentence snap", "captions", "export"],
       "active_index": 4,
-      "center_headline": "Studio Transcription Without Cloud Uploads",
+      "center_headline": "Studio Transcription Processed Locally",
       "center_metrics": [
         { "label": "Speed", "value": "4x Faster" },
         { "label": "Accuracy", "value": "Word-Level" },
@@ -145,7 +145,7 @@
       "icon_letters": "CB",
       "name": "SourceForge + Codeberg + Gitea",
       "badge": "MIT & FOSS GitHub Alternatives • Since 1999",
-      "subtitle": "Discover, mirror, and self-host MIT open-source software beyond Microsoft GitHub.",
+      "subtitle": "Discover, mirror, and self-host MIT open-source software beyond GitHub.",
       "sub_es": "ES: Alternativas abiertas a GitHub para descargar apps de 1 clic o auto-alojar código.",
       "sub_ht": "HT: Altènativ ouvè pou GitHub pou telechaje lojisyèl gratis oswa jere pwòp kòd ou.",
       "window_status": "3 independent open-source mirrors synced",
@@ -161,7 +161,7 @@
         { "label": "1-Click Installers", "color": "#7BAE7F", "pos": "top_left" },
         { "label": "Git Mirror", "color": "#E05A2B", "pos": "top_right" },
         { "label": "Self-Hosted", "color": "#E9C46A", "pos": "bottom_right" },
-        { "label": "Zero Lock-In", "color": "#5B9BD5", "pos": "bottom_left" }
+        { "label": "Open Standard", "color": "#5B9BD5", "pos": "bottom_left" }
       ],
       "everyday_path": "No-Code: Browse SourceForge.net ready-to-run installers",
       "dev_path": "Self-Host: docker run gitea/gitea:latest"
@@ -171,16 +171,16 @@
       "icon_letters": "GB",
       "name": "Origin & xAI Grok Build",
       "badge": "Apache 2.0 Open Source • Agentic Git Era",
-      "subtitle": "Elon Musk & xAI's open-source push: auditable local CLI coding agents and high-speed Git.",
-      "sub_es": "ES: Código abierto de xAI / Elon Musk para agentes de programación rápidos y auditables.",
-      "sub_ht": "HT: Kòd ouvè xAI / Elon Musk pou ajan IA ki ede w bati lojisyèl pi vit.",
+      "subtitle": "Public Apache-2.0 coding tools & open weights: reviewable local CLI coding agents and high-speed Git.",
+      "sub_es": "ES: Código abierto de xAI (Apache 2.0) para agentes de programación rápidos y reviewables.",
+      "sub_ht": "HT: Kòd ouvè xAI (Apache 2.0) pou ajan IA ki ede w bati lojisyèl pi vit.",
       "window_status": "agentic repo workflow • local audit mode",
-      "pipeline": ["spec", "local repo", "agent swarm", "audit diff", "verify tests", "ship clean"],
+      "pipeline": ["spec", "local repo", "multi-agent", "review diff", "run tests", "ship clean"],
       "active_index": 3,
       "center_headline": "Next-Gen Agentic Repos & Open Weights",
       "center_metrics": [
         { "label": "Grok Build", "value": "Apache 2.0" },
-        { "label": "Grok-1 Weights", "value": "314B Open" },
+        { "label": "Grok-1 Weights", "value": "Open MoE" },
         { "label": "Auditability", "value": "Local Rust" }
       ],
       "cursors": [
@@ -195,21 +195,21 @@
   ],
   "captions": {
     "en": {
-      "hook": "6 Free Local AI & Open-Source Tools. $0/month. Runs privately on your own laptop.",
-      "body": "You don't need $200/mo in cloud subscriptions to run serious AI. Whether you want a 1-click desktop app with zero coding (Jan.ai, LM Studio, Buzz) or full MIT & Apache-2.0 developer stacks (Ollama, Faster-Whisper, Gitea, Codeberg, SourceForge & xAI Grok Build), start with #1 today and own your stack from Miami Beach.",
+      "hook": "6 Free Local AI & Open-Source Tools. Free core software. Runs locally on your own laptop.",
+      "body": "Open-source tools let you explore AI locally without a required core subscription (hardware and setup vary). Whether you want a 1-click desktop app with no coding (Jan.ai, LM Studio, Buzz) or full MIT & Apache-2.0 developer stacks (Ollama, Faster-Whisper, Gitea, Codeberg, SourceForge & xAI Grok Build), start with #1 today and own your stack from Miami Beach.",
       "cta": "Save this blueprint & comment \"LOCAL\" for the free MIT starter pack (link in @305openai bio).",
       "hashtags": ["#MiamiTech", "#OpenSourceAI", "#LocalLLM", "#MiamiBeach", "#BuildWithAI"]
     },
     "es": {
-      "hook": "6 herramientas de Inteligencia Artificial gratis en tu laptop. $0 al mes y 100% privadas.",
-      "body": "No necesitas pagar $200/mes en la nube para usar IA potente en tu negocio o proyectos. Desde apps de 1 clic sin programar (Jan.ai, LM Studio, Buzz) hasta repositorios MIT y código abierto (Ollama, Faster-Whisper, Gitea, SourceForge, Codeberg y xAI Grok Build), empieza hoy con la #1 desde Miami Beach.",
-      "cta": "Guarda esta guía y comenta \"LOCAL\" para enviarte el paquete MIT gratuito (link en la bio de @305openai).",
+      "hook": "6 herramientas de Inteligencia Artificial gratis en tu laptop. Software base sin costo y de uso local.",
+      "body": "Las herramientas de código abierto te permiten probar IA de forma local sin suscripción obligatoria (el hardware y la configuración varían). Desde apps de 1 clic sin programar (Jan.ai, LM Studio, Buzz) hasta repositorios MIT y código abierto (Ollama, Faster-Whisper, Gitea, SourceForge, Codeberg y xAI Grok Build), empieza hoy con la #1 desde Miami Beach.",
+      "cta": "Guarda esta guía y comenta \"LOCAL\" para guardar la guía — enlaces en la bio (link en la bio de @305openai).",
       "hashtags": ["#InteligenciaArtificial", "#NegociosMiami", "#EmprendedoresMiami", "#CodigoAbierto", "#TecnologiaMiami"]
     },
     "ht": {
-      "hook": "6 zouti Entèlijans Atifisyèl (IA) gratis sou laptop ou. $0 pa mwa epi 100% prive.",
-      "body": "Ou pa bezwen peye $200 chak mwa pou itilize bon jan IA nan biznis ou oswa pwojè w. Kit ou vle yon aplikasyon 1 klik san kòd (Jan.ai, LM Studio, Buzz) oswa kòd ouvè MIT pou devlopè (Ollama, Faster-Whisper, Gitea, SourceForge, Codeberg ak xAI), kòmanse ak #1 jodi a depi Miami Beach.",
-      "cta": "Anrejistre gid sa a epi kòmante \"LOCAL\" pou resevwa tout lyen MIT gratis yo (lyen nan bio @305openai).",
+      "hook": "6 zouti Entèlijans Atifisyèl (IA) gratis sou laptop ou. Lojisyèl baz gratis pou itilizasyon lokal.",
+      "body": "Zouti kòd ouvè pèmèt ou teste IA lokalman san abònman obligatwa (pri materyèl ak konfigirasyon varye). Kit ou vle yon aplikasyon 1 klik san kòd (Jan.ai, LM Studio, Buzz) oswa kòd ouvè MIT pou devlopè (Ollama, Faster-Whisper, Gitea, SourceForge, Codeberg ak xAI), kòmanse ak #1 jodi a depi Miami Beach.",
+      "cta": "Anrejistre gid sa a epi kòmante \"LOCAL\" pou sove gid la — lyen yo nan bio (lyen nan bio @305openai).",
       "hashtags": ["#Teknoloji", "#BiznisMiami", "#Antreprene", "#Kreyol", "#MiamiBeach"]
     }
   },

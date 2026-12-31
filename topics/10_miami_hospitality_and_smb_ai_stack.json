@@ -133,7 +133,7 @@
         { "label": "305 Founders", "color": "#7BAE7F", "pos": "top_left" },
         { "label": "Local Shops", "color": "#E05A2B", "pos": "top_right" },
         { "label": "Trilingual", "color": "#E9C46A", "pos": "bottom_right" },
-        { "label": "Zero Cloud", "color": "#5B9BD5", "pos": "bottom_left" }
+        { "label": "Local First", "color": "#5B9BD5", "pos": "bottom_left" }
       ],
       "everyday_path": "Start & Grow: 305business.llc & IG @305business",
       "dev_path": "Free MIT Tools: github.com/Pablodd1/305-open-ai"

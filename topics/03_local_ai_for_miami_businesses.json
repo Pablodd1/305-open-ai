@@ -6,8 +6,8 @@
     "kicker": "REAL MIAMI WORKFLOWS • MIT & FREE LOCAL AI",
     "title_line_1": "5 Real Local AI Builds",
     "subtitle_line_1": "how everyday people & devs save",
-    "subtitle_highlight": "$300/month with offline open AI",
-    "trilingual_tag": "ES: Ahorra $300/mes con IA local  •  HT: Ekonomize $300/mwa ak IA gratis sou PC w",
+    "subtitle_highlight": "open-source tools on local hardware",
+    "trilingual_tag": "ES: Reduce costos con IA local  •  HT: Redwi frè ak IA lokal sou PC w",
     "bars": [
       { "rank": 1, "label": "Voice Notes", "short": "VN", "score": 36 },
       { "rank": 2, "label": "Doc Search", "short": "DS", "score": 52 },
@@ -21,23 +21,23 @@
     "hook_title": "4 Free AI Workflows Anyone Can Run",
     "hook_highlight": "No Coding Needed • Dev Upgradeable",
     "card_title": "From Everyday Laptop to Full Automation",
-    "card_badge": "100% Free Open Models • MIT & Apache 2.0",
+    "card_badge": "Free Core Tools Open Models • MIT & Apache 2.0",
     "hook_subs": {
-      "en": "4 real ways Miami businesses & creators save $300/mo with local AI.",
-      "es": "4 formas reales en que negocios en Miami ahorran $300/mes con IA local.",
-      "ht": "4 fason biznis ak kreyatè nan Miami ekonomize $300/mwa ak IA lokal."
+      "en": "4 real ways Miami businesses & creators build locally with open-source AI.",
+      "es": "4 formas reales en que negocios en Miami reducen costos recurrentes con IA local.",
+      "ht": "4 fason biznis ak kreyatè nan Miami redwi frè lojisyèl ak IA lokal."
     },
     "steps": [
       {
         "step": "01",
         "name": "Private Meeting & Clinical Notes",
-        "detail": "Faster-Whisper offline -> zero data leaves your PC",
+        "detail": "Faster-Whisper offline -> stays on your machine when offline",
         "tag": "Private Audio",
         "color": "#7BAE7F",
         "subs": {
-          "en": "1. Offline voice-to-notes: meetings & consults stay 100% private.",
-          "es": "1. Voz a texto sin internet: reuniones y notas 100% privadas.",
-          "ht": "1. Vwa an tèks san entènèt: nòt ak reyinyon w rete 100% prive."
+          "en": "1. Offline voice-to-notes: meetings & consults stay local-first.",
+          "es": "1. Voz a texto sin internet: reuniones y notas de uso local.",
+          "ht": "1. Vwa an tèks san entènèt: nòt ak reyinyon w rete pou itilizasyon lokal."
         }
       },
       {
@@ -79,8 +79,8 @@
     ],
     "cta_subs": {
       "en": "Save this playbook & comment \"MIAMI\" for the free blueprints.",
-      "es": "Guarda esta guía y comenta \"MIAMI\" para recibir las plantillas.",
-      "ht": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou resevwa modèl yo."
+      "es": "Guarda esta guía y comenta \"MIAMI\" para guardar la guía — enlaces en bio.",
+      "ht": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou sove gid la — lyen yo nan bio."
     },
     "everyday_cmd": "Everyday: Jan.ai or Buzz Desktop (1-click offline apps)",
     "dev_cmd": "Dev: ollama serve + faster-whisper + meilisearch (MIT)",
@@ -91,17 +91,17 @@
       "rank": 1,
       "icon_letters": "VN",
       "name": "Offline Voice-to-Notes",
-      "badge": "MIT License • Faster-Whisper • 100% Private",
+      "badge": "MIT License • Faster-Whisper • Local-First",
       "subtitle": "Turn voice memos, consultations, and meetings into clean structured summaries offline.",
       "sub_es": "ES: Convierte grabaciones y consultas en resúmenes limpios sin subir nada a la nube.",
       "sub_ht": "HT: Fè nòt vokal ak reyinyon tounen rezime klè san voye done sou entènèt.",
-      "window_status": "zero cloud upload • HIPAA-conscious local flow",
+      "window_status": "zero cloud upload • local-first workflow • compliance review advised",
       "pipeline": ["record", "local whisper", "clean text", "local LLM", "summary", "export"],
       "active_index": 4,
       "center_headline": "Private Audio & Summary Pipeline",
       "center_metrics": [
         { "label": "Cloud Upload", "value": "None" },
-        { "label": "Per-Minute Fee", "value": "$0.00" },
+        { "label": "Per-Minute Fee", "value": "Core Free" },
         { "label": "License", "value": "MIT" }
       ],
       "cursors": [
@@ -118,8 +118,8 @@
       "icon_letters": "DS",
       "name": "Private Document Brain",
       "badge": "MIT Stack • Ollama + Meilisearch",
-      "subtitle": "Chat with 1,000+ PDFs, SOPs, invoices, and manuals on your own machine without leaks.",
-      "sub_es": "ES: Consulta 1,000+ PDFs, facturas y manuales en tu propia computadora en milisegundos.",
+      "subtitle": "Chat with local PDFs, SOPs, invoices, and manuals on your own machine on your own machine.",
+      "sub_es": "ES: Consulta local PDFs, facturas y manuales en tu propia computadora en milisegundos.",
       "sub_ht": "HT: Chèche repons nan plis pase 1,000 PDF, fakti ak dokiman sou pwòp òdinatè w.",
       "window_status": "local vector + keyword index active",
       "pipeline": ["PDF folder", "chunk text", "Meilisearch", "Qwen3 local", "cited answer", "save"],
@@ -127,7 +127,7 @@
       "center_headline": "Instant Answers With Exact Page Citations",
       "center_metrics": [
         { "label": "Search Speed", "value": "<50 ms" },
-        { "label": "Data Owner", "value": "100% You" },
+        { "label": "Data Owner", "value": "Your Team" },
         { "label": "Search Engine", "value": "MIT Open" }
       ],
       "cursors": [
@@ -168,21 +168,21 @@
   ],
   "captions": {
     "en": {
-      "hook": "4 Practical Ways Miami Businesses, Athletes & Creators Save $300/mo With Free Local AI.",
+      "hook": "4 Practical Ways Miami Businesses, Athletes & Creators Explore Local Open-Source AI.",
       "body": "From offline meeting & clinical transcription to private PDF search, 3D marathon course reconnaissance (@racepreview / RacePath3D), and 3D structural inspection (@building.innovation), open-source AI lets you build real tools in Miami Beach without monthly cloud lock-in.",
       "cta": "Save this playbook & comment \"MIAMI\" for the free MIT blueprints (link in @305openai bio).",
       "hashtags": ["#MiamiTech", "#MiamiBusiness", "#RacePath3D", "#OpenSourceAI", "#MiamiBeach"]
     },
     "es": {
-      "hook": "4 formas reales en que negocios, atletas y creadores en Miami ahorran $300/mes con IA local.",
+      "hook": "4 formas reales en que negocios, atletas y creadores en Miami reducen costos recurrentes con IA local.",
       "body": "Desde notas de voz privadas sin internet y búsqueda en PDFs hasta reconocimiento 3D de maratones (@racepreview / RacePath3D) e inspección estructural 3D (@building.innovation), la IA abierta te da control total desde Miami Beach.",
-      "cta": "Guarda esta guía y comenta \"MIAMI\" para recibir las plantillas MIT gratis (link en bio @305openai).",
+      "cta": "Guarda esta guía y comenta \"MIAMI\" para guardar la guía — plantillas en bio (link en bio @305openai).",
       "hashtags": ["#NegociosMiami", "#EmprendedoresMiami", "#InteligenciaArtificial", "#RacePreview", "#MiamiBeach"]
     },
     "ht": {
-      "hook": "4 fason reyèl biznis, atlèt ak kreyatè nan Miami ekonomize $300/mwa ak IA lokal gratis.",
+      "hook": "4 fason reyèl biznis, atlèt ak kreyatè nan Miami redwi frè lojisyèl ak IA lokal gratis.",
       "body": "Soti nan nòt vokal prive san entènèt ak rechèch nan PDF rive nan rekonesans kous 3D (@racepreview / RacePath3D) ak enspeksyon bilding 3D (@building.innovation), IA kòd ouvè ba ou kontwòl total depi Miami Beach.",
-      "cta": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou resevwa modèl MIT gratis yo (lyen nan bio @305openai).",
+      "cta": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou sove gid la — modèl yo nan bio (lyen nan bio @305openai).",
       "hashtags": ["#BiznisMiami", "#Teknoloji", "#Antreprene", "#RacePath3D", "#MiamiBeach"]
     }
   },

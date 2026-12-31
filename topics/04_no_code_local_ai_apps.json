@@ -6,7 +6,7 @@
     "kicker": "ZERO CODING NEEDED • 1-CLICK OFFLINE AI",
     "title_line_1": "5 No-Code Local AI Apps",
     "subtitle_line_1": "install in 60 seconds on any",
-    "subtitle_highlight": "Mac or Windows laptop for $0/mo",
+    "subtitle_highlight": "Mac or Windows laptop with free core tools",
     "trilingual_tag": "ES: 5 apps de IA local sin programar  •  HT: 5 aplikasyon IA gratis san kòd",
     "bars": [
       { "rank": 1, "label": "Jan.ai", "short": "JN", "score": 38 },
@@ -18,8 +18,8 @@
   },
   "reel": {
     "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
-    "hook_title": "Run Private AI With Zero Coding",
-    "hook_highlight": "1-Click Desktop Apps • $0/Month",
+    "hook_title": "Run Private AI With No Coding",
+    "hook_highlight": "1-Click Desktop Apps • Free Core",
     "card_title": "Everyday Offline AI Starter Stack",
     "card_badge": "Mac & Windows Installers • No Terminal Required",
     "hook_subs": {
@@ -31,13 +31,13 @@
       {
         "step": "01",
         "name": "Jan.ai & LM Studio",
-        "detail": "1-click private ChatGPT on Windows or Mac",
+        "detail": "1-click local AI assistant on Windows or Mac",
         "tag": "Private Chat",
         "color": "#7BAE7F",
         "subs": {
           "en": "1. Jan.ai & LM Studio: click once to chat with offline AI.",
-          "es": "1. Jan.ai y LM Studio: un clic para tu ChatGPT sin internet.",
-          "ht": "1. Jan.ai ak LM Studio: 1 klik pou ChatGPT prive san entènèt."
+          "es": "1. Jan.ai y LM Studio: un clic para tu local AI chat sin internet.",
+          "ht": "1. Jan.ai ak LM Studio: 1 klik pou asistan IA lokal san entènèt."
         }
       },
       {
@@ -91,27 +91,27 @@
       "rank": 1,
       "icon_letters": "JN",
       "name": "Jan.ai + LM Studio",
-      "badge": "1-Click Desktop Apps • Mac & Windows • $0/mo",
-      "subtitle": "Install in 60 seconds, pick an open model like Qwen 3 or Llama, and chat 100% offline.",
+      "badge": "1-Click Desktop Apps • Mac & Windows • free core",
+      "subtitle": "Install in 60 seconds, pick an open model like Qwen 3 or Llama, and chat offline-capable.",
       "sub_es": "ES: Instala en 60 segundos, elige Qwen 3 o Llama y chatea sin internet ni suscripciones.",
       "sub_ht": "HT: Enstale an 60 segonn, chwazi Qwen 3 oswa Llama epi pale ak IA san entènèt.",
       "window_status": "offline desktop chat • zero account needed",
-      "pipeline": ["download", "install app", "pick Qwen3", "turn off Wi-Fi", "private chat", "$0/mo"],
+      "pipeline": ["download", "install app", "pick Qwen3", "turn off Wi-Fi", "private chat", "free core"],
       "active_index": 4,
       "center_headline": "1-Click Offline AI for Everyday Laptops",
       "center_metrics": [
         { "label": "Setup Time", "value": "60 Secs" },
         { "label": "Coding Needed", "value": "Zero" },
-        { "label": "Monthly Fee", "value": "$0.00" }
+        { "label": "Monthly Fee", "value": "Core Free" }
       ],
       "cursors": [
         { "label": "Students", "color": "#7BAE7F", "pos": "top_left" },
         { "label": "Small Biz", "color": "#E05A2B", "pos": "top_right" },
         { "label": "Offline", "color": "#E9C46A", "pos": "bottom_right" },
-        { "label": "Zero Cloud", "color": "#5B9BD5", "pos": "bottom_left" }
+        { "label": "Local First", "color": "#5B9BD5", "pos": "bottom_left" }
       ],
       "everyday_path": "No-Code: Download Jan.ai or LM Studio -> click Download Model",
-      "dev_path": "Bonus: Enable local OpenAI-compatible server on port 1234"
+      "dev_path": "Bonus: Enable local standard REST API server on port 1234"
     },
     {
       "rank": 2,
@@ -122,9 +122,9 @@
       "sub_es": "ES: Arrastra contratos, apuntes y recibos para hacer preguntas sin subir datos a la nube.",
       "sub_ht": "HT: Mete kontra, nòt lekòl ak resi nan yon dosye epi poze kesyon san entènèt.",
       "window_status": "local document workspace • MIT open source",
-      "pipeline": ["drop PDFs", "local index", "ask question", "cited page", "export note", "100% private"],
+      "pipeline": ["drop PDFs", "local index", "ask question", "cited page", "export note", "local-first"],
       "active_index": 3,
-      "center_headline": "Chat With Your Files Without Cloud Leaks",
+      "center_headline": "Chat With Your Files Using Local Processing",
       "center_metrics": [
         { "label": "License", "value": "MIT Open" },
         { "label": "Data Upload", "value": "None" },
@@ -154,7 +154,7 @@
       "center_metrics": [
         { "label": "License", "value": "MIT Free" },
         { "label": "Languages", "value": "99+ Langs" },
-        { "label": "Per-Min Cost", "value": "$0.00" }
+        { "label": "Per-Min Cost", "value": "Core Free" }
       ],
       "cursors": [
         { "label": "Creators", "color": "#D48C9A", "pos": "top_left" },
@@ -168,7 +168,7 @@
   ],
   "captions": {
     "en": {
-      "hook": "5 Free Local AI Apps Anyone Can Use — Zero Coding, $0/Month, 100% Offline.",
+      "hook": "5 Free Local AI Apps Anyone Can Use — No Coding, Free Core, Offline-Capable.",
       "body": "You don't need to be a programmer to own private AI. Download Jan.ai or LM Studio for 1-click offline chat, AnythingLLM (MIT) to search your PDFs, and Buzz (MIT) to transcribe audio & video locally in Miami Beach.",
       "cta": "Save this list & comment \"NOCODE\" for every 1-click link (bio @305openai).",
       "hashtags": ["#NoCodeAI", "#LocalLLM", "#MiamiTech", "#FreeAITools", "#MiamiBeach"]
@@ -187,7 +187,7 @@
     }
   },
   "cta_slide": {
-    "title": "Zero Code. 100% Private AI.",
+    "title": "Zero Code. Local-First AI.",
     "highlight": "EN • ESPAÑOL • KREYÒL — Everyday 305 Starter Kit",
     "subtitle": "Built in Miami Beach so everyday people and developers both win with open-source AI.",
     "keyword": "NOCODE",

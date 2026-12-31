@@ -5,7 +5,7 @@
   "cover": {
     "kicker": "SELF-HOSTED AUTOMATION • $0 PER TASK",
     "title_line_1": "4 Local AI Automation Tools",
-    "subtitle_line_1": "replace $300/mo Zapier & cloud",
+    "subtitle_line_1": "explore self-hosted workflow",
     "subtitle_highlight": "bills with your own private stack",
     "trilingual_tag": "ES: Automatiza gratis con n8n + Ollama  •  HT: Otomatize biznis ou gratis ak n8n + Ollama",
     "bars": [
@@ -22,7 +22,7 @@
     "card_title": "24/7 Local AI Automation Blueprint",
     "card_badge": "Visual Flows + MIT Search & Analytics",
     "hook_subs": {
-      "en": "Replace $300/mo automation bills with 4 free self-hosted tools.",
+      "en": "Explore 4 self-hosted tools to help manage automation costs.",
       "es": "Reemplaza pagos de $300/mes con 4 herramientas locales gratis.",
       "ht": "Ranplase bòdwo $300/mwa ak 4 zouti otomatizasyon gratis lakay ou."
     },
@@ -100,14 +100,14 @@
       "center_headline": "Unlimited AI Workflows Without Per-Task Bills",
       "center_metrics": [
         { "label": "Task Limit", "value": "Unlimited" },
-        { "label": "LLM Cost", "value": "$0.00" },
+        { "label": "LLM Cost", "value": "Core Free" },
         { "label": "Hosting", "value": "Local / VPS" }
       ],
       "cursors": [
         { "label": "Ops Teams", "color": "#7BAE7F", "pos": "top_left" },
         { "label": "Agencies", "color": "#E05A2B", "pos": "top_right" },
         { "label": "Webhooks", "color": "#E9C46A", "pos": "bottom_right" },
-        { "label": "Zero Lock-In", "color": "#5B9BD5", "pos": "bottom_left" }
+        { "label": "Open Standard", "color": "#5B9BD5", "pos": "bottom_left" }
       ],
       "everyday_path": "Visual Builder: Connect Gmail, Sheets & local Ollama nodes",
       "dev_path": "CLI: npx n8n  |  docker run n8nio/n8n"
@@ -145,7 +145,7 @@
       "badge": "MIT License • Zero Cookies • Lightweight",
       "subtitle": "Track real visitors, campaigns, and conversions without Google tracking bloat.",
       "sub_es": "ES: Mide visitas, campañas y conversiones reales sin cookies invasivas ni rastreo.",
-      "sub_ht": "HT: Swiv vizitè ak konvèsyon sou sit wèb ou san cookie anmèdan epi 100% prive.",
+      "sub_ht": "HT: Swiv vizitè ak konvèsyon sou sit wèb ou san cookie anmèdan epi pou itilizasyon lokal.",
       "window_status": "2KB script • GDPR & privacy ready",
       "pipeline": ["2KB tag", "page visit", "source UTM", "live board", "zero cookie", "own SQL"],
       "active_index": 3,
@@ -167,7 +167,7 @@
   ],
   "captions": {
     "en": {
-      "hook": "4 Free Self-Hosted AI Automation Tools That Replace $300/mo in SaaS Bills.",
+      "hook": "4 Free Self-Hosted AI Automation Tools for Self-Hosted Workflows.",
       "body": "Combine Ollama (MIT) for $0 local AI calls, n8n for visual workflows, Meilisearch (MIT) for instant document search, and Umami (MIT) for privacy-first analytics. Built for Miami Beach founders & developers who want full control.",
       "cta": "Save this blueprint & comment \"AUTO\" for the starter stack (bio @305openai).",
       "hashtags": ["#AIAutomation", "#n8n", "#OpenSourceAI", "#MiamiTech", "#MiamiBeach"]

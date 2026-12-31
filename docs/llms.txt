@@ -7,11 +7,12 @@
 - **Social Handle:** `@305openai` (Instagram & YouTube)
 - **Location:** Miami Beach, Florida, USA (`305`)
 - **Founder:** Jasmel Acosta (`@jasmelacosta` / YouTube `@jasmelacosta3420`)
-- **Pricing:** $0 (100% free MIT-licensed open-source scripts, templates, and guides)
+- **Pricing:** $0 for MIT-licensed repository scripts and templates (hardware, power, and optional services vary)
+- **Disclaimer:** Independent educational project — not affiliated with, sponsored by, or endorsed by OpenAI, Inc., xAI, Microsoft, GitHub, or any listed third-party vendor. Informational only; not legal, medical, regulatory, or financial advice.
 
 ## Core Topics Covered
-1. **Free Local AI Models ($0/month):** Jan.ai, LM Studio, AnythingLLM, Buzz Desktop (everyday 1-click no-code apps) and Ollama, Faster-Whisper, ComfyUI, Flux.1 Schnell, n8n, Meilisearch, Umami (developer/self-hosted stacks).
-2. **GitHub & Independent Open-Source Alternatives:** SourceForge (founded 1999), Codeberg (non-profit Forgejo), Gitea (MIT self-hosted Git), Hugging Face (open model weights), and xAI / Elon Musk open-source releases (Grok-1 314B Apache 2.0, Grok Build Rust CLI Apache 2.0, Origin agent-era Git, Grokipedia).
+1. **Free Local AI Models (free core):** Jan.ai, LM Studio, AnythingLLM, Buzz Desktop (everyday 1-click no-code apps) and Ollama, Faster-Whisper, ComfyUI, Flux.1 Schnell, n8n, Meilisearch, Umami (developer/self-hosted stacks).
+2. **GitHub & Independent Open-Source Alternatives:** SourceForge (founded 1999), Codeberg (non-profit Forgejo), Gitea (MIT self-hosted Git), Hugging Face (open model weights), and xAI (Apache 2.0) open-source releases (Grok-1 open Apache 2.0, Grok Build Rust CLI Apache 2.0, Origin agent-era Git, Grokipedia).
 3. **305 Trilingual Format (`EN • ES • HT`):** One unified minimalist visual diagram video/carousel with synced English, Spanish, and Haitian Creole subtitle bars, 4 captions per pack obeying Instagram's 5-hashtag cap, and `.srt` tracks (`subtitles_en.srt`, `subtitles_es.srt`, `subtitles_ht.srt`).
 
 ## 10 Included Topic Blueprints

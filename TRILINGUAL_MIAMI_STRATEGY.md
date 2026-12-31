@@ -9,7 +9,7 @@
 
 ### ✅ The Winning "305 Trilingual Ribbon" Formula (1 Unified Video + Built-In `EN / ES / HT` Sub-Strip + 3 Generated Captions)
 Because **305 Open AI** uses **silent minimalist visual diagrams + mild instrumental Miami Latin bossa guitar** (with **zero spoken voiceover**), there is **zero spoken-language clash**!
-- **Inside the Diagram:** Universal visual icons, numbers (`$0.00`, `100% Offline`, `MIT`), and clean technical names (`Ollama`, `SourceForge`, `Gitea`, `xAI Grok Build`, `RacePath3D`).
+- **Inside the Diagram:** Universal visual icons, numbers (`$0.00`, `Offline-Capable`, `MIT`), and clean technical names (`Ollama`, `SourceForge`, `Gitea`, `xAI Grok Build`, `RacePath3D`).
 - **Synced 305 Trilingual Subtitle Card (`EN` + `ES` + `HT`):** At the bottom of every `9:16` animated stage (and as a clean micro-ribbon on every `3:4` carousel slide), three color-coded lines (`EN` crisp white, `ES` warm gold, `HT` coastal teal) deliver the takeaway simultaneously in **English, Miami Spanish, and Haitian Creole**.
 - **Cultural Differentiation ("Only in 305"):** Miami / Miami Beach is the **only tech hub in the Americas** whose civic DNA is trilingual (`English • Español • Kreyòl Ayisyen`). Turning that civic signature into sleek minimalist AI blueprints makes `@305openai` immediately recognizable and impossible to copy generically.
 - **YouTube Native Multi-Language Indexing:** Attach the 3 auto-generated `.srt` files (`subtitles_en.srt`, `subtitles_es.srt`, `subtitles_ht.srt`) in YouTube Studio's **Subtitles** tab on your single Short so YouTube indexes all three languages in search.
@@ -18,8 +18,8 @@ Because **305 Open AI** uses **silent minimalist visual diagrams + mild instrume
 
 ## 2. 2026 Hashtag & Caption SEO Rules (Why 5 Hashtags Beats 25)
 
-- **Instagram's 5-Hashtag Cap (2026 Standard):** Instagram now caps/prioritizes **3 to 5 hyper-relevant hashtags maximum** per Reel or Carousel. Stuffing 15–30 hashtags is ignored by ranking or triggers spam heuristics on young accounts.
-- **Caption SEO Does the Heavy Lifting:** Instagram and YouTube index the **natural words inside your caption and on-screen text**. Including natural English, Spanish (*Inteligencia Artificial gratis, negocios en Miami, código abierto*), and Haitian Creole (*Entèlijans Atifisyèl gratis, biznis Miami, kòd ouvè*) sentences inside **1 unified trilingual caption** lets all three communities find the same post via search while concentrating 100% of likes, saves, and `"LOCAL"` comments onto **one viral post**!
+- **Instagram's 5-Hashtag Cap (2026 Standard):** Instagram now caps/prioritizes **3 to 5 hyper-relevant hashtags maximum** per Reel or Carousel. Stuffing 15–30 hashtags is ignored by ranking or triggers platform quality filters on young accounts.
+- **Caption SEO Does the Heavy Lifting:** Instagram and YouTube index the **natural words inside your caption and on-screen text**. Including natural English, Spanish (*Inteligencia Artificial gratis, negocios en Miami, código abierto*), and Haitian Creole (*Entèlijans Atifisyèl gratis, biznis Miami, kòd ouvè*) sentences inside **1 unified trilingual caption** lets all three communities find the same post via search while concentrating 100% of likes, saves, and `"LOCAL"` comments onto **one unified post**!
 
 ### Researched Miami / Miami Beach Hashtag Bank (Rotate 5 Per Post)
 

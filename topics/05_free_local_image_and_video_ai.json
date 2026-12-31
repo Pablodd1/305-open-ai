@@ -3,10 +3,10 @@
   "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
   "keyword": "VISUAL",
   "cover": {
-    "kicker": "OPEN CREATIVE STACK • $0/MO LOCAL STUDIO",
+    "kicker": "OPEN CREATIVE STACK • LOCAL STUDIO",
     "title_line_1": "4 Free Local Visual AI Tools",
     "subtitle_line_1": "generate images, diagrams & 3D",
-    "subtitle_highlight": "videos on your own PC for $0/mo",
+    "subtitle_highlight": "videos on your own PC with free core tools",
     "trilingual_tag": "ES: 4 herramientas gratis de imagen y video  •  HT: 4 zouti imaj ak videyo IA gratis",
     "bars": [
       { "rank": 1, "label": "Flux Open", "short": "FX", "score": 42 },
@@ -100,7 +100,7 @@
       "center_headline": "Unlimited Local Visual Generation",
       "center_metrics": [
         { "label": "Flux License", "value": "Apache 2.0" },
-        { "label": "Per-Image Fee", "value": "$0.00" },
+        { "label": "Per-Image Fee", "value": "Core Free" },
         { "label": "Watermarks", "value": "None" }
       ],
       "cursors": [
@@ -125,7 +125,7 @@
       "active_index": 4,
       "center_headline": "Programmable 3D Studio for $0/Year",
       "center_metrics": [
-        { "label": "Annual Cost", "value": "$0.00" },
+        { "label": "Annual Cost", "value": "Core Free" },
         { "label": "Automation", "value": "Python API" },
         { "label": "3D Output", "value": "4K Ready" }
       ],
@@ -152,8 +152,8 @@
       "center_headline": "This Entire Video Was Rendered With MIT Code",
       "center_metrics": [
         { "label": "Repo License", "value": "MIT Open" },
-        { "label": "Audio Rights", "value": "100% Yours" },
-        { "label": "Render Cost", "value": "$0.00" }
+        { "label": "Audio Rights", "value": "Local Control" },
+        { "label": "Render Cost", "value": "Core Free" }
       ],
       "cursors": [
         { "label": "Agencies", "color": "#7BAE7F", "pos": "top_left" },

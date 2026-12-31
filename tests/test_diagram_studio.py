@@ -229,6 +229,31 @@ class TestDiagramStudio(unittest.TestCase):
                 log = subprocess.run(["git", "--git-dir", str(bare), "rev-parse", "refs/heads/main"], capture_output=True, text=True)
                 self.assertEqual(log.returncode, 0, f"Branch main not pushed to {bare}")
 
+    def test_no_compromising_phrases_in_public_content(self) -> None:
+        forbidden = re.compile(
+            r"\bHIPAA\b|zero\s+leak|data\s+leak|cloud\s+leak|100%\s*(private|offline|free|yours|logged)"
+            r"|stop\s+paying|\$\d+/mo|\$\d+\s*al\s*mes|\$\d+\s*pa\s*mwa|\bChatGPT\b|\bElon\b|\bMusk\b"
+            r"|zero\s+risk|anti-ban|anti-spam|auto-DM\s+scraper|zero-strike|130k\+|844k|314B"
+            r"|cleaner\s+first-pass|faster\s+pay|save\s+\$\d+",
+            re.IGNORECASE,
+        )
+        scan_files = list((ROOT / "topics").glob("*.json")) + [
+            ROOT / "README.md",
+            ROOT / "docs" / "index.html",
+            ROOT / "docs" / "llms.txt",
+            ROOT / "POSTING_CALENDAR_30_DAYS.md",
+            ROOT / "PROFILE_SETUP_305_OPEN_AI.md",
+            ROOT / "STUDY_AND_STRATEGY.md",
+            ROOT / "TRILINGUAL_MIAMI_STRATEGY.md",
+        ]
+        violations: list[str] = []
+        for path in scan_files:
+            for lineno, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+                match = forbidden.search(line)
+                if match:
+                    violations.append(f"{path.name}:L{lineno}: {match.group(0)}")
+        self.assertEqual(violations, [], f"Compromising phrases found: {violations}")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,10 +1,10 @@
-# 305 Open AI (`@305openai`) — 30-Day Anti-Ban Trilingual Posting Calendar 🌴
+# 305 Open AI (`@305openai`) — 30-Day Account-Safe Trilingual Posting Calendar 🌴
 
 > **Goal:** Safely warm up a brand-new Instagram & YouTube Shorts account (`@305openai`), build steady organic reach across Miami's **English • Español • Kreyòl Ayisyen** communities, and funnel backlinks cleanly to `https://github.com/Pablodd1/305-open-ai` and `https://pablodd1.github.io/305-open-ai/`.
 
 ---
 
-## 🛡️ Anti-Ban Safety Rules for New Accounts (2026)
+## 🛡️ Account-Safe Safety Rules for New Accounts (2026)
 
 1. **Zero Sudden Bursts (Days 1–7):** Never post 5 times on Day 1, never follow/unfollow aggressively, and never paste 20+ hashtags or 10 external URLs in captions.
 2. **One Trusted Bio/Hub Link Only:** Put `https://pablodd1.github.io/305-open-ai/` (or `https://github.com/Pablodd1/305-open-ai`) in your bio. Inside captions, mention `@handles` naturally and use the exact **5-hashtag cap** already generated in every `caption_trilingual_305.txt`.
@@ -73,4 +73,4 @@
 ## 📊 Weekly KPI Checklist
 - **Primary Signal:** Saves per Reach (`>= 3%`) and Shares/Sends per Reach (`>= 1.5%`) — these drive 2026 discovery far more than likes.
 - **Language Mix Audit:** Track which comments arrive in English, Español, and Kreyòl so Packs 11–20 double down on the highest-converting Miami workflows.
-- **Zero-Strike Hygiene:** Never use third-party auto-DM scrapers with your password; only use official Meta Business Suite or manual replies during Days 1–30.
+- **Account-Care Checklist:** Never use third-party unauthorized third-party automation tools with your password; only use official Meta Business Suite or manual replies during Days 1–30.

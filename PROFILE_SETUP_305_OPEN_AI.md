@@ -1,4 +1,4 @@
-# 305 Open AI — Official Profile Setup & Anti-Ban Cross-Link Kit
+# 305 Open AI — Profile Setup & Account-Safe Cross-Link Kit
 
 ## 1. Fresh Instagram Account (`@305openai` — or `@305openlab` if taken)
 - **Display Name**: `305 Open AI • Miami Beach`
@@ -13,13 +13,13 @@ Free Local AI • MIT Open Source • EN|ES|HT 305
 ```
 - **Safe Day-1 Posting Cadence (Avoid Automated IG Flags)**:
   1. Upload Avatar + Bio + Website Link first.
-  2. Post **Pack 01 Carousel** (`ready-to-post/01_free_local_ai_stack/carousel/slide_01_cover.png` -> `slide_06_cta.png`) with `caption_instagram.txt` (uses clean `@handles` and `#hashtags` with zero raw URL spam).
+  2. Post **Pack 01 Carousel** (`ready-to-post/01_free_local_ai_stack/carousel/slide_01_cover.png` -> `slide_06_cta.png`) with `caption_instagram.txt` (uses clean `@handles` and `#hashtags` with clean bio-link hygiene).
   3. Wait several hours (or next morning) before posting **Pack 01 Animated 9:16 Reel** (`reel_free-local-ai-stack.mp4` with built-in mild Latin bossa guitar), then **Pack 02** (`Origin & xAI Grok Build + SourceForge + Codeberg`) and **Pack 03** (`3D Race Reconnaissance @racepreview & Miami Local AI`).
 
 ---
 
 ## 2. New YouTube Channel (`305 Open AI` — `@305openai`)
-> **Important Anti-Spam Rule for Brand-New YouTube Channels:** Do NOT paste 10+ external domains into video descriptions on a day-1 YouTube channel (YouTube's automated spam filter flags brand-new channels with mass outbound links). Put **1 single trusted link** (`https://github.com/Pablodd1/305-open-ai`) + internal `@YouTubeHandles` (`@Cuasarx2`, `@Cedexx-bettercare`, `@MiamiBeachMB`, `@jasmelacosta3420`) during the first 30 days—your GitHub MIT README carries all clickable SEO backlinks to every company domain!
+> **Important Platform-Care Rule for Brand-New YouTube Channels:** Do NOT paste 10+ external domains into video descriptions on a day-1 YouTube channel (YouTube's automated automated quality filter flags brand-new channels with mass outbound links). Put **1 single trusted link** (`https://github.com/Pablodd1/305-open-ai`) + internal `@YouTubeHandles` (`@Cuasarx2`, `@Cedexx-bettercare`, `@MiamiBeachMB`, `@jasmelacosta3420`) during the first 30 days—your GitHub MIT README carries all clickable SEO backlinks to every company domain!
 
 - **Name**: `305 Open AI`
 - **Handle**: `@305openai` (fallback: `@305openlab` or `@305openaimiami`)
@@ -27,7 +27,7 @@ Free Local AI • MIT Open Source • EN|ES|HT 305
 - **Channel Description (`642 / 1,000` chars — safe for day-1 channels)**:
 ```text
 305 Open AI — Minimalist AI & MIT Open-Source diagrams from Miami Beach, FL.
-Learn how everyday people (1-click no-code apps) and developers (CLI & self-hosted repos) run free local AI models on their own computer for $0/mo across GitHub, SourceForge, Codeberg, Gitea & xAI open-source tools.
+Learn how everyday people (1-click no-code apps) and developers (CLI & self-hosted repos) run free local AI models on their own computer with free core tools across GitHub, SourceForge, Codeberg, Gitea & xAI open-source tools.
 
 Open-Source MIT Hub & Ecosystem Directory:
 https://github.com/Pablodd1/305-open-ai

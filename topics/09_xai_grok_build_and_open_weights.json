@@ -18,7 +18,7 @@
   "reel": {
     "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
     "hook_title": "xAI Open Source & Free Local Weights",
-    "hook_highlight": "Apache 2.0 • Auditable • Zero Lock-In",
+    "hook_highlight": "Apache 2.0 • Reviewable • Open Standard",
     "card_title": "Open-Weight & Agentic Coding Map",
     "card_badge": "xAI Grok Build • Hugging Face • Local Ollama",
     "hook_subs": {
@@ -30,24 +30,24 @@
       {
         "step": "01",
         "name": "Grok-1 Open Weights",
-        "detail": "314B Mixture-of-Experts released under Apache 2.0",
+        "detail": "open Mixture-of-Experts released under Apache 2.0",
         "tag": "Apache 2.0",
         "color": "#7BAE7F",
         "subs": {
-          "en": "1. Grok-1: 314B open MoE weights released under Apache 2.0.",
-          "es": "1. Grok-1: pesos abiertos de 314B bajo licencia Apache 2.0.",
-          "ht": "1. Grok-1: modèl ouvè 314B ki pibliye anba lisans Apache 2.0."
+          "en": "1. Grok-1: open MoE weights released under Apache 2.0.",
+          "es": "1. Grok-1: pesos abiertos de open bajo licencia Apache 2.0.",
+          "ht": "1. Grok-1: modèl ouvè open ki pibliye anba lisans Apache 2.0."
         }
       },
       {
         "step": "02",
         "name": "xAI Grok Build CLI",
-        "detail": "Auditable open-source Rust coding agent (Apache 2.0)",
+        "detail": "Reviewable open-source Rust coding agent (Apache 2.0)",
         "tag": "Rust Agent",
         "color": "#E05A2B",
         "subs": {
           "en": "2. Grok Build: open-source Rust coding agent you can audit.",
-          "es": "2. Grok Build: agente de código en Rust abierto y auditable.",
+          "es": "2. Grok Build: agente de código en Rust abierto y reviewable.",
           "ht": "2. Grok Build: ajan pwogramasyon Rust ouvè ou ka verifye."
         }
       },
@@ -97,10 +97,10 @@
       "window_status": "xai-org apache 2.0 repositories",
       "pipeline": ["clone repo", "audit Rust", "local tests", "custom tools", "open weights", "ship safe"],
       "active_index": 3,
-      "center_headline": "Auditable Open-Source Agent Engineering",
+      "center_headline": "Reviewable Open-Source Agent Engineering",
       "center_metrics": [
         { "label": "License", "value": "Apache 2.0" },
-        { "label": "Grok-1", "value": "314B MoE" },
+        { "label": "Grok-1", "value": "open MoE" },
         { "label": "Transparency", "value": "Full Code" }
       ],
       "cursors": [
@@ -117,17 +117,17 @@
       "icon_letters": "QL",
       "name": "Qwen 3 & Llama on Your Laptop",
       "badge": "Free Open Weights • 4B to 32B Local Models",
-      "subtitle": "While 314B models need clusters, 8B open weights run fast on normal 16GB laptops today.",
+      "subtitle": "While open models need clusters, 8B open weights run fast on normal 16GB laptops today.",
       "sub_es": "ES: Los modelos abiertos de 8B corren rápido en laptops normales de 16GB sin internet.",
       "sub_ht": "HT: Modèl ouvè 8B yo mache rapid sou yon laptop nòmal 16GB san okenn entènèt.",
       "window_status": "quantized GGUF weights • 16GB RAM ready",
-      "pipeline": ["HuggingFace", "pick 8B GGUF", "Ollama / Jan", "trilingual", "fast tokens", "$0/mo"],
+      "pipeline": ["HuggingFace", "pick 8B GGUF", "Ollama / Jan", "trilingual", "fast tokens", "free core"],
       "active_index": 4,
       "center_headline": "Frontier Quality That Fits on a Laptop",
       "center_metrics": [
         { "label": "RAM Needed", "value": "8-16 GB" },
         { "label": "Languages", "value": "EN/ES/HT" },
-        { "label": "Cost", "value": "$0.00" }
+        { "label": "Cost", "value": "Core Free" }
       ],
       "cursors": [
         { "label": "Everyday", "color": "#7BAE7F", "pos": "top_left" },
@@ -158,7 +158,7 @@
       "cursors": [
         { "label": "Teams", "color": "#7BAE7F", "pos": "top_left" },
         { "label": "Founders", "color": "#E05A2B", "pos": "top_right" },
-        { "label": "Zero Risk", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Open Source", "color": "#E9C46A", "pos": "bottom_right" },
         { "label": "Open Web", "color": "#5B9BD5", "pos": "bottom_left" }
       ],
       "everyday_path": "Browse: SourceForge & Hugging Face for 1-click releases",

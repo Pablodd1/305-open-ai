@@ -1,13 +1,13 @@
 # 305 Open AI — Free Local Models, MIT Tools & Minimalist Diagram Studio 🌴
 
-> **100% Free • MIT Licensed • Runs Locally on Your Laptop • Built in Miami Beach (`305`) for Everyday Users & Developers**
-> **Official Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **Web Hub (GitHub Pages):** [https://pablodd1.github.io/305-open-ai/](https://pablodd1.github.io/305-open-ai/) | **YouTube & IG:** `@305openai`
+> **Free Core Tools • MIT Licensed • Runs Locally on Your Laptop • Built in Miami Beach (`305`) for Everyday Users & Developers**
+> **Public Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **Web Hub (GitHub Pages):** [https://pablodd1.github.io/305-open-ai/](https://pablodd1.github.io/305-open-ai/) | **YouTube & IG:** `@305openai`
 
-Most people still pay $100–$300/month for cloud AI subscriptions without realizing they can run powerful **MIT and Apache-2.0 open-source AI models locally for $0**—privately, offline, and without sending personal or business data to third-party servers.
+Many teams compare paid cloud subscriptions against running **MIT and Apache-2.0 open-source AI models locally for $0**—privately, offline, and without sending personal or business data to third-party servers.
 
 This open-source repository provides:
 1. **A Plain-English Directory of Free Local AI Tools** (with both **1-Click No-Code Apps** for everyday users and **CLI / Docker Stacks** for developers).
-2. **A Guide to GitHub & Independent Open-Source Code Hubs** (**SourceForge**, **Codeberg**, **Gitea**, **Hugging Face**, and **Elon Musk / xAI's Origin & Grok Build** open-source releases).
+2. **A Guide to GitHub & Independent Open-Source Code Hubs** (**SourceForge**, **Codeberg**, **Gitea**, **Hugging Face**, and **xAI public releases's Origin & Grok Build** open-source releases).
 3. **An Automated "305 Trilingual" Minimalist Diagram Content Factory (`src/`)** that generates `1080×1440` (`3:4`) diagram carousels and `1080×1920` (`9:16`) step-by-step animated diagram explanation videos featuring synced **English • Español • Kreyòl Ayisyen** Miami subtitle bars, **3 standalone localized captions + 1 unified trilingual caption** (with 2026 5-hashtag SEO sets), `.srt` tracks, and **very mild procedural Latin / bossa acoustic guitar music** (`0` copyright risk).
 
 ---
@@ -16,7 +16,7 @@ This open-source repository provides:
 
 | What You Want to Do | Everyday User (No Coding — 1-Click App) | Developer / Builder (CLI & Self-Hosted) | License |
 | :--- | :--- | :--- | :--- |
-| **Private ChatGPT on Your Laptop** | [**LM Studio**](https://lmstudio.ai) or [**Jan.ai**](https://jan.ai) *(AGPL/Apache)* | [**Ollama**](https://github.com/ollama/ollama) (`ollama run qwen3`) + [**Open WebUI**](https://github.com/open-webui/open-webui) | **MIT** (Ollama) |
+| **Local AI Chat on Your Laptop** | [**LM Studio**](https://lmstudio.ai) or [**Jan.ai**](https://jan.ai) *(AGPL/Apache)* | [**Ollama**](https://github.com/ollama/ollama) (`ollama run qwen3`) + [**Open WebUI**](https://github.com/open-webui/open-webui) | **MIT** (Ollama) |
 | **Transcribe Meetings, Audio & Video** | **Buzz** (offline desktop speech-to-text) | [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) (`distil-large-v3`) | **MIT** |
 | **Host Your Own Code & Docs** | [**Codeberg.org**](https://codeberg.org) / [**SourceForge**](https://sourceforge.net) | [**Gitea**](https://github.com/go-gitea/gitea) (self-hosted in 1 binary) | **MIT** (Gitea) |
 | **AI Coding & Agentic Repos** | Desktop AI editors connected to local Ollama | [**xAI Grok Build**](https://github.com/xai-org) / **Origin** & local CLI agents | **Apache 2.0 / MIT** |
@@ -28,7 +28,7 @@ This open-source repository provides:
 
 Don't rely on a single platform. Every tool and template in this project is **MIT-licensed** and designed to mirror cleanly across:
 - **GitHub** ([`https://github.com/Pablodd1/305-open-ai`](https://github.com/Pablodd1/305-open-ai)) — Main developer discovery & star graph.
-- **Origin & xAI Open Source (`xai-org` / `Grok Build` / `Grokipedia`)** — Elon Musk / SpaceX / xAI ecosystem's agent-era Git & open-weights movement (`grok-1`, `grok-build` under Apache 2.0).
+- **Origin & xAI Open Source (`xai-org` / `Grok Build` / `Grokipedia`)** — Third-party Apache-2.0 agent-era Git & open-weights releases (`grok-1`, `grok-build`).
 - **SourceForge (`sourceforge.net`)** — Classic open-source powerhouse (founded 1999) with direct desktop downloads for non-coders and automatic GitHub sync.
 - **Codeberg (`codeberg.org`)** — Non-profit open-source Git host powered by Forgejo, dedicated strictly to free/open-source licenses (MIT, Apache, GPL).
 - **Gitea (`gitea.com`)** — MIT-licensed self-hosted Git platform you can run on your own local server or Miami VPS.
@@ -51,7 +51,7 @@ python src/diagram_studio.py --topic topics/01_free_local_ai_stack.json --out ou
 - `outputs/<slug>/caption_trilingual_305.txt` — Unified Miami `EN + ES + KREYÒL` caption (plus `caption_01_english.txt`, `caption_02_espanol.txt`, `caption_03_kreyol.txt`, and `caption_youtube.txt`, each obeying 2026's 5-hashtag classification cap).
 - `outputs/<slug>/subtitles_en.srt`, `subtitles_es.srt`, `subtitles_ht.srt` — Time-synced closed-caption tracks for YouTube Multi-Language Subtitles.
 - See [`TRILINGUAL_MIAMI_STRATEGY.md`](./TRILINGUAL_MIAMI_STRATEGY.md) for the full Miami `EN / ES / HT` retention & hashtag research study.
-- See [`POSTING_CALENDAR_30_DAYS.md`](./POSTING_CALENDAR_30_DAYS.md) for the 30-day anti-ban rollout across all **10 trilingual topic packs (`topics/01_*.json` – `topics/10_*.json`)**.
+- See [`POSTING_CALENDAR_30_DAYS.md`](./POSTING_CALENDAR_30_DAYS.md) for the 30-day account-safe rollout across all **10 trilingual topic packs (`topics/01_*.json` – `topics/10_*.json`)**.
 - Mirror to GitHub, Codeberg, SourceForge & self-hosted Gitea with [`scripts/mirror_sync.ps1`](./scripts/mirror_sync.ps1) (`.\scripts\mirror_sync.ps1 -DryRun`).
 
 ---
@@ -71,6 +71,8 @@ Created in **Miami Beach, FL (`305`)** by **Jasmel Acosta** ([`@jasmelacosta`](h
 
 ---
 
-## 📄 License
+## 📄 License & Independence Disclaimer
 
 Released under the [**MIT License**](./LICENSE) — free for commercial, personal, educational, and local use.
+
+> **Disclaimer:** 305 Open AI is an independent educational community project based in Miami Beach, FL. It is **not affiliated with, sponsored by, or endorsed by** OpenAI, Inc., xAI, Microsoft, GitHub, SourceForge, Codeberg, or any other listed third-party organization. All product names and trademarks belong to their respective owners. Guides are informational only and do not constitute legal, medical, regulatory, or financial compliance advice; always review software licenses and organizational policies before deployment.

@@ -34,9 +34,9 @@
         "tag": "Open GIS",
         "color": "#7BAE7F",
         "subs": {
-          "en": "1. Load open elevation terrain + official GPX course data.",
-          "es": "1. Carga terreno abierto y rutas GPX oficiales del evento.",
-          "ht": "1. Chaje done elevasyon ouvè ak tras GPX ofisyèl kous la."
+          "en": "1. Load open elevation terrain + public GPX route data.",
+          "es": "1. Carga terreno abierto y rutas GPX públicas del evento.",
+          "ht": "1. Chaje done elevasyon ouvè ak tras GPX piblik kous la."
         }
       },
       {
@@ -142,7 +142,7 @@
       "rank": 3,
       "icon_letters": "OS",
       "name": "Open GIS + FFmpeg Telemetry",
-      "badge": "100% Open Tooling • Zero Proprietary Lock-In",
+      "badge": "Open Tooling • Open Tooling",
       "subtitle": "Combine open elevation datasets, Blender camera paths, and FFmpeg overlays on any PC.",
       "sub_es": "ES: Une datos abiertos de elevación, cámaras en Blender y overlays FFmpeg en tu PC.",
       "sub_ht": "HT: Konekte done elevasyon ouvè, kamera Blender ak videyo FFmpeg sou pwòp PC w.",
@@ -151,7 +151,7 @@
       "active_index": 4,
       "center_headline": "Open-Source Spatial Video Engine",
       "center_metrics": [
-        { "label": "Cost", "value": "$0.00" },
+        { "label": "Cost", "value": "Core Free" },
         { "label": "Frame Rate", "value": "60 FPS" },
         { "label": "License", "value": "Open Stack" }
       ],

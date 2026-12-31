@@ -61,7 +61,7 @@ def render_youtube_banner(out_path: Path) -> None:
     _draw_centered_text(draw, w // 2, 430, "MIAMI BEACH  •  MIT OPEN SOURCE  •  FREE LOCAL AI", _load_font(24, "bold"), ACCENT_ORANGE)
     _draw_centered_text(draw, w // 2, 476, "305 Open AI", _load_font(92, "bold"), TEXT_LIGHT)
 
-    hl = "Simple AI Diagrams for Everyday People & Developers  •  $0/mo Offline Models"
+    hl = "Simple AI Diagrams for Everyday People & Developers  •  Open-Source Local Guides"
     f_sub = _load_font(26, "semibold")
     hw = _text_width(draw, hl, f_sub) + 44
     hx0 = (w - hw) // 2
@@ -72,9 +72,17 @@ def render_youtube_banner(out_path: Path) -> None:
         draw,
         w // 2,
         686,
-        "github.com/Pablodd1/305-open-ai  •  aidynamic.pro  •  @racepreview (RacePath3D)  •  buildingapp.us  •  305business.llc",
+        "pablodd1.github.io/305-open-ai  •  aidynamic.pro  •  @racepreview (RacePath3D)  •  buildingapp.us  •  305business.llc",
         _load_font(20, "regular"),
         (195, 189, 178),
+    )
+    _draw_centered_text(
+        draw,
+        w // 2,
+        724,
+        "Independent educational community project — not affiliated with third-party tool or model vendors.",
+        _load_font(16, "regular"),
+        (146, 140, 132),
     )
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(out_path, quality=95)
