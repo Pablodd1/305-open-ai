@@ -19,11 +19,11 @@ from latin_audio import SAMPLE_RATE
 
 DEFAULT_VOICE = "en-US-BrianMultilingualNeural"
 FALLBACK_VOICES = ("en-US-BrianMultilingualNeural", "en-US-SteffanNeural", "en-US-ChristopherNeural", "en-US-BrianNeural")
-DEFAULT_RATE = "+13%"
-DEFAULT_PITCH = "-4Hz"
-LEAD_IN_S = 0.14
-TAIL_PAD_S = 0.24
-MIN_STAGE_S = 3.4
+DEFAULT_RATE = "+14%"
+DEFAULT_PITCH = "-6Hz"
+LEAD_IN_S = 0.12
+TAIL_PAD_S = 0.22
+MIN_STAGE_S = 3.2
 
 
 def _default_stage_script(topic: dict) -> list[str]:
@@ -74,13 +74,14 @@ async def _synth_segment_mp3(
 
 
 def _decode_mp3_to_pcm_stereo(mp3_path: Path, wav_path: Path) -> np.ndarray:
-    # Warm SM7B-style broadcast vocal chain: chest warmth at 130Hz, de-box at 280Hz,
-    # subtle intimacy at 3.4kHz, and gentle 11kHz rolloff to remove digital TTS sheen.
+    # Warm SM7B-style intense broadcast vocal chain: deep chest resonance at 125Hz,
+    # de-box at 280Hz, intimate presence at 3.4kHz, subtle punchy compression, 11kHz rolloff.
     vocal_eq = (
-        "highpass=f=70,"
-        "equalizer=f=130:width_type=o:width=1.2:g=3.2,"
-        "equalizer=f=280:width_type=o:width=1.0:g=-1.5,"
-        "equalizer=f=3400:width_type=o:width=1.1:g=1.8,"
+        "highpass=f=68,"
+        "equalizer=f=125:width_type=o:width=1.2:g=3.6,"
+        "equalizer=f=280:width_type=o:width=1.0:g=-1.8,"
+        "equalizer=f=3400:width_type=o:width=1.1:g=2.0,"
+        "acompressor=threshold=-18dB:ratio=3:attack=8:release=110,"
         "lowpass=f=11000"
     )
     cmd = [
@@ -151,8 +152,8 @@ def mix_voiceover_with_ducked_music(
     stage_durations: list[float],
     music_wav_path: Path,
     out_wav_path: Path,
-    music_idle_gain: float = 0.55,
-    music_duck_gain: float = 0.16,
+    music_idle_gain: float = 0.24,
+    music_duck_gain: float = 0.075,
 ) -> Path:
     """Place stage voiceovers on timeline and smoothly duck the mild Latin bossa music bed."""
     total_samples = int(round(sum(stage_durations) * SAMPLE_RATE))

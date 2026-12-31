@@ -1,11 +1,11 @@
 {
   "slug": "miami-local-ai-use-cases",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI LAB • EN / ES / HT",
   "keyword": "MIAMI",
   "cover": {
     "kicker": "REAL MIAMI WORKFLOWS • MIT & FREE LOCAL AI",
     "title_line_1": "5 Real Local AI Builds",
-    "subtitle_line_1": "how everyday people & devs save",
+    "subtitle_line_1": "how everyday people & devs build with",
     "subtitle_highlight": "open-source tools on local hardware",
     "trilingual_tag": "ES: Reduce costos con IA local  •  HT: Redwi frè ak IA lokal sou PC w",
     "bars": [
@@ -21,7 +21,15 @@
     "hook_title": "4 Free AI Workflows Anyone Can Run",
     "hook_highlight": "No Coding Needed • Dev Upgradeable",
     "card_title": "From Everyday Laptop to Full Automation",
-    "card_badge": "Free Core Tools Open Models • MIT & Apache 2.0",
+    "card_badge": "Free Core Open Models • MIT & Apache 2.0",
+    "voice_script": [
+      "AI isn't just hype on a feed — Miami teams are using open-source models to solve real operational bottlenecks right now.",
+      "One: offline meeting and voice notes with MIT-licensed Faster-Whisper. Audio stays on your machine while drafts appear in seconds.",
+      "Two: private document search. Drop PDFs and manuals into Jan.ai or Meilisearch and pull cited answers fast.",
+      "Three: three-D spatial previews — from marathon course reconnaissance on RacePath3D to structural models at Building Innovation AI.",
+      "Four: local workflow prototypes pairing Ollama with self-hosted scripts that run on your own schedule.",
+      "Save this playbook before your next project. Drop MIAMI below, and explore the links in our bio at 305 Open AI Lab."
+    ],
     "hook_subs": {
       "en": "4 real ways Miami businesses & creators build locally with open-source AI.",
       "es": "4 formas reales en que negocios en Miami reducen costos recurrentes con IA local.",

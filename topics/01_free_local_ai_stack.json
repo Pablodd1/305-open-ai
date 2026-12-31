@@ -24,12 +24,12 @@
     "card_title": "Local-First AI Blueprint",
     "card_badge": "MIT & Apache 2.0 • Everyday + Dev Friendly",
     "voice_script": [
-      "Hey Miami! Welcome to 305 Open AI Lab. Here's how to run AI tools right on your own laptop — with free core open-source software!",
-      "Step one: explore independent hubs like GitHub, SourceForge, Codeberg, and xAI public releases — no single vendor lock-in.",
-      "Step two: pick your path. Everyday users love Jan.ai or LM Studio with no coding needed, while developers can launch Ollama in seconds.",
-      "Step three: download open weights like Qwen 3, Llama, or Faster-Whisper to process text and audio locally and cut down cloud reliance.",
-      "And step four: organize your own code and notes locally with MIT-licensed Gitea. Simple, practical, and built for you!",
-      "Save this blueprint right now, drop LOCAL in the comments, and explore the starter links in our bio at 305 Open AI Lab!"
+      "Most people think serious AI only lives in expensive clouds. It doesn't. Right here in Miami, you can run open-source AI directly on your own laptop.",
+      "One: stop relying on a single gatekeeper. Pull open tools from GitHub, SourceForge, Codeberg, and public Apache-two-point-zero releases.",
+      "Two: choose your lane. No code? Open Jan.ai or LM Studio in seconds. Builder? Launch Ollama straight from your terminal.",
+      "Three: run open weights like Qwen 3, Llama, and Faster-Whisper locally — keeping drafts on your machine and cutting cloud dependence.",
+      "Four: lock in full ownership of your code and notes with MIT-licensed Gitea. Fast. Local. Yours to inspect.",
+      "Save this blueprint right now. Drop LOCAL below, and grab the starter links in our bio at 305 Open AI Lab."
     ],
     "hook_subs": {
       "en": "Want lower cloud bills? run private AI free on your laptop.",

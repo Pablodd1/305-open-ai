@@ -15,7 +15,7 @@ from pathlib import Path
 import subprocess
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from latin_audio import generate_mild_latin_bossa_wav
+from latin_audio import generate_dramatic_latin_pulse_wav, generate_mild_latin_bossa_wav
 from voiceover import (
     DEFAULT_PITCH,
     DEFAULT_RATE,
@@ -691,8 +691,11 @@ def encode_animated_diagram_reel(
         stage_durations = base_durations
 
     total_duration = sum(stage_durations)
-    music_wav_path = out_dir / f"mild_latin_{topic['slug']}.wav"
-    generate_mild_latin_bossa_wav(music_wav_path, duration_s=total_duration, bpm=84.0)
+    music_wav_path = out_dir / f"dramatic_latin_{topic['slug']}.wav"
+    if with_voice:
+        generate_dramatic_latin_pulse_wav(music_wav_path, duration_s=total_duration, bpm=96.0)
+    else:
+        generate_mild_latin_bossa_wav(music_wav_path, duration_s=total_duration, bpm=84.0)
     write_trilingual_srt_files(topic, out_dir, stage_durations=stage_durations)
 
     if with_voice:

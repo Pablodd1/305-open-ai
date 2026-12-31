@@ -1,6 +1,6 @@
 {
   "slug": "open-source-github-alternatives",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI LAB • EN / ES / HT",
   "keyword": "HUBS",
   "cover": {
     "kicker": "BEYOND GITHUB • MIT & OPEN SOURCE",
@@ -22,6 +22,14 @@
     "hook_highlight": "MIT Tools • Free Local AI • Agentic Git",
     "card_title": "Where Open Builders Ship in 2026",
     "card_badge": "Everyday Installers + Developer Git Mirrors",
+    "voice_script": [
+      "What happens when every line of your work lives on one single platform? Smart builders never take that gamble.",
+      "One: SourceForge — running since nineteen ninety-nine. Direct desktop installers for non-coders, plus automatic Git mirrors.",
+      "Two: Codeberg. Non-profit, ad-free Git hosting built strictly for open-source licenses like MIT and Apache.",
+      "Three: Gitea under the MIT license. Spin up your own private Git server on a small box in minutes.",
+      "Four: xAI's public Apache-two-point-zero Grok Build and Origin — built for high-speed agent workflows you can actually read.",
+      "Mirror once. Stay independent. Save this map, drop HUBS below, and check our bio at 305 Open AI Lab."
+    ],
     "hook_subs": {
       "en": "GitHub isn't the only home for free MIT apps & AI models.",
       "es": "GitHub no es el único lugar con apps MIT e IA gratuita.",
