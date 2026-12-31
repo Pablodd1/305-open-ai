@@ -1,0 +1,71 @@
+# Miami Beach Open AI — Free Local Models, MIT Tools & Minimalist Diagram Studio 🌴
+
+> **100% Free • MIT Licensed • Runs Locally on Your Laptop • Built in Miami Beach (`305`) for Everyday Users & Developers**
+
+Most people still pay $100–$300/month for cloud AI subscriptions without realizing they can run powerful **MIT and Apache-2.0 open-source AI models locally for $0**—privately, offline, and without sending personal or business data to third-party servers.
+
+This open-source repository provides:
+1. **A Plain-English Directory of Free Local AI Tools** (with both **1-Click No-Code Apps** for everyday users and **CLI / Docker Stacks** for developers).
+2. **A Guide to GitHub & Independent Open-Source Code Hubs** (**SourceForge**, **Codeberg**, **Gitea**, **Hugging Face**, and **Elon Musk / xAI's Origin & Grok Build** open-source releases).
+3. **An Automated Minimalist Diagram Content Factory (`src/`)** that generates `1080×1440` (`3:4`) diagram carousels and `1080×1920` (`9:16`) step-by-step animated diagram explanation videos scored with **very mild procedural Latin / bossa acoustic guitar music** (`0` copyright risk).
+
+---
+
+## 🧭 1. Run Free Local AI Today (Everyday Users vs. Developers)
+
+| What You Want to Do | Everyday User (No Coding — 1-Click App) | Developer / Builder (CLI & Self-Hosted) | License |
+| :--- | :--- | :--- | :--- |
+| **Private ChatGPT on Your Laptop** | [**LM Studio**](https://lmstudio.ai) or [**Jan.ai**](https://jan.ai) *(AGPL/Apache)* | [**Ollama**](https://github.com/ollama/ollama) (`ollama run qwen3`) + [**Open WebUI**](https://github.com/open-webui/open-webui) | **MIT** (Ollama) |
+| **Transcribe Meetings, Audio & Video** | **Buzz** (offline desktop speech-to-text) | [**Faster-Whisper**](https://github.com/SYSTRAN/faster-whisper) (`distil-large-v3`) | **MIT** |
+| **Host Your Own Code & Docs** | [**Codeberg.org**](https://codeberg.org) / [**SourceForge**](https://sourceforge.net) | [**Gitea**](https://github.com/go-gitea/gitea) (self-hosted in 1 binary) | **MIT** (Gitea) |
+| **AI Coding & Agentic Repos** | Desktop AI editors connected to local Ollama | [**xAI Grok Build**](https://github.com/xai-org) / **Origin** & local CLI agents | **Apache 2.0 / MIT** |
+| **Fast Local Search & Web Analytics** | Self-hosted dashboard templates | [**Meilisearch**](https://github.com/meilisearch/meilisearch) & [**Umami**](https://github.com/umami-software/umami) | **MIT** |
+
+---
+
+## 🌐 2. Beyond GitHub: Open-Source & Agentic Repository Hubs
+
+Don't rely on a single platform. Every tool and template in this project is **MIT-licensed** and designed to mirror cleanly across:
+- **GitHub** (`https://github.com/Pablodd1`) — Main developer discovery & star graph.
+- **Origin & xAI Open Source (`xai-org` / `Grok Build` / `Grokipedia`)** — Elon Musk / SpaceX / xAI ecosystem's agent-era Git & open-weights movement (`grok-1`, `grok-build` under Apache 2.0).
+- **SourceForge (`sourceforge.net`)** — Classic open-source powerhouse (founded 1999) with direct desktop downloads for non-coders and automatic GitHub sync.
+- **Codeberg (`codeberg.org`)** — Non-profit open-source Git host powered by Forgejo, dedicated strictly to free/open-source licenses (MIT, Apache, GPL).
+- **Gitea (`gitea.com`)** — MIT-licensed self-hosted Git platform you can run on your own local server or Miami VPS.
+- **Hugging Face (`huggingface.co`)** — Open-weights hub for downloading free local models (`Qwen`, `Llama`, `DeepSeek`, `Mistral`, `Whisper`, `Flux`).
+
+---
+
+## 🎨 3. Quick Start — Minimalist Diagram Carousel & Mild Latin Video Generator
+
+Generate crisp `1080×1440` (`3:4`) minimalist diagram carousels and `1080×1920` (`9:16`) silent animated diagram reels with gentle procedural Latin bossa guitar audio:
+
+```powershell
+# Render a full 3:4 carousel + 9:16 animated diagram reel + mild Latin WAV/MP4 from any topic JSON:
+python src/diagram_studio.py --topic topics/01_free_local_ai_stack.json --out outputs/01_free_local_ai_stack
+```
+
+### Output Structure
+- `outputs/<slug>/carousel/slide_01.png` ... `slide_08.png` — High-resolution `1080×1440` (`3:4`) minimalist warm-cream + dark-architecture-card carousel slides.
+- `outputs/<slug>/reel_<slug>.mp4` — `1080×1920` (`9:16`) H.264 + AAC animated diagram explanation video with mild nylon-string Latin bossa background audio (`-21 LUFS`).
+- `outputs/<slug>/caption_instagram.txt` & `caption_youtube.txt` — Ready-to-paste captions with comment hooks and full Miami ecosystem cross-links.
+
+---
+
+## 🔗 4. Miami Beach AI & 3D Builder Ecosystem (Backlinks & Projects)
+
+Created in **Miami Beach, FL (`305`)** by **Jasmel Acosta** ([`@jasmelacosta`](https://www.instagram.com/jasmelacosta/) | [YouTube `@jasmelacosta3420`](https://www.youtube.com/@jasmelacosta3420)) and the **AI Dynamic Pro** engineering ecosystem:
+
+- **AI Dynamic Pro / AI Dynamics** — Enterprise & SMB AI Systems: [https://www.aidynamic.pro](https://www.aidynamic.pro) | [https://aidynamics.art](https://aidynamics.art) | IG [`@aidynamicspro`](https://www.instagram.com/aidynamicspro/)
+- **RacePath3D — 3D Race Preview & Course Reconnaissance** — 3D marathon, half-marathon & triathlon elevation reconnaissance: IG [`@racepreview`](https://www.instagram.com/racepreview/) | YouTube [`@Cuasarx2`](https://www.youtube.com/@Cuasarx2) | Endurance Lab [https://apexstridelab.com](https://apexstridelab.com) ([`@apexstridelab`](https://www.instagram.com/apexstridelab/), [`@miamiendurancetesting`](https://www.instagram.com/miamiendurancetesting/))
+- **Building Innovation AI (3D Structural & Property AI)** — [https://buildingapp.us](https://buildingapp.us) | [https://www.building-innovation.us](https://www.building-innovation.us) | IG [`@building.innovation`](https://www.instagram.com/building.innovation/)
+- **CEDEXX** — Healthcare & Operations Intelligence: [https://www.cedexx.net](https://www.cedexx.net) | IG [`@cedexx`](https://www.instagram.com/cedexx/) | YouTube [`@Cedexx-bettercare`](https://www.youtube.com/@Cedexx-bettercare)
+- **AI Medical Scribers (AIMS)** — Ambient Clinical Documentation AI: [https://aimedicalscriber.com](https://aimedicalscriber.com) | [https://aiscribers.com](https://aiscribers.com) | IG [`@aiscribers`](https://www.instagram.com/aiscribers/)
+- **Miami Beach Medical Billing (MBMB)** — Revenue Cycle & Medical Billing: [https://medicalbillingmb.com](https://medicalbillingmb.com) | IG [`@medicalbillingmiami`](https://www.instagram.com/medicalbillingmiami/) | YouTube [`@MiamiBeachMB`](https://www.youtube.com/@MiamiBeachMB)
+- **HotelRateIntel** — Hospitality Rate & Competitive Intelligence: [https://hotelrateintel.com](https://hotelrateintel.com) | IG [`@hotelrateintel`](https://www.instagram.com/hotelrateintel/)
+- **305 Business** — Miami Business Formation & Growth: [https://305business.llc](https://305business.llc) | IG [`@305business`](https://www.instagram.com/305business/)
+
+---
+
+## 📄 License
+
+Released under the [**MIT License**](./LICENSE) — free for commercial, personal, educational, and local use.

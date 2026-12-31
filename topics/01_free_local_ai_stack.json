@@ -1,0 +1,163 @@
+{
+  "slug": "free-local-ai-stack",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI",
+  "cover": {
+    "kicker": "GITHUB + OPEN-SOURCE ALTERNATIVES • $0/MO",
+    "title_line_1": "6 Free Local AI Tools",
+    "subtitle_line_1": "from 1-click everyday apps to",
+    "subtitle_highlight": "full autonomous local systems",
+    "bars": [
+      { "rank": 1, "label": "Jan / LMS", "short": "JL", "score": 32 },
+      { "rank": 2, "label": "Whisper", "short": "FW", "score": 44 },
+      { "rank": 3, "label": "Ollama", "short": "OL", "score": 57 },
+      { "rank": 4, "label": "Gitea", "short": "GT", "score": 71 },
+      { "rank": 5, "label": "Codeberg", "short": "CB", "score": 85 },
+      { "rank": 6, "label": "GrokBuild", "short": "GB", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • OPEN-SOURCE AI GUIDE",
+    "hook_title": "Run AI Free on Your Laptop",
+    "hook_highlight": "Zero Cloud Bills • MIT Open Source",
+    "card_title": "Local-First AI Blueprint",
+    "card_badge": "MIT & Apache 2.0 • Everyday + Dev Friendly",
+    "steps": [
+      {
+        "step": "01",
+        "name": "Open Hubs",
+        "detail": "GitHub • SourceForge • Codeberg • xAI",
+        "tag": "No Lock-In",
+        "color": "#7BAE7F"
+      },
+      {
+        "step": "02",
+        "name": "1-Click Engine",
+        "detail": "LM Studio (No-Code) or Ollama (MIT CLI)",
+        "tag": "Everyday + Dev",
+        "color": "#E07A5F"
+      },
+      {
+        "step": "03",
+        "name": "Free Weights",
+        "detail": "Qwen 3 • Llama • Faster-Whisper Offline",
+        "tag": "100% Private",
+        "color": "#E9C46A"
+      },
+      {
+        "step": "04",
+        "name": "Own Everything",
+        "detail": "Self-host with Gitea (MIT) • $0/month",
+        "tag": "Miami 305 Stack",
+        "color": "#5B9BD5"
+      }
+    ],
+    "everyday_cmd": "Everyday user: Download Jan.ai or LM Studio -> click 1 model -> chat offline",
+    "dev_cmd": "Developer CLI: ollama run qwen3  |  git clone (MIT License)",
+    "cta_text": "Save this blueprint • Comment \"LOCAL\" for all free links"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "OL",
+      "name": "Ollama + Open WebUI",
+      "badge": "MIT License • 130k+ GitHub Stars • $0/mo",
+      "subtitle": "Run ChatGPT-class models privately on your own laptop with zero cloud bills or data leaks.",
+      "window_status": "local engine active • offline ready",
+      "pipeline": ["download", "pick model", "local GPU/CPU", "private chat", "connect docs", "$0/mo"],
+      "active_index": 3,
+      "center_headline": "100% Local Private AI Workspace",
+      "center_metrics": [
+        { "label": "Monthly Cost", "value": "$0.00" },
+        { "label": "Privacy", "value": "100% Offline" },
+        { "label": "License", "value": "MIT Open" }
+      ],
+      "cursors": [
+        { "label": "Everyday User", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Developer API", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Zero Cloud Bill", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Local Files", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Install LM Studio or Jan.ai -> 1-click download",
+      "dev_path": "CLI: ollama run qwen3:8b"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "FW",
+      "name": "Faster-Whisper",
+      "badge": "MIT License • Local Voice & Video AI",
+      "subtitle": "Transcribe meetings, lectures, and reels locally in seconds with word-level accuracy.",
+      "window_status": "audio engine • 4x faster local inference",
+      "pipeline": ["audio/video", "clean voice", "transcribe", "sentence snap", "captions", "export"],
+      "active_index": 4,
+      "center_headline": "Studio Transcription Without Cloud Uploads",
+      "center_metrics": [
+        { "label": "Speed", "value": "4x Faster" },
+        { "label": "Accuracy", "value": "Word-Level" },
+        { "label": "License", "value": "MIT Free" }
+      ],
+      "cursors": [
+        { "label": "Creators", "color": "#D48C9A", "pos": "top_left" },
+        { "label": "Clinicians & Biz", "color": "#7BAE7F", "pos": "top_right" },
+        { "label": "Offline Audio", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "MIT Code", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Buzz Desktop App (drag & drop MP4/MP3)",
+      "dev_path": "Python: pip install faster-whisper"
+    },
+    {
+      "rank": 3,
+      "icon_letters": "CB",
+      "name": "SourceForge + Codeberg + Gitea",
+      "badge": "MIT & FOSS GitHub Alternatives • Since 1999",
+      "subtitle": "Discover, mirror, and self-host MIT open-source software beyond Microsoft GitHub.",
+      "window_status": "3 independent open-source mirrors synced",
+      "pipeline": ["write code", "MIT license", "GitHub push", "Codeberg sync", "SourceForge", "Gitea VPS"],
+      "active_index": 4,
+      "center_headline": "Own Your Code & Downloads Everywhere",
+      "center_metrics": [
+        { "label": "SourceForge", "value": "Est. 1999" },
+        { "label": "Codeberg", "value": "Non-Profit" },
+        { "label": "Gitea Server", "value": "MIT License" }
+      ],
+      "cursors": [
+        { "label": "1-Click Installers", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Git Mirror", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Self-Hosted", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Zero Lock-In", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Browse SourceForge.net ready-to-run installers",
+      "dev_path": "Self-Host: docker run gitea/gitea:latest"
+    },
+    {
+      "rank": 4,
+      "icon_letters": "GB",
+      "name": "Origin & xAI Grok Build",
+      "badge": "Apache 2.0 Open Source • Agentic Git Era",
+      "subtitle": "Elon Musk & xAI's open-source push: auditable local CLI coding agents and high-speed Git.",
+      "window_status": "agentic repo workflow • local audit mode",
+      "pipeline": ["spec", "local repo", "agent swarm", "audit diff", "verify tests", "ship clean"],
+      "active_index": 3,
+      "center_headline": "Next-Gen Agentic Repos & Open Weights",
+      "center_metrics": [
+        { "label": "Grok Build", "value": "Apache 2.0" },
+        { "label": "Grok-1 Weights", "value": "314B Open" },
+        { "label": "Auditability", "value": "Local Rust" }
+      ],
+      "cursors": [
+        { "label": "AI Builders", "color": "#E05A2B", "pos": "top_left" },
+        { "label": "Open Weights", "color": "#7BAE7F", "pos": "top_right" },
+        { "label": "Code Audit", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Agent Git", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Explore: Grokipedia & HuggingFace xai-org open releases",
+      "dev_path": "GitHub: github.com/xai-org"
+    }
+  ],
+  "cta_slide": {
+    "title": "Start With 1 Free Tool Today",
+    "highlight": "100% MIT Open-Source Starter Pack",
+    "subtitle": "Built in Miami Beach for everyday people & developers who want real AI ownership.",
+    "keyword": "LOCAL",
+    "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"
+  }
+}

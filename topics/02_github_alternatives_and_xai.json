@@ -1,0 +1,138 @@
+{
+  "slug": "open-source-github-alternatives",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI",
+  "cover": {
+    "kicker": "BEYOND MICROSOFT GITHUB • MIT & OPEN SOURCE",
+    "title_line_1": "5 Open-Source Hubs",
+    "subtitle_line_1": "from classic 1999 downloads to",
+    "subtitle_highlight": "xAI & self-hosted agentic Git",
+    "bars": [
+      { "rank": 1, "label": "SourceForge", "short": "SF", "score": 38 },
+      { "rank": 2, "label": "HuggingFace", "short": "HF", "score": 53 },
+      { "rank": 3, "label": "Codeberg", "short": "CB", "score": 68 },
+      { "rank": 4, "label": "Gitea MIT", "short": "GT", "score": 84 },
+      { "rank": 5, "label": "xAI / Origin", "short": "XA", "score": 100 }
+    ]
+  },
+  "reel": {
+    "hook_kicker": "MIAMI BEACH • OPEN CODE & AI STUDY",
+    "hook_title": "5 Alternatives to GitHub",
+    "hook_highlight": "MIT Tools • Free Local AI • Agentic Git",
+    "card_title": "Where Open Builders Ship in 2026",
+    "card_badge": "Everyday Installers + Developer Git Mirrors",
+    "steps": [
+      {
+        "step": "01",
+        "name": "SourceForge (1999)",
+        "detail": "1-click free installers for everyday users + GitHub sync",
+        "tag": "Classic FOSS",
+        "color": "#7BAE7F"
+      },
+      {
+        "step": "02",
+        "name": "Codeberg.org",
+        "detail": "Non-profit ad-free Git host strictly for MIT/FOSS repos",
+        "tag": "Community",
+        "color": "#5B9BD5"
+      },
+      {
+        "step": "03",
+        "name": "Gitea (MIT License)",
+        "detail": "Run your own private GitHub on a laptop or $5 VPS",
+        "tag": "100% Yours",
+        "color": "#E9C46A"
+      },
+      {
+        "step": "04",
+        "name": "Origin & xAI Grok Build",
+        "detail": "Elon Musk / xAI Apache-2.0 agent code & high-speed Git",
+        "tag": "Agent Era",
+        "color": "#E05A2B"
+      }
+    ],
+    "everyday_cmd": "Everyday user: Grab 1-click MIT desktop apps on SourceForge & HuggingFace",
+    "dev_cmd": "Developer CLI: git push origin --mirror  |  gitea web",
+    "cta_text": "Save this guide • Comment \"HUBS\" for the full MIT directory"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "icon_letters": "SF",
+      "name": "SourceForge",
+      "badge": "Founded 1999 • Older Than GitHub • Free Apps",
+      "subtitle": "The classic open-source directory where non-coders download ready-to-run MIT apps in 1 click.",
+      "window_status": "auto-synced with GitHub releases",
+      "pipeline": ["MIT repo", "build app", "GitHub tag", "SF auto-sync", "1-click .exe", "SEO link"],
+      "active_index": 4,
+      "center_headline": "No-Code Downloads + High-Authority Mirrors",
+      "center_metrics": [
+        { "label": "Founded", "value": "1999" },
+        { "label": "For Users", "value": "1-Click App" },
+        { "label": "Git Sync", "value": "Automatic" }
+      ],
+      "cursors": [
+        { "label": "Everyday Users", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "MIT Projects", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "Free Mirrors", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Backlink SEO", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "No-Code: Download ready Windows/Mac installers directly",
+      "dev_path": "Mirror: Import GitHub repo URL in 60 seconds"
+    },
+    {
+      "rank": 2,
+      "icon_letters": "CB",
+      "name": "Codeberg + Gitea",
+      "badge": "MIT & Non-Profit FOSS • Zero Platform Lock-In",
+      "subtitle": "Host public open-source code on non-profit Codeberg, or run MIT-licensed Gitea on your own server.",
+      "window_status": "independent Git remotes active",
+      "pipeline": ["local git", "MIT license", "Codeberg.org", "Gitea VPS", "CI runner", "full control"],
+      "active_index": 3,
+      "center_headline": "Independent Open-Source Code Ownership",
+      "center_metrics": [
+        { "label": "Gitea License", "value": "MIT" },
+        { "label": "RAM Needed", "value": "<256 MB" },
+        { "label": "Ads / Tracking", "value": "Zero" }
+      ],
+      "cursors": [
+        { "label": "Non-Profit", "color": "#7BAE7F", "pos": "top_left" },
+        { "label": "Self-Hosted", "color": "#E05A2B", "pos": "top_right" },
+        { "label": "MIT Core", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Miami VPS", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Free Account: codeberg.org (clean, fast, ad-free)",
+      "dev_path": "CLI: git remote add codeberg https://codeberg.org/..."
+    },
+    {
+      "rank": 3,
+      "icon_letters": "XA",
+      "name": "Origin & xAI Grok Build",
+      "badge": "Apache 2.0 • Musk / xAI Agentic Ecosystem",
+      "subtitle": "Built for high-speed AI coding swarms alongside xAI's open-sourced 844k-line Rust CLI and Grok-1.",
+      "window_status": "agentic git + local rust audit",
+      "pipeline": ["prompt", "agent branch", "local build", "diff audit", "fast merge", "open weights"],
+      "active_index": 4,
+      "center_headline": "Git Reimagined for Autonomous AI Builders",
+      "center_metrics": [
+        { "label": "Grok Build", "value": "Apache 2.0" },
+        { "label": "Codebase", "value": "844k Rust" },
+        { "label": "Grok-1", "value": "Open MoE" }
+      ],
+      "cursors": [
+        { "label": "Agent Swarms", "color": "#E05A2B", "pos": "top_left" },
+        { "label": "Auditable", "color": "#7BAE7F", "pos": "top_right" },
+        { "label": "Open Weights", "color": "#E9C46A", "pos": "bottom_right" },
+        { "label": "Grokipedia", "color": "#5B9BD5", "pos": "bottom_left" }
+      ],
+      "everyday_path": "Explore: Grokipedia & open AI model comparisons",
+      "dev_path": "Audit & Build: github.com/xai-org"
+    }
+  ],
+  "cta_slide": {
+    "title": "Mirror Once, Reach Everyone",
+    "highlight": "GitHub + SourceForge + Codeberg + Local AI",
+    "subtitle": "Miami Beach open-source engineering connecting everyday people with free AI tools.",
+    "keyword": "HUBS",
+    "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"
+  }
+}
