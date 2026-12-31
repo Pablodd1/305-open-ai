@@ -81,17 +81,24 @@ function Push-ToRemote {
 }
 
 # Verify we are inside a git repository
-git rev-parse --is-inside-work-tree | Out-Null
-if ($LASTEXITCODE -ne 0) {
+$prevPref = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+$inRepo = git rev-parse --is-inside-work-tree 2>&1
+$revParseCode = $LASTEXITCODE
+$ErrorActionPreference = $prevPref
+if ($revParseCode -ne 0 -or ($inRepo | Out-String).Trim() -ne "true") {
     throw "Current directory is not a Git repository."
 }
 
 $targets = [ordered]@{}
 
 if ([string]::IsNullOrWhiteSpace($GitHubUrl)) {
-    $originUrl = (git remote get-url origin 2>$null)
-    if ($LASTEXITCODE -eq 0 -and -not [string]::IsNullOrWhiteSpace($originUrl)) {
-        $targets["origin"] = $originUrl.Trim()
+    $existingRemotes = @(git remote)
+    if ($existingRemotes -contains "origin") {
+        $originUrl = (git remote get-url origin)
+        if ($LASTEXITCODE -eq 0 -and -not [string]::IsNullOrWhiteSpace($originUrl)) {
+            $targets["origin"] = $originUrl.Trim()
+        }
     }
 } else {
     $targets["origin"] = $GitHubUrl.Trim()

@@ -5,11 +5,13 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
 import wave
 import xml.etree.ElementTree as ET
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -20,7 +22,11 @@ from diagram_studio import (  # noqa: E402
     REEL_H,
     REEL_STAGES,
     REEL_W,
+    SCALE,
+    _fit_font,
+    _text_width,
     render_cover_slide,
+    render_cta_slide,
     render_reel_keyframe,
     write_social_captions,
     write_trilingual_srt_files,
@@ -42,13 +48,25 @@ class TestDiagramStudio(unittest.TestCase):
         self.assertEqual(len(set(keywords)), 10, "Topic CTA keywords must be unique")
 
     def test_cover_slide_and_reel_dimensions_all_packs(self) -> None:
+        probe_draw = ImageDraw.Draw(Image.new("RGB", (100, 100)))
         for path, topic in zip(self.topic_files, self.topics):
             with self.subTest(topic=path.name):
                 total_slides = len(topic["items"]) + 2
                 slide = render_cover_slide(topic, total_slides=total_slides)
                 self.assertEqual(slide.size, (CAROUSEL_W, CAROUSEL_H))
+                cta_slide = render_cta_slide(topic, total_slides=total_slides)
+                self.assertEqual(cta_slide.size, (CAROUSEL_W, CAROUSEL_H))
                 frame = render_reel_keyframe(topic, visible_steps=len(topic["reel"]["steps"]), show_cta=True)
                 self.assertEqual(frame.size, (REEL_W, REEL_H))
+
+                # Verify auto-fitted headlines stay inside the 940px horizontal safe zone
+                for text, base_px in (
+                    (topic["cover"]["title_line_1"], 66),
+                    (topic["cta_slide"]["title"], 58),
+                    (topic["reel"]["hook_title"], 56),
+                ):
+                    fitted = _fit_font(probe_draw, text, base_px * SCALE, "bold", 940 * SCALE)
+                    self.assertLessEqual(_text_width(probe_draw, text, fitted), 940 * SCALE)
 
     def test_trilingual_captions_and_srts_all_packs(self) -> None:
         srt_time_re = re.compile(r"^\d{2}:\d{2}:\d{2},\d{3} --> \d{2}:\d{2}:\d{2},\d{3}$")
@@ -125,9 +143,15 @@ class TestDiagramStudio(unittest.TestCase):
         graph_types = {node.get("@type") for node in ld_data.get("@graph", [])}
         self.assertTrue({"Organization", "SoftwareSourceCode", "FAQPage", "BreadcrumbList"}.issubset(graph_types))
 
-        # Verify no invented AI meta tags
-        for forbidden in ("claude:instructions", "perplexity:source", "openai:title", "ai:bot", "llm-friendly"):
+        # Verify no invented AI meta tags & no raw Markdown backticks in HTML
+        for forbidden in ("claude:instructions", "perplexity:source", "openai:title", "ai:bot", "llm-friendly", "`@305openai`"):
             self.assertNotIn(forbidden, index_html.lower())
+
+        # Verify social preview card image exists and is referenced in OG + Twitter tags
+        self.assertTrue((docs / "og-card.png").exists(), "Missing docs/og-card.png for social cards")
+        self.assertIn('property="og:image"', index_html)
+        self.assertIn('name="twitter:image"', index_html)
+        self.assertIn("#RacePath3D", index_html)
 
         # Verify all 9 venture ecosystem domains/handles are linked in docs/index.html & docs/llms.txt
         required_ecosystem = [
@@ -164,6 +188,46 @@ class TestDiagramStudio(unittest.TestCase):
         mirror = (ROOT / "scripts" / "mirror_sync.ps1").read_text(encoding="utf-8")
         for hub in ("CodebergUrl", "SourceForgeUrl", "GiteaUrl", "-DryRun"):
             self.assertIn(hub, mirror)
+
+    def test_mirror_sync_script_without_origin_remote(self) -> None:
+        """Regression test: mirror_sync.ps1 must succeed when 'origin' is absent and pushing to bare mirrors."""
+        script = ROOT / "scripts" / "mirror_sync.ps1"
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            bare_cb = tmp_path / "codeberg.git"
+            bare_sf = tmp_path / "sourceforge.git"
+            work = tmp_path / "repo"
+            subprocess.run(["git", "init", "--bare", str(bare_cb)], check=True, capture_output=True)
+            subprocess.run(["git", "init", "--bare", str(bare_sf)], check=True, capture_output=True)
+            subprocess.run(["git", "init", "-b", "main", str(work)], check=True, capture_output=True)
+            subprocess.run(["git", "-C", str(work), "config", "user.email", "test@example.com"], check=True)
+            subprocess.run(["git", "-C", str(work), "config", "user.name", "Test"], check=True)
+            (work / "README.md").write_text("305 test\n", encoding="utf-8")
+            subprocess.run(["git", "-C", str(work), "add", "README.md"], check=True)
+            subprocess.run(["git", "-C", str(work), "commit", "-m", "init"], check=True, capture_output=True)
+
+            proc = subprocess.run(
+                [
+                    "powershell",
+                    "-NoProfile",
+                    "-ExecutionPolicy",
+                    "Bypass",
+                    "-File",
+                    str(script),
+                    "-CodebergUrl",
+                    str(bare_cb),
+                    "-SourceForgeUrl",
+                    str(bare_sf),
+                ],
+                cwd=str(work),
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(proc.returncode, 0, f"mirror_sync.ps1 failed:\nSTDOUT:\n{proc.stdout}\nSTDERR:\n{proc.stderr}")
+            # Verify commits landed in both bare mirrors
+            for bare in (bare_cb, bare_sf):
+                log = subprocess.run(["git", "--git-dir", str(bare), "rev-parse", "refs/heads/main"], capture_output=True, text=True)
+                self.assertEqual(log.returncode, 0, f"Branch main not pushed to {bare}")
 
 
 if __name__ == "__main__":

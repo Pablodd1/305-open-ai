@@ -70,6 +70,25 @@ def _text_width(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFo
     return int(bbox[2] - bbox[0])
 
 
+def _fit_font(
+    draw: ImageDraw.ImageDraw,
+    text: str,
+    base_size: int,
+    weight: str,
+    max_width: int,
+    min_size: int = 16,
+) -> ImageFont.FreeTypeFont:
+    """Return the largest font <= base_size whose rendered width fits within max_width."""
+    size = base_size
+    min_scaled = min_size * SCALE
+    step = max(2, 2 * SCALE)
+    font = _load_font(size, weight)
+    while size > min_scaled and _text_width(draw, text, font) > max_width:
+        size = max(min_scaled, size - step)
+        font = _load_font(size, weight)
+    return font
+
+
 def _draw_centered_text(
     draw: ImageDraw.ImageDraw,
     cx: int,
@@ -244,22 +263,26 @@ def render_cover_slide(topic: dict, total_slides: int) -> Image.Image:
     _draw_centered_text(draw, w // 2, 170 * SCALE, "</>", _load_font(35 * SCALE, "mono"), TEXT_LIGHT)
 
     cover = topic["cover"]
-    _draw_centered_text(draw, w // 2, 262 * SCALE, cover["title_line_1"], f_title, INK_BLACK)
-    _draw_centered_text(draw, w // 2, 356 * SCALE, cover["subtitle_line_1"], f_sub, INK_MUTED)
+    f_title_fit = _fit_font(draw, cover["title_line_1"], 66 * SCALE, "bold", 940 * SCALE)
+    f_sub_fit = _fit_font(draw, cover["subtitle_line_1"], 33 * SCALE, "regular", 940 * SCALE)
+    f_sub_b_fit = _fit_font(draw, cover["subtitle_highlight"], 33 * SCALE, "bold", 900 * SCALE)
+    _draw_centered_text(draw, w // 2, 262 * SCALE, cover["title_line_1"], f_title_fit, INK_BLACK)
+    _draw_centered_text(draw, w // 2, 356 * SCALE, cover["subtitle_line_1"], f_sub_fit, INK_MUTED)
 
     hl_text = cover["subtitle_highlight"]
-    hl_w = _text_width(draw, hl_text, f_sub_b)
+    hl_w = _text_width(draw, hl_text, f_sub_b_fit)
     hx0 = (w - hl_w) // 2 - 16 * SCALE
     draw.rounded_rectangle((hx0, 406 * SCALE, hx0 + hl_w + 32 * SCALE, 456 * SCALE), radius=12 * SCALE, fill=PEACH_HIGHLIGHT)
-    _draw_centered_text(draw, w // 2, 406 * SCALE, hl_text, f_sub_b, INK_BLACK)
+    _draw_centered_text(draw, w // 2, 406 * SCALE, hl_text, f_sub_b_fit, INK_BLACK)
 
     # 305 Trilingual ES + HT micro-ribbon on Cover
     tri_tag = cover.get("trilingual_tag", "")
     if tri_tag:
-        tw = min(920 * SCALE, _text_width(draw, tri_tag, f_tri) + 42 * SCALE)
+        f_tri_fit = _fit_font(draw, tri_tag, 19 * SCALE, "semibold", 878 * SCALE, min_size=13)
+        tw = min(920 * SCALE, _text_width(draw, tri_tag, f_tri_fit) + 42 * SCALE)
         tx0 = (w - tw) // 2
         draw.rounded_rectangle((tx0, 476 * SCALE, tx0 + tw, 518 * SCALE), radius=18 * SCALE, fill=PILL_WHITE, outline=(215, 209, 198), width=2 * SCALE)
-        _draw_centered_text(draw, w // 2, 484 * SCALE, tri_tag, f_tri, INK_TEAL_DARK)
+        _draw_centered_text(draw, w // 2, 484 * SCALE, tri_tag, f_tri_fit, INK_TEAL_DARK)
 
     bars = cover["bars"]
     n = len(bars)
@@ -322,7 +345,8 @@ def render_item_slide(topic: dict, item: dict, slide_idx: int, total_slides: int
     draw = ImageDraw.Draw(img)
     _draw_centered_text(draw, w // 2, 82 * SCALE, item["icon_letters"], f_icon, TEXT_LIGHT)
 
-    _draw_centered_text(draw, w // 2, 172 * SCALE, item["name"], f_title, INK_BLACK)
+    f_title_fit = _fit_font(draw, item["name"], 56 * SCALE, "bold", 940 * SCALE)
+    _draw_centered_text(draw, w // 2, 172 * SCALE, item["name"], f_title_fit, INK_BLACK)
 
     badge_txt = item["badge"]
     tw = _text_width(draw, badge_txt, f_pill)
@@ -431,13 +455,15 @@ def render_cta_slide(topic: dict, total_slides: int) -> Image.Image:
     f_small = _load_font(20 * SCALE, "regular")
 
     _draw_centered_text(draw, w // 2, 95 * SCALE, topic["brand_tag"], f_kicker, ACCENT_ORANGE)
-    _draw_centered_text(draw, w // 2, 155 * SCALE, cta["title"], f_title, INK_BLACK)
+    f_cta_title_fit = _fit_font(draw, cta["title"], 58 * SCALE, "bold", 940 * SCALE)
+    _draw_centered_text(draw, w // 2, 155 * SCALE, cta["title"], f_cta_title_fit, INK_BLACK)
 
     hl = cta["highlight"]
-    hw = _text_width(draw, hl, _load_font(32 * SCALE, "bold"))
+    f_cta_hl_fit = _fit_font(draw, hl, 32 * SCALE, "bold", 900 * SCALE)
+    hw = _text_width(draw, hl, f_cta_hl_fit)
     hx0 = (w - hw) // 2 - 18 * SCALE
     draw.rounded_rectangle((hx0, 248 * SCALE, hx0 + hw + 36 * SCALE, 300 * SCALE), radius=14 * SCALE, fill=PEACH_HIGHLIGHT)
-    _draw_centered_text(draw, w // 2, 250 * SCALE, hl, _load_font(32 * SCALE, "bold"), INK_BLACK)
+    _draw_centered_text(draw, w // 2, 250 * SCALE, hl, f_cta_hl_fit, INK_BLACK)
 
     for idx, line in enumerate(_wrap_lines(draw, cta["subtitle"], f_sub, 860 * SCALE)[:2]):
         _draw_centered_text(draw, w // 2, 326 * SCALE + idx * 38 * SCALE, line, f_sub, INK_MUTED)
@@ -500,20 +526,23 @@ def render_reel_keyframe(topic: dict, visible_steps: int, show_cta: bool) -> Ima
     draw.rounded_rectangle((kx0, 116 * SCALE, kx0 + kw, 160 * SCALE), radius=22 * SCALE, fill=PILL_WHITE, outline=(214, 208, 198), width=2 * SCALE)
     _draw_centered_text(draw, w // 2, 125 * SCALE, reel["hook_kicker"], f_kicker, ACCENT_ORANGE)
 
-    _draw_centered_text(draw, w // 2, 178 * SCALE, reel["hook_title"], f_title, INK_BLACK)
+    f_reel_title_fit = _fit_font(draw, reel["hook_title"], 56 * SCALE, "bold", 940 * SCALE)
+    _draw_centered_text(draw, w // 2, 178 * SCALE, reel["hook_title"], f_reel_title_fit, INK_BLACK)
 
     hl = reel["hook_highlight"]
-    hw = _text_width(draw, hl, f_hl)
+    f_reel_hl_fit = _fit_font(draw, hl, 29 * SCALE, "bold", 900 * SCALE)
+    hw = _text_width(draw, hl, f_reel_hl_fit)
     hx0 = (w - hw) // 2 - 18 * SCALE
     draw.rounded_rectangle((hx0, 264 * SCALE, hx0 + hw + 36 * SCALE, 314 * SCALE), radius=14 * SCALE, fill=PEACH_HIGHLIGHT)
-    _draw_centered_text(draw, w // 2, 266 * SCALE, hl, f_hl, INK_BLACK)
+    _draw_centered_text(draw, w // 2, 266 * SCALE, hl, f_reel_hl_fit, INK_BLACK)
 
     # Central dark minimalist diagram board
     cx0, cy0, cx1, cy1 = 72 * SCALE, 344 * SCALE, w - 72 * SCALE, 1430 * SCALE
     _paste_shadow_box(img, (cx0, cy0, cx1, cy1), 32 * SCALE, CARD_DARK, blur=24, offset_y=14, shadow_alpha=68)
     draw = ImageDraw.Draw(img)
 
-    _draw_centered_text(draw, w // 2, cy0 + 28 * SCALE, reel["card_title"], f_card_t, TEXT_LIGHT)
+    f_card_t_fit = _fit_font(draw, reel["card_title"], 30 * SCALE, "bold", 860 * SCALE)
+    _draw_centered_text(draw, w // 2, cy0 + 28 * SCALE, reel["card_title"], f_card_t_fit, TEXT_LIGHT)
     f_badge_sub = _load_font(19 * SCALE, "semibold")
     rb_w = _text_width(draw, reel["card_badge"], f_badge_sub)
     rb_x = (w - (rb_w + 30 * SCALE)) // 2
