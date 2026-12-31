@@ -1,11 +1,13 @@
 {
   "slug": "miami-local-ai-use-cases",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "MIAMI",
   "cover": {
     "kicker": "REAL MIAMI WORKFLOWS • MIT & FREE LOCAL AI",
     "title_line_1": "5 Real Local AI Builds",
     "subtitle_line_1": "how everyday people & devs save",
     "subtitle_highlight": "$300/month with offline open AI",
+    "trilingual_tag": "ES: Ahorra $300/mes con IA local  •  HT: Ekonomize $300/mwa ak IA gratis sou PC w",
     "bars": [
       { "rank": 1, "label": "Voice Notes", "short": "VN", "score": 36 },
       { "rank": 2, "label": "Doc Search", "short": "DS", "score": 52 },
@@ -15,44 +17,74 @@
     ]
   },
   "reel": {
-    "hook_kicker": "MIAMI BEACH • PRACTICAL AI PLAYBOOK",
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
     "hook_title": "4 Free AI Workflows Anyone Can Run",
     "hook_highlight": "No Coding Needed • Dev Upgradeable",
     "card_title": "From Everyday Laptop to Full Automation",
     "card_badge": "100% Free Open Models • MIT & Apache 2.0",
+    "hook_subs": {
+      "en": "4 real ways Miami businesses & creators save $300/mo with local AI.",
+      "es": "4 formas reales en que negocios en Miami ahorran $300/mes con IA local.",
+      "ht": "4 fason biznis ak kreyatè nan Miami ekonomize $300/mwa ak IA lokal."
+    },
     "steps": [
       {
         "step": "01",
         "name": "Private Meeting & Clinical Notes",
         "detail": "Faster-Whisper offline -> zero data leaves your PC",
         "tag": "Private Audio",
-        "color": "#7BAE7F"
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. Offline voice-to-notes: meetings & consults stay 100% private.",
+          "es": "1. Voz a texto sin internet: reuniones y notas 100% privadas.",
+          "ht": "1. Vwa an tèks san entènèt: nòt ak reyinyon w rete 100% prive."
+        }
       },
       {
         "step": "02",
         "name": "Instant PDF & Contract Q&A",
         "detail": "Drop folders into Jan.ai / Open WebUI -> instant answers",
         "tag": "Small Biz",
-        "color": "#E9C46A"
+        "color": "#E9C46A",
+        "subs": {
+          "en": "2. Drop contracts & PDFs into local AI for instant cited answers.",
+          "es": "2. Analiza contratos y PDFs en tu PC con respuestas al instante.",
+          "ht": "2. Mete kontra ak PDF ou nan IA lokal pou jwenn repons touswit."
+        }
       },
       {
         "step": "03",
         "name": "3D Visuals & Course Recon",
         "detail": "Open elevation, GIS & 3D tools for buildings & races",
         "tag": "3D & Recon",
-        "color": "#5B9BD5"
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "3. 3D marathon course recon (@racepreview) & structural previews.",
+          "es": "3. Reconocimiento 3D de carreras (@racepreview) y edificios.",
+          "ht": "3. Vizyalizasyon 3D pou kous (@racepreview) ak enspeksyon bilding."
+        }
       },
       {
         "step": "04",
         "name": "24/7 Local Business Agents",
         "detail": "Ollama + n8n / Python scripts running free at home",
         "tag": "Miami 305",
-        "color": "#E05A2B"
+        "color": "#E05A2B",
+        "subs": {
+          "en": "4. Run 24/7 local automations with Ollama & MIT search tools.",
+          "es": "4. Automatiza tu negocio 24/7 gratis con Ollama y código MIT.",
+          "ht": "4. Otomatize biznis ou 24/7 gratis ak Ollama epi zouti MIT."
+        }
       }
     ],
-    "everyday_cmd": "Everyday: Start with 1 free offline app (Jan.ai or Buzz Desktop)",
-    "dev_cmd": "Developer: ollama serve + faster-whisper + meilisearch (MIT)",
-    "cta_text": "Save for your business • Comment \"MIAMI\" for the blueprints"
+    "cta_subs": {
+      "en": "Save this playbook & comment \"MIAMI\" for the free blueprints.",
+      "es": "Guarda esta guía y comenta \"MIAMI\" para recibir las plantillas.",
+      "ht": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou resevwa modèl yo."
+    },
+    "everyday_cmd": "Everyday: Jan.ai or Buzz Desktop (1-click offline apps)",
+    "dev_cmd": "Dev: ollama serve + faster-whisper + meilisearch (MIT)",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"MIAMI\""
   },
   "items": [
     {
@@ -61,6 +93,8 @@
       "name": "Offline Voice-to-Notes",
       "badge": "MIT License • Faster-Whisper • 100% Private",
       "subtitle": "Turn voice memos, consultations, and meetings into clean structured summaries offline.",
+      "sub_es": "ES: Convierte grabaciones y consultas en resúmenes limpios sin subir nada a la nube.",
+      "sub_ht": "HT: Fè nòt vokal ak reyinyon tounen rezime klè san voye done sou entènèt.",
       "window_status": "zero cloud upload • HIPAA-conscious local flow",
       "pipeline": ["record", "local whisper", "clean text", "local LLM", "summary", "export"],
       "active_index": 4,
@@ -85,6 +119,8 @@
       "name": "Private Document Brain",
       "badge": "MIT Stack • Ollama + Meilisearch",
       "subtitle": "Chat with 1,000+ PDFs, SOPs, invoices, and manuals on your own machine without leaks.",
+      "sub_es": "ES: Consulta 1,000+ PDFs, facturas y manuales en tu propia computadora en milisegundos.",
+      "sub_ht": "HT: Chèche repons nan plis pase 1,000 PDF, fakti ak dokiman sou pwòp òdinatè w.",
       "window_status": "local vector + keyword index active",
       "pipeline": ["PDF folder", "chunk text", "Meilisearch", "Qwen3 local", "cited answer", "save"],
       "active_index": 4,
@@ -109,6 +145,8 @@
       "name": "3D Recon & Spatial AI",
       "badge": "Open GIS + Blender + Local Vision AI",
       "subtitle": "Preview marathon elevation courses in 3D or inspect structural models before stepping on site.",
+      "sub_es": "ES: Reconocimiento 3D de rutas de maratón (@racepreview) e inspección estructural 3D.",
+      "sub_ht": "HT: Wè wout maraton an 3D (@racepreview) ak modèl bilding anvan ou deplase.",
       "window_status": "terrain + 3D telemetry pipeline ready",
       "pipeline": ["GPX / CAD", "elevation", "3D mesh", "camera path", "AI overlay", "MP4 export"],
       "active_index": 4,
@@ -128,9 +166,29 @@
       "dev_path": "Stack: Python + FFmpeg + Open Elevation + 3D Mesh"
     }
   ],
+  "captions": {
+    "en": {
+      "hook": "4 Practical Ways Miami Businesses, Athletes & Creators Save $300/mo With Free Local AI.",
+      "body": "From offline meeting & clinical transcription to private PDF search, 3D marathon course reconnaissance (@racepreview / RacePath3D), and 3D structural inspection (@building.innovation), open-source AI lets you build real tools in Miami Beach without monthly cloud lock-in.",
+      "cta": "Save this playbook & comment \"MIAMI\" for the free MIT blueprints (link in @305openai bio).",
+      "hashtags": ["#MiamiTech", "#MiamiBusiness", "#RacePath3D", "#OpenSourceAI", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "4 formas reales en que negocios, atletas y creadores en Miami ahorran $300/mes con IA local.",
+      "body": "Desde notas de voz privadas sin internet y búsqueda en PDFs hasta reconocimiento 3D de maratones (@racepreview / RacePath3D) e inspección estructural 3D (@building.innovation), la IA abierta te da control total desde Miami Beach.",
+      "cta": "Guarda esta guía y comenta \"MIAMI\" para recibir las plantillas MIT gratis (link en bio @305openai).",
+      "hashtags": ["#NegociosMiami", "#EmprendedoresMiami", "#InteligenciaArtificial", "#RacePreview", "#MiamiBeach"]
+    },
+    "ht": {
+      "hook": "4 fason reyèl biznis, atlèt ak kreyatè nan Miami ekonomize $300/mwa ak IA lokal gratis.",
+      "body": "Soti nan nòt vokal prive san entènèt ak rechèch nan PDF rive nan rekonesans kous 3D (@racepreview / RacePath3D) ak enspeksyon bilding 3D (@building.innovation), IA kòd ouvè ba ou kontwòl total depi Miami Beach.",
+      "cta": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou resevwa modèl MIT gratis yo (lyen nan bio @305openai).",
+      "hashtags": ["#BiznisMiami", "#Teknoloji", "#Antreprene", "#RacePath3D", "#MiamiBeach"]
+    }
+  },
   "cta_slide": {
     "title": "Build Smarter From Miami Beach",
-    "highlight": "Free MIT Code • Everyday Guides • Real 305 Projects",
+    "highlight": "EN • ESPAÑOL • KREYÒL — Real 305 AI Projects",
     "subtitle": "Explore our open-source tools and live Miami AI & 3D ventures below.",
     "keyword": "MIAMI",
     "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"

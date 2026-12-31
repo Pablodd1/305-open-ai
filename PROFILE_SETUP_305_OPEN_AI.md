@@ -6,9 +6,9 @@
 - **Avatar**: Upload `ready-to-post/brand-assets/avatar_305_open_ai_1080x1080.png`
 - **Website Link in Bio (1 clean authority hub that links to all 9 companies)**:
   `https://github.com/Pablodd1/305-open-ai`
-- **Bio (`143 / 150` chars — copy & paste verbatim)**:
+- **Bio (`144 / 150` chars — copy & paste verbatim)**:
 ```text
-Free Local AI & MIT Open Source • Miami Beach
+Free Local AI • MIT Open Source • EN|ES|HT 305
 @aidynamicspro @racepreview @building.innovation @cedexx @aiscribers @hotelrateintel @305business
 ```
 - **Safe Day-1 Posting Cadence (Avoid Automated IG Flags)**:

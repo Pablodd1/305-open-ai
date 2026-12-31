@@ -8,7 +8,7 @@ Most people still pay $100–$300/month for cloud AI subscriptions without reali
 This open-source repository provides:
 1. **A Plain-English Directory of Free Local AI Tools** (with both **1-Click No-Code Apps** for everyday users and **CLI / Docker Stacks** for developers).
 2. **A Guide to GitHub & Independent Open-Source Code Hubs** (**SourceForge**, **Codeberg**, **Gitea**, **Hugging Face**, and **Elon Musk / xAI's Origin & Grok Build** open-source releases).
-3. **An Automated Minimalist Diagram Content Factory (`src/`)** that generates `1080×1440` (`3:4`) diagram carousels and `1080×1920` (`9:16`) step-by-step animated diagram explanation videos scored with **very mild procedural Latin / bossa acoustic guitar music** (`0` copyright risk).
+3. **An Automated "305 Trilingual" Minimalist Diagram Content Factory (`src/`)** that generates `1080×1440` (`3:4`) diagram carousels and `1080×1920` (`9:16`) step-by-step animated diagram explanation videos featuring synced **English • Español • Kreyòl Ayisyen** Miami subtitle bars, **3 standalone localized captions + 1 unified trilingual caption** (with 2026 5-hashtag SEO sets), `.srt` tracks, and **very mild procedural Latin / bossa acoustic guitar music** (`0` copyright risk).
 
 ---
 
@@ -46,9 +46,11 @@ python src/diagram_studio.py --topic topics/01_free_local_ai_stack.json --out ou
 ```
 
 ### Output Structure
-- `outputs/<slug>/carousel/slide_01.png` ... `slide_08.png` — High-resolution `1080×1440` (`3:4`) minimalist warm-cream + dark-architecture-card carousel slides.
-- `outputs/<slug>/reel_<slug>.mp4` — `1080×1920` (`9:16`) H.264 + AAC animated diagram explanation video with mild nylon-string Latin bossa background audio (`-21 LUFS`).
-- `outputs/<slug>/caption_instagram.txt` & `caption_youtube.txt` — Ready-to-paste captions with comment hooks and full Miami ecosystem cross-links.
+- `outputs/<slug>/carousel/slide_01_cover.png` ... — High-resolution `1080×1440` (`3:4`) minimalist warm-cream + dark-architecture-card carousel slides with `EN / ES / HT` trilingual ribbons.
+- `outputs/<slug>/reel_<slug>.mp4` — `1080×1920` (`9:16`) H.264 + AAC animated diagram explanation video with synced **305 Trilingual Subtitle Card (`EN • ES • HT`)** and mild nylon-string Latin bossa background audio (`-21.7 dBFS`).
+- `outputs/<slug>/caption_trilingual_305.txt` — Unified Miami `EN + ES + KREYÒL` caption (plus `caption_01_english.txt`, `caption_02_espanol.txt`, `caption_03_kreyol.txt`, and `caption_youtube.txt`, each obeying 2026's 5-hashtag classification cap).
+- `outputs/<slug>/subtitles_en.srt`, `subtitles_es.srt`, `subtitles_ht.srt` — Time-synced closed-caption tracks for YouTube Multi-Language Subtitles.
+- See [`TRILINGUAL_MIAMI_STRATEGY.md`](./TRILINGUAL_MIAMI_STRATEGY.md) for the full Miami `EN / ES / HT` retention & hashtag research study.
 
 ---
 

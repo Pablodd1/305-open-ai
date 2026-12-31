@@ -1,11 +1,13 @@
 {
   "slug": "open-source-github-alternatives",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI",
+  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "keyword": "HUBS",
   "cover": {
     "kicker": "BEYOND MICROSOFT GITHUB • MIT & OPEN SOURCE",
     "title_line_1": "5 Open-Source Hubs",
     "subtitle_line_1": "from classic 1999 downloads to",
     "subtitle_highlight": "xAI & self-hosted agentic Git",
+    "trilingual_tag": "ES: 5 alternativas abiertas a GitHub  •  HT: 5 altènativ kòd ouvè pou GitHub",
     "bars": [
       { "rank": 1, "label": "SourceForge", "short": "SF", "score": 38 },
       { "rank": 2, "label": "HuggingFace", "short": "HF", "score": 53 },
@@ -15,44 +17,74 @@
     ]
   },
   "reel": {
-    "hook_kicker": "MIAMI BEACH • OPEN CODE & AI STUDY",
+    "hook_kicker": "MIAMI BEACH • EN • ESPAÑOL • KREYÒL",
     "hook_title": "5 Alternatives to GitHub",
     "hook_highlight": "MIT Tools • Free Local AI • Agentic Git",
     "card_title": "Where Open Builders Ship in 2026",
     "card_badge": "Everyday Installers + Developer Git Mirrors",
+    "hook_subs": {
+      "en": "GitHub isn't the only home for free MIT apps & AI models.",
+      "es": "GitHub no es el único lugar con apps MIT e IA gratuita.",
+      "ht": "GitHub pa sèl kote ki gen lojisyèl MIT ak modèl IA gratis."
+    },
     "steps": [
       {
         "step": "01",
         "name": "SourceForge (1999)",
         "detail": "1-click free installers for everyday users + GitHub sync",
         "tag": "Classic FOSS",
-        "color": "#7BAE7F"
+        "color": "#7BAE7F",
+        "subs": {
+          "en": "1. SourceForge (1999): 1-click free desktop downloads for everyone.",
+          "es": "1. SourceForge (1999): descargas gratis de 1 clic sin usar código.",
+          "ht": "1. SourceForge (1999): telechaje aplikasyon gratis an 1 klik san kòd."
+        }
       },
       {
         "step": "02",
         "name": "Codeberg.org",
         "detail": "Non-profit ad-free Git host strictly for MIT/FOSS repos",
         "tag": "Community",
-        "color": "#5B9BD5"
+        "color": "#5B9BD5",
+        "subs": {
+          "en": "2. Codeberg.org: non-profit, ad-free host for MIT open-source code.",
+          "es": "2. Codeberg.org: plataforma sin anuncios dedicada al código libre.",
+          "ht": "2. Codeberg.org: platfòm san piblisite pou pwojè kòd ouvè MIT."
+        }
       },
       {
         "step": "03",
         "name": "Gitea (MIT License)",
         "detail": "Run your own private GitHub on a laptop or $5 VPS",
         "tag": "100% Yours",
-        "color": "#E9C46A"
+        "color": "#E9C46A",
+        "subs": {
+          "en": "3. Gitea (MIT): run your own private GitHub server in minutes.",
+          "es": "3. Gitea (MIT): crea tu propio servidor Git privado en minutos.",
+          "ht": "3. Gitea (MIT): monte pwòp sèvè Git prive pa w an kèk minit."
+        }
       },
       {
         "step": "04",
         "name": "Origin & xAI Grok Build",
         "detail": "Elon Musk / xAI Apache-2.0 agent code & high-speed Git",
         "tag": "Agent Era",
-        "color": "#E05A2B"
+        "color": "#E05A2B",
+        "subs": {
+          "en": "4. Origin & xAI Grok Build: open-source agent CLI & next-gen Git.",
+          "es": "4. Origin y xAI Grok Build: agentes abiertos y Git de nueva era.",
+          "ht": "4. Origin ak xAI Grok Build: ajan kòd ouvè pou nouvo jenerasyon IA."
+        }
       }
     ],
-    "everyday_cmd": "Everyday user: Grab 1-click MIT desktop apps on SourceForge & HuggingFace",
-    "dev_cmd": "Developer CLI: git push origin --mirror  |  gitea web",
-    "cta_text": "Save this guide • Comment \"HUBS\" for the full MIT directory"
+    "cta_subs": {
+      "en": "Save this map & comment \"HUBS\" for the full open-source directory.",
+      "es": "Guarda este mapa y comenta \"HUBS\" para el directorio completo.",
+      "ht": "Anrejistre kat sa a epi kòmante \"HUBS\" pou lis konplè a."
+    },
+    "everyday_cmd": "Everyday: 1-click MIT apps on SourceForge & HuggingFace",
+    "dev_cmd": "Dev CLI: git push origin --mirror  |  gitea web",
+    "cta_text": "Save • Comment / Comenta / Kòmante \"HUBS\""
   },
   "items": [
     {
@@ -61,6 +93,8 @@
       "name": "SourceForge",
       "badge": "Founded 1999 • Older Than GitHub • Free Apps",
       "subtitle": "The classic open-source directory where non-coders download ready-to-run MIT apps in 1 click.",
+      "sub_es": "ES: Directorio clásico (1999) con instaladores gratuitos listos para usar sin programar.",
+      "sub_ht": "HT: Platfòm klasik (1999) kote nenpòt moun ka telechaje pwogram gratis an 1 klik.",
       "window_status": "auto-synced with GitHub releases",
       "pipeline": ["MIT repo", "build app", "GitHub tag", "SF auto-sync", "1-click .exe", "SEO link"],
       "active_index": 4,
@@ -85,6 +119,8 @@
       "name": "Codeberg + Gitea",
       "badge": "MIT & Non-Profit FOSS • Zero Platform Lock-In",
       "subtitle": "Host public open-source code on non-profit Codeberg, or run MIT-licensed Gitea on your own server.",
+      "sub_es": "ES: Publica en Codeberg sin anuncios o corre Gitea (MIT) en tu propio servidor.",
+      "sub_ht": "HT: Pibliye kòd ouvè sou Codeberg san piblisite oswa itilize Gitea (MIT) lakay ou.",
       "window_status": "independent Git remotes active",
       "pipeline": ["local git", "MIT license", "Codeberg.org", "Gitea VPS", "CI runner", "full control"],
       "active_index": 3,
@@ -109,6 +145,8 @@
       "name": "Origin & xAI Grok Build",
       "badge": "Apache 2.0 • Musk / xAI Agentic Ecosystem",
       "subtitle": "Built for high-speed AI coding swarms alongside xAI's open-sourced 844k-line Rust CLI and Grok-1.",
+      "sub_es": "ES: Ecosistema abierto de xAI / Musk: agentes en Rust (Apache 2.0), Origin Git y Grok-1.",
+      "sub_ht": "HT: Ekosistèm ouvè xAI / Musk la: ajan Rust (Apache 2.0), Origin Git ak modèl Grok-1.",
       "window_status": "agentic git + local rust audit",
       "pipeline": ["prompt", "agent branch", "local build", "diff audit", "fast merge", "open weights"],
       "active_index": 4,
@@ -128,9 +166,29 @@
       "dev_path": "Audit & Build: github.com/xai-org"
     }
   ],
+  "captions": {
+    "en": {
+      "hook": "5 Open-Source Alternatives to GitHub — from classic 1999 installers to xAI's agentic repos.",
+      "body": "Smart builders don't lock everything into one cloud. Use SourceForge (founded 1999) for 1-click non-coder downloads, Codeberg for non-profit MIT hosting, Gitea (MIT) to run your own Git server, Hugging Face for free local weights, and xAI's Apache-2.0 Grok Build & Origin ecosystem.",
+      "cta": "Save this post & comment \"HUBS\" for the full Miami Beach MIT directory (link in @305openai bio).",
+      "hashtags": ["#OpenSource", "#GitHubRepos", "#MiamiTech", "#DeveloperTools", "#MiamiBeach"]
+    },
+    "es": {
+      "hook": "5 alternativas abiertas a GitHub — desde descargas de 1 clic (1999) hasta el ecosistema abierto de xAI.",
+      "body": "No dependas de una sola plataforma. Usa SourceForge para instaladores gratuitos sin programar, Codeberg para proyectos MIT sin anuncios, Gitea (MIT) en tu propio servidor, Hugging Face para modelos locales y las herramientas Apache-2.0 de xAI / Grok Build.",
+      "cta": "Guarda este mapa y comenta \"HUBS\" para recibir el directorio MIT completo (link en bio @305openai).",
+      "hashtags": ["#CodigoAbierto", "#Programadores", "#TecnologiaMiami", "#NegociosMiami", "#InteligenciaArtificial"]
+    },
+    "ht": {
+      "hook": "5 altènativ kòd ouvè pou GitHub — soti nan lojisyèl 1 klik (1999) rive nan zouti xAI yo.",
+      "body": "Pa fèmen tout travay ou sou yon sèl platfòm. Sèvi ak SourceForge pou telechaje pwogram gratis san kòd, Codeberg pou kòd MIT san piblisite, Gitea (MIT) sou pwòp sèvè w, Hugging Face pou modèl IA gratis, ak kòd ouvè Apache-2.0 xAI / Grok Build.",
+      "cta": "Anrejistre pòs sa a epi kòmante \"HUBS\" pou resevwa lis MIT konplè a (lyen nan bio @305openai).",
+      "hashtags": ["#Teknoloji", "#BiznisMiami", "#Devlope", "#Kreyol", "#MiamiBeach"]
+    }
+  },
   "cta_slide": {
     "title": "Mirror Once, Reach Everyone",
-    "highlight": "GitHub + SourceForge + Codeberg + Local AI",
+    "highlight": "EN • ESPAÑOL • KREYÒL — Open Code Directory",
     "subtitle": "Miami Beach open-source engineering connecting everyday people with free AI tools.",
     "keyword": "HUBS",
     "ventures_line": "@aidynamicspro • @racepreview (RacePath3D) • @building.innovation • @cedexx • @aiscribers • @medicalbillingmiami • @hotelrateintel • @305business"
