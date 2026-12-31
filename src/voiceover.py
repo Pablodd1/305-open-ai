@@ -17,13 +17,13 @@ import numpy as np
 
 from latin_audio import SAMPLE_RATE
 
-DEFAULT_VOICE = "en-US-BrianNeural"
-FALLBACK_VOICES = ("en-US-BrianNeural", "en-US-GuyNeural", "en-US-AriaNeural")
-DEFAULT_RATE = "+6%"
-DEFAULT_PITCH = "+1Hz"
-LEAD_IN_S = 0.25
-TAIL_PAD_S = 0.50
-MIN_STAGE_S = 4.2
+DEFAULT_VOICE = "en-US-BrianMultilingualNeural"
+FALLBACK_VOICES = ("en-US-BrianMultilingualNeural", "en-US-SteffanNeural", "en-US-ChristopherNeural", "en-US-BrianNeural")
+DEFAULT_RATE = "+13%"
+DEFAULT_PITCH = "-4Hz"
+LEAD_IN_S = 0.14
+TAIL_PAD_S = 0.24
+MIN_STAGE_S = 3.4
 
 
 def _default_stage_script(topic: dict) -> list[str]:
@@ -74,6 +74,15 @@ async def _synth_segment_mp3(
 
 
 def _decode_mp3_to_pcm_stereo(mp3_path: Path, wav_path: Path) -> np.ndarray:
+    # Warm SM7B-style broadcast vocal chain: chest warmth at 130Hz, de-box at 280Hz,
+    # subtle intimacy at 3.4kHz, and gentle 11kHz rolloff to remove digital TTS sheen.
+    vocal_eq = (
+        "highpass=f=70,"
+        "equalizer=f=130:width_type=o:width=1.2:g=3.2,"
+        "equalizer=f=280:width_type=o:width=1.0:g=-1.5,"
+        "equalizer=f=3400:width_type=o:width=1.1:g=1.8,"
+        "lowpass=f=11000"
+    )
     cmd = [
         "ffmpeg",
         "-y",
@@ -82,6 +91,8 @@ def _decode_mp3_to_pcm_stereo(mp3_path: Path, wav_path: Path) -> np.ndarray:
         "error",
         "-i",
         str(mp3_path),
+        "-af",
+        vocal_eq,
         "-ar",
         str(SAMPLE_RATE),
         "-ac",
