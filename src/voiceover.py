@@ -19,11 +19,11 @@ from latin_audio import SAMPLE_RATE
 
 DEFAULT_VOICE = "en-US-BrianMultilingualNeural"
 FALLBACK_VOICES = ("en-US-BrianMultilingualNeural", "en-US-SteffanNeural", "en-US-ChristopherNeural", "en-US-BrianNeural")
-DEFAULT_RATE = "+14%"
+DEFAULT_RATE = "+22%"
 DEFAULT_PITCH = "-6Hz"
-LEAD_IN_S = 0.12
-TAIL_PAD_S = 0.22
-MIN_STAGE_S = 3.2
+LEAD_IN_S = 0.08
+TAIL_PAD_S = 0.14
+MIN_STAGE_S = 2.8
 
 
 def _default_stage_script(topic: dict) -> list[str]:
