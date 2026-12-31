@@ -3,5 +3,7 @@ __pycache__/
 .venv/
 .env
 outputs/
+ready-to-post/
 *.mp4
 *.wav
+

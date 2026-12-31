@@ -642,7 +642,7 @@ Most people don't realize you don't need $200/mo in cloud subscriptions to use s
 The Miami Beach rule? Start with #1 (LM Studio / Ollama), get one quick offline win today, and build from there. 🧠
 
 Want the MIT starter pack + direct setup links for all 6?
-👇 Comment "LOCAL" and save this blueprint for your next build. 📌
+👇 Comment "LOCAL" (full free MIT hub in @305openai bio: github.com/Pablodd1/305-open-ai) and save this blueprint for your next build. 📌
 
 Miami 305 AI, 3D & Endurance Ecosystem (by @jasmelacosta):
 • AI Systems: @aidynamicspro
@@ -656,6 +656,8 @@ Miami 305 AI, 3D & Endurance Ecosystem (by @jasmelacosta):
     yt_caption = """Run AI Free on Your Laptop — Zero Cloud Bills (MIT & Open-Source Blueprint) 🌴
 
 Everyday users (1-click no-code apps) and developers (CLI & self-hosted MIT repos) can run fast, private AI locally for $0/month using open tools across GitHub, SourceForge, Codeberg, Gitea, Hugging Face, and xAI open-source releases.
+
+📦 Free MIT Open-Source Hub (305 Open AI): https://github.com/Pablodd1/305-open-ai
 
 🔗 Miami Beach AI, 3D & Race Reconnaissance Ecosystem (by Jasmel Acosta — @jasmelacosta3420):
 • AI Dynamic Pro / AI Dynamics: https://www.aidynamic.pro | https://aidynamics.art

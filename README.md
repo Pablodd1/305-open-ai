@@ -1,6 +1,7 @@
-# Miami Beach Open AI — Free Local Models, MIT Tools & Minimalist Diagram Studio 🌴
+# 305 Open AI — Free Local Models, MIT Tools & Minimalist Diagram Studio 🌴
 
 > **100% Free • MIT Licensed • Runs Locally on Your Laptop • Built in Miami Beach (`305`) for Everyday Users & Developers**
+> **Official Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **YouTube & IG:** `@305openai`
 
 Most people still pay $100–$300/month for cloud AI subscriptions without realizing they can run powerful **MIT and Apache-2.0 open-source AI models locally for $0**—privately, offline, and without sending personal or business data to third-party servers.
 
@@ -26,7 +27,7 @@ This open-source repository provides:
 ## 🌐 2. Beyond GitHub: Open-Source & Agentic Repository Hubs
 
 Don't rely on a single platform. Every tool and template in this project is **MIT-licensed** and designed to mirror cleanly across:
-- **GitHub** (`https://github.com/Pablodd1`) — Main developer discovery & star graph.
+- **GitHub** ([`https://github.com/Pablodd1/305-open-ai`](https://github.com/Pablodd1/305-open-ai)) — Main developer discovery & star graph.
 - **Origin & xAI Open Source (`xai-org` / `Grok Build` / `Grokipedia`)** — Elon Musk / SpaceX / xAI ecosystem's agent-era Git & open-weights movement (`grok-1`, `grok-build` under Apache 2.0).
 - **SourceForge (`sourceforge.net`)** — Classic open-source powerhouse (founded 1999) with direct desktop downloads for non-coders and automatic GitHub sync.
 - **Codeberg (`codeberg.org`)** — Non-profit open-source Git host powered by Forgejo, dedicated strictly to free/open-source licenses (MIT, Apache, GPL).
