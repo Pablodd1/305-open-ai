@@ -4,6 +4,7 @@ __pycache__/
 .env
 outputs/
 ready-to-post/
+POST-FIRST-3/
 *.mp4
 *.wav
 
