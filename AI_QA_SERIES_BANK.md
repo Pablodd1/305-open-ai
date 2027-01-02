@@ -1,4 +1,4 @@
-# `305 AI Q&A` — Questions-Only Series Bank (AI, LLMs, Local Models & Agents)
+# `Jas305 AI Q&A` — Questions-Only Series Bank (AI, LLMs, Local Models & Agents)
 
 > **Concept:** Zero hype, zero lectures — **every single post is one real question people ask about AI & LLMs**, answered simply in 20–35 seconds in **English, Español, and Kreyòl Ayisyen**, ending with an **A / B / C** vote that feeds your next post!
 > **Why It Works Everywhere:** Questions spark instant replies on **Threads, X, TikTok, Facebook Reels & Instagram** — and every reply tells you *exactly* what your Miami audience wants next.

@@ -19,11 +19,11 @@ from latin_audio import SAMPLE_RATE
 
 DEFAULT_VOICE = "en-US-BrianMultilingualNeural"
 FALLBACK_VOICES = ("en-US-BrianMultilingualNeural", "en-US-SteffanNeural", "en-US-ChristopherNeural", "en-US-BrianNeural")
-DEFAULT_RATE = "+22%"
+DEFAULT_RATE = "+50%"  # 1.5x natural playback speed
 DEFAULT_PITCH = "-6Hz"
-LEAD_IN_S = 0.08
-TAIL_PAD_S = 0.14
-MIN_STAGE_S = 2.8
+LEAD_IN_S = 0.06
+TAIL_PAD_S = 0.12
+MIN_STAGE_S = 2.2
 
 
 def _default_stage_script(topic: dict) -> list[str]:
@@ -46,7 +46,7 @@ def _default_stage_script(topic: dict) -> list[str]:
     kw = topic.get("keyword", topic["cta_slide"]["keyword"])
     lines.append(
         f"Love simple, practical tech like this? Save this guide for your next build, "
-        f"drop {kw} in the comments, and check the link in our bio at 305 Open AI Lab!"
+        f"drop {kw} in the comments, and check the link in our bio at Jas305 AI Culture!"
     )
     return lines
 

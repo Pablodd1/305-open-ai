@@ -1,6 +1,6 @@
 {
   "slug": "open-source-github-alternatives",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI LAB • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • JAS305 AI CULTURE • EN / ES / HT",
   "keyword": "HUBS",
   "cover": {
     "kicker": "BEYOND GITHUB • MIT & OPEN SOURCE",
@@ -28,7 +28,7 @@
       "Two: Codeberg. Non-profit, ad-free Git hosting built strictly for open-source licenses like MIT and Apache.",
       "Three: Gitea under the MIT license. Spin up your own private Git server on a small box in minutes.",
       "Four: xAI's public Apache-two-point-zero Grok Build and Origin — built for high-speed agent workflows you can actually read.",
-      "Mirror once. Stay independent. Save this map, drop HUBS below, and check our bio at 305 Open AI Lab."
+      "Mirror once. Stay independent. Save this map, drop HUBS below, and check our bio at Jas305 AI Culture."
     ],
     "hook_subs": {
       "en": "GitHub isn't the only home for free MIT apps & AI models.",
@@ -178,19 +178,19 @@
     "en": {
       "hook": "5 Open-Source Alternatives to GitHub — from classic 1999 installers to xAI's agentic repos.",
       "body": "Smart builders don't lock everything into one cloud. Use SourceForge (founded 1999) for 1-click non-coder downloads, Codeberg for non-profit MIT hosting, Gitea (MIT) to run your own Git server, Hugging Face for free local weights, and xAI's Apache-2.0 Grok Build & Origin ecosystem.",
-      "cta": "Save this post & comment \"HUBS\" for the full Miami Beach MIT directory (link in @305openai bio).",
+      "cta": "Save this post & comment \"HUBS\" for the full Miami Beach MIT directory (link in @jas305aiculture bio).",
       "hashtags": ["#OpenSource", "#GitHubRepos", "#MiamiTech", "#DeveloperTools", "#MiamiBeach"]
     },
     "es": {
       "hook": "5 alternativas abiertas a GitHub — desde descargas de 1 clic (1999) hasta el ecosistema abierto de xAI.",
       "body": "No dependas de una sola plataforma. Usa SourceForge para instaladores gratuitos sin programar, Codeberg para proyectos MIT sin anuncios, Gitea (MIT) en tu propio servidor, Hugging Face para modelos locales y las herramientas Apache-2.0 de xAI / Grok Build.",
-      "cta": "Guarda este mapa y comenta \"HUBS\" para guardar la guía — directorio en bio (link en bio @305openai).",
+      "cta": "Guarda este mapa y comenta \"HUBS\" para guardar la guía — directorio en bio (link en bio @jas305aiculture).",
       "hashtags": ["#CodigoAbierto", "#Programadores", "#TecnologiaMiami", "#NegociosMiami", "#InteligenciaArtificial"]
     },
     "ht": {
       "hook": "5 altènativ kòd ouvè pou GitHub — soti nan lojisyèl 1 klik (1999) rive nan zouti xAI yo.",
       "body": "Pa fèmen tout travay ou sou yon sèl platfòm. Sèvi ak SourceForge pou telechaje pwogram gratis san kòd, Codeberg pou kòd MIT san piblisite, Gitea (MIT) sou pwòp sèvè w, Hugging Face pou modèl IA gratis, ak kòd ouvè Apache-2.0 xAI / Grok Build.",
-      "cta": "Anrejistre pòs sa a epi kòmante \"HUBS\" pou sove gid la — lis la nan bio (lyen nan bio @305openai).",
+      "cta": "Anrejistre pòs sa a epi kòmante \"HUBS\" pou sove gid la — lis la nan bio (lyen nan bio @jas305aiculture).",
       "hashtags": ["#Teknoloji", "#BiznisMiami", "#Devlope", "#Kreyol", "#MiamiBeach"]
     }
   },

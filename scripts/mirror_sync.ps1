@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Mirrors the 305 Open AI MIT repository cleanly across GitHub, Codeberg, SourceForge, and self-hosted Gitea.
+    Mirrors the Jas305 AI Culture MIT repository cleanly across GitHub, Codeberg, SourceForge, and self-hosted Gitea.
 
 .DESCRIPTION
     Configures and pushes the current branch and tags to all configured open-source Git hubs.
@@ -118,7 +118,7 @@ if ($targets.Count -eq 0) {
     throw "No target remotes configured. Set -CodebergUrl / -SourceForgeUrl / -GiteaUrl or configure 'origin'."
 }
 
-Write-Host "=== 305 Open AI Multi-Hub Mirror Sync (Branch: $Branch) ===" -ForegroundColor Magenta
+Write-Host "=== Jas305 AI Culture Multi-Hub Mirror Sync (Branch: $Branch) ===" -ForegroundColor Magenta
 foreach ($entry in $targets.GetEnumerator()) {
     Ensure-GitRemote -Name $entry.Key -Url $entry.Value
     Push-ToRemote -Name $entry.Key -BranchName $Branch

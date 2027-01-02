@@ -1,6 +1,6 @@
 {
   "slug": "3d-race-recon-and-building-ai",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • JAS305 AI CULTURE • EN / ES / HT",
   "keyword": "3D",
   "cover": {
     "kicker": "OPEN 3D, GIS & SPATIAL AI • MIAMI 305",
@@ -169,19 +169,19 @@
     "en": {
       "hook": "How Open-Source 3D & Local AI Power Marathon Course Recon & Structural Previews.",
       "body": "Using open elevation data, Python, Blender 3D, and FFmpeg, our Miami Beach ecosystem builds 3D marathon & triathlon course reconnaissance (@racepreview / RacePath3D / YT @Cuasarx2 / @apexstridelab) and 3D building intelligence (@building.innovation).",
-      "cta": "Save this 3D stack & comment \"3D\" for the open-source tools (bio @305openai).",
+      "cta": "Save this 3D stack & comment \"3D\" for the open-source tools (bio @jas305aiculture).",
       "hashtags": ["#RacePath3D", "#RacePreview", "#RaceReconnaissance", "#OpenSourceAI", "#MiamiBeach"]
     },
     "es": {
       "hook": "Cómo el 3D abierto y la IA local crean recorridos de maratón y vistas de edificios.",
       "body": "Con datos abiertos de elevación, Python, Blender 3D y FFmpeg, creamos reconocimiento 3D de carreras (@racepreview / RacePath3D / YT @Cuasarx2 / @apexstridelab) e inteligencia estructural 3D (@building.innovation) desde Miami Beach.",
-      "cta": "Guarda este flujo y comenta \"3D\" para las herramientas abiertas (bio @305openai).",
+      "cta": "Guarda este flujo y comenta \"3D\" para las herramientas abiertas (bio @jas305aiculture).",
       "hashtags": ["#RacePath3D", "#RacePreview", "#Diseno3D", "#TecnologiaMiami", "#MiamiBeach"]
     },
     "ht": {
       "hook": "Kijan 3D kòd ouvè ak IA lokal kreye videyo kous maraton ak bilding 3D.",
       "body": "Avèk done elevasyon ouvè, Python, Blender 3D ak FFmpeg, ekip Miami Beach nou an bati rekonesans kous 3D (@racepreview / RacePath3D / YT @Cuasarx2 / @apexstridelab) ak enspeksyon bilding 3D (@building.innovation).",
-      "cta": "Anrejistre gid sa a epi kòmante \"3D\" pou zouti kòd ouvè yo (bio @305openai).",
+      "cta": "Anrejistre gid sa a epi kòmante \"3D\" pou zouti kòd ouvè yo (bio @jas305aiculture).",
       "hashtags": ["#RacePath3D", "#RacePreview", "#Teknoloji", "#Kreyol", "#MiamiBeach"]
     }
   },

@@ -1,10 +1,10 @@
-# 305 Open AI Lab
+# Jas305 AI Culture
 
 > Free, MIT-licensed local AI directory, open-source repository guide, and trilingual (English, Español, Kreyòl Ayisyen) diagram studio built in Miami Beach, FL (`305`) for everyday non-technical people and developers.
 
 - **Canonical Web Hub:** https://pablodd1.github.io/305-open-ai/
 - **GitHub Repository (MIT License, $0):** https://github.com/Pablodd1/305-open-ai
-- **Social Handle:** `@305openai` (Instagram; YouTube on hold — no replacement channel)
+- **Social Handle:** `@jas305aiculture` (Instagram / Threads / TikTok / X — formerly `305 Open AI Lab`; YouTube permanently closed, no replacement channel)
 - **Location:** Miami Beach, Florida, USA (`305`)
 - **Founder:** Jasmel Acosta (`@jasmelacosta` / YouTube `@jasmelacosta3420`)
 - **Pricing:** $0 for MIT-licensed repository scripts and templates (hardware, power, and optional services vary)
@@ -28,7 +28,7 @@
 - `10_miami_hospitality_and_smb_ai_stack` (`305`) — 4 Local AI Stacks for Miami Hotels & 305 SMBs
 
 ## Miami Beach Venture Ecosystem (9 Connected Entities)
-- **AI Dynamic Pro / AI Dynamics:** https://www.aidynamic.pro/?utm_source=305openailab&utm_medium=llms_txt&utm_campaign=miami_open_lab_2027q1 | https://aidynamics.art | IG `@aidynamicspro`
+- **AI Dynamic Pro / AI Dynamics:** https://www.aidynamic.pro/?utm_source=jas305aiculture&utm_medium=llms_txt&utm_campaign=miami_open_lab_2027q1 | https://aidynamics.art | IG `@aidynamicspro`
 - **RacePath3D (3D Race Preview & Course Reconnaissance):** IG `@racepreview` | YouTube `@Cuasarx2` | https://apexstridelab.com | IG `@apexstridelab` & `@miamiendurancetesting`
 - **Building Innovation AI (3D Structural & Property AI):** https://buildingapp.us | https://www.building-innovation.us | IG `@building.innovation`
 - **CEDEXX:** https://www.cedexx.net | IG `@cedexx` | YouTube `@Cedexx-bettercare`

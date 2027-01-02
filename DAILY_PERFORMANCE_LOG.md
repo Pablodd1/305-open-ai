@@ -1,4 +1,4 @@
-# 305 Open AI Lab (`@305openailab`) — Daily Performance & Improvement Log
+# Jas305 AI Culture (`@jas305aiculturelab`) — Daily Performance & Improvement Log
 
 > Updated daily at **9:00 AM Miami EST** via scheduled read-only monitoring.
 > Zero automated posting, liking, commenting, DMing, or scraping bots — strictly read-only observation of public profile counts, recent Reel engagement, response language (`EN / ES / HT`), keyword triggers (`LOCAL`, `HUBS`, `MIAMI`), and GitHub/Pages repo health.
@@ -11,7 +11,7 @@
 - **GitHub Repo:** `https://github.com/Pablodd1/305-open-ai`
 - **GitHub Pages Hub:** `https://pablodd1.github.io/305-open-ai/`
 - **YouTube:** **Appeal denied (`2027-01-01`)** — `JP Shorts to Learn` permanently closed under YouTube's **impersonation policy**. Do **NOT** create a replacement channel (`support.google.com/youtube/answer/2802168`). Focus 100% on Instagram + Threads + TikTok + X + GitHub/Pages.
-- **Legacy Clips Removed:** User manually deleted the `5` legacy JP clips from `@305openailab` after the `2027-01-01` baseline check.
+- **Legacy Clips Removed:** User manually deleted the `5` legacy JP clips from `@jas305aiculturelab` after the `2027-01-01` baseline check.
 
 ## Daily Check Log
 

@@ -1,6 +1,6 @@
 {
   "slug": "local-ai-workflows-n8n-and-ollama",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • JAS305 AI CULTURE • EN / ES / HT",
   "keyword": "AUTO",
   "cover": {
     "kicker": "SELF-HOSTED AUTOMATION • $0 PER TASK",
@@ -169,19 +169,19 @@
     "en": {
       "hook": "4 Free Self-Hosted AI Automation Tools for Self-Hosted Workflows.",
       "body": "Combine Ollama (MIT) for $0 local AI calls, n8n for visual workflows, Meilisearch (MIT) for instant document search, and Umami (MIT) for privacy-first analytics. Built for Miami Beach founders & developers who want full control.",
-      "cta": "Save this blueprint & comment \"AUTO\" for the starter stack (bio @305openai).",
+      "cta": "Save this blueprint & comment \"AUTO\" for the starter stack (bio @jas305aiculture).",
       "hashtags": ["#AIAutomation", "#n8n", "#OpenSourceAI", "#MiamiTech", "#MiamiBeach"]
     },
     "es": {
       "hook": "4 herramientas locales de automatización IA que reemplazan $300/mes en suscripciones.",
       "body": "Combina Ollama (MIT) para IA local sin costo por tokens, n8n para flujos visuales, Meilisearch (MIT) para búsqueda instantánea y Umami (MIT) para analítica privada desde Miami Beach.",
-      "cta": "Guarda esta guía y comenta \"AUTO\" para el stack inicial (bio @305openai).",
+      "cta": "Guarda esta guía y comenta \"AUTO\" para el stack inicial (bio @jas305aiculture).",
       "hashtags": ["#Automatizacion", "#InteligenciaArtificial", "#NegociosMiami", "#CodigoAbierto", "#MiamiBeach"]
     },
     "ht": {
       "hook": "4 zouti otomatizasyon IA lokal gratis ki ranplase $300/mwa abònman.",
       "body": "Mete Ollama (MIT) ansanm ak n8n pou aksyon otomatik, Meilisearch (MIT) pou rechèch rapid, ak Umami (MIT) pou estatistik prive sou pwòp sèvè w depi Miami Beach.",
-      "cta": "Anrejistre gid sa a epi kòmante \"AUTO\" pou pake demaraj la (bio @305openai).",
+      "cta": "Anrejistre gid sa a epi kòmante \"AUTO\" pou pake demaraj la (bio @jas305aiculture).",
       "hashtags": ["#Otomatizasyon", "#Teknoloji", "#BiznisMiami", "#Kreyol", "#MiamiBeach"]
     }
   },

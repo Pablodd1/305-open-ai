@@ -1,7 +1,7 @@
-# 305 Open AI Lab — Free-Core Local AI, Verified Open-Source Guide & Minimalist Diagram Studio 🌴
+# Jas305 AI Culture — Free-Core Local AI, Verified Open-Source Guide & Minimalist Diagram Studio 🌴
 
 > **MIT-Licensed Repository • Local-First Guides • Humanized Voice + Mild Latin Bossa Audio • Built in Miami Beach (`305`)**
-> **Public Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **Web Hub (GitHub Pages):** [https://pablodd1.github.io/305-open-ai/](https://pablodd1.github.io/305-open-ai/) | **Instagram:** `@305openai` *(pending optional rename to `@305openailab`)* | **YouTube:** On Hold *(no replacement channel)*
+> **Public Repository:** [https://github.com/Pablodd1/305-open-ai](https://github.com/Pablodd1/305-open-ai) | **Web Hub (GitHub Pages):** [https://pablodd1.github.io/305-open-ai/](https://pablodd1.github.io/305-open-ai/) | **Instagram / Threads:** @jas305aiculture *(formerly 305 Open AI Lab)* | **YouTube:** Permanently Closed *(no replacement channel)*
 
 Many teams compare paid cloud subscriptions against running **MIT and Apache-2.0 open-source AI models locally for $0**—privately, offline, and without sending personal or business data to third-party servers.
 
@@ -77,4 +77,4 @@ Created in **Miami Beach, FL (`305`)** by **Jasmel Acosta** ([`@jasmelacosta`](h
 
 Released under the [**MIT License**](./LICENSE) — free for commercial, personal, educational, and local use.
 
-> **Disclaimer:** **305 Open AI Lab** is an independent educational community project based in Miami Beach, FL. It is **not affiliated with, sponsored by, or endorsed by** OpenAI, Inc., xAI, Microsoft, GitHub, SourceForge, Codeberg, or any other listed third-party organization. All product names and trademarks belong to their respective owners. Guides are informational only and do not constitute legal, medical, regulatory, or financial compliance advice; always review software licenses and organizational policies before deployment.
+> **Disclaimer:** **Jas305 AI Culture** is an independent educational community project based in Miami Beach, FL. It is **not affiliated with, sponsored by, or endorsed by** OpenAI, Inc., xAI, Microsoft, GitHub, SourceForge, Codeberg, or any other listed third-party organization. All product names and trademarks belong to their respective owners. Guides are informational only and do not constitute legal, medical, regulatory, or financial compliance advice; always review software licenses and organizational policies before deployment.

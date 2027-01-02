@@ -1,5 +1,5 @@
 """Generate 3 distinct single-language voiced explainer MP4s (English, Español, Kreyòl Ayisyen)
-for the same topic using Option 1 (305 Open AI Lab) Editorial Sand & Obsidian styling.
+for the same topic using Option 1 (Jas305 AI Culture) Editorial Sand & Obsidian styling.
 
 Each video has:
   - Fully localized headline, highlight, 4 diagram steps, Everyday/Dev paths, subtitle box & CTA
@@ -58,9 +58,9 @@ PACK_01_LOCALIZED: dict[str, dict] = {
         "badge_color": PILL_WHITE,
         "text_color": TEXT_LIGHT,
         "voice": "en-US-BrianMultilingualNeural",
-        "rate": "+22%",
+        "rate": "+50%",
         "pitch": "-6Hz",
-        "kicker": "MIAMI BEACH  •  305 OPEN AI LAB  •  ENGLISH",
+        "kicker": "MIAMI BEACH  •  JAS305 AI CULTURE  •  ENGLISH",
         "hook_title": "Run AI Free on Your Laptop",
         "hook_highlight": "Free Core Tools • MIT Open Source",
         "card_title": "Local-First AI Blueprint",
@@ -80,15 +80,15 @@ PACK_01_LOCALIZED: dict[str, dict] = {
             "2. Use Jan.ai / LM Studio (no code) or Ollama for developers.",
             "3. Run Qwen 3, Llama & Whisper locally to cut cloud reliance.",
             "4. Organize your own code & docs with MIT-licensed Gitea.",
-            "Save this guide & comment \"LOCAL\" — links in @305openai bio.",
+            "Save this guide & comment \"LOCAL\" — links in @jas305aiculture bio.",
         ],
         "voice_script": [
-            "Hey Miami — welcome to 305 Open AI Lab. Here's how you can run real AI right on your laptop, with free core open-source tools.",
+            "Hey Miami — welcome to Jas305 AI Culture. Here's how you can run real AI right on your laptop, with free core open-source tools.",
             "First up, grab open tools from GitHub, SourceForge, Codeberg, and xAI public releases — so you're never locked into one vendor.",
             "Next, pick your lane. If you don't code, Jan.ai and LM Studio open in seconds. If you're a dev, fire up Ollama.",
             "Third, pull open weights like Qwen 3, Llama, or Faster-Whisper to process text and audio locally and cut down cloud reliance.",
             "And finally, keep your own code and notes organized locally with MIT-licensed Gitea. Clean, simple, and built for real work.",
-            "Save this guide, drop LOCAL in the comments, and check the starter links in our bio at 305 Open AI Lab.",
+            "Save this guide, drop LOCAL in the comments, and check the starter links in our bio at Jas305 AI Culture.",
         ],
     },
     "es": {
@@ -97,9 +97,9 @@ PACK_01_LOCALIZED: dict[str, dict] = {
         "badge_color": ACCENT_GOLD,
         "text_color": ACCENT_GOLD,
         "voice": "es-CU-ManuelNeural",
-        "rate": "+20%",
+        "rate": "+50%",
         "pitch": "-5Hz",
-        "kicker": "MIAMI BEACH  •  305 OPEN AI LAB  •  ESPAÑOL",
+        "kicker": "MIAMI BEACH  •  JAS305 AI CULTURE  •  ESPAÑOL",
         "hook_title": "Usa IA Gratis en Tu Laptop",
         "hook_highlight": "Software Base Gratis • Código Abierto MIT",
         "card_title": "Mapa de IA Local y Abierta",
@@ -119,15 +119,15 @@ PACK_01_LOCALIZED: dict[str, dict] = {
             "2. Usa Jan.ai / LM Studio (sin código) u Ollama para devs.",
             "3. Corre Qwen 3, Llama y Whisper local para depender menos de la nube.",
             "4. Guarda tu código y guías en Gitea (licencia MIT) en tu PC.",
-            "Guarda esta guía y comenta \"LOCAL\" — enlaces en @305openai.",
+            "Guarda esta guía y comenta \"LOCAL\" — enlaces en @jas305aiculture.",
         ],
         "voice_script": [
-            "¿Qué tal, Miami? Bienvenidos a 305 Open AI Lab. Así es como corres inteligencia artificial real en tu propia laptop, con software base gratis.",
+            "¿Qué tal, Miami? Bienvenidos a Jas305 AI Culture. Así es como corres inteligencia artificial real en tu propia laptop, con software base gratis.",
             "Primero, explora plataformas abiertas como GitHub, SourceForge, Codeberg y código público de xAI, sin depender de un solo proveedor.",
             "Segundo, elige tu camino. Si no programas, abre Jan.ai o LM Studio en segundos. Si eres dev, arranca con Ollama.",
             "Tercero, descarga modelos abiertos como Qwen 3, Llama o Faster-Whisper para trabajar directo en tu PC y bajar costos en la nube.",
             "Y cuarto, organiza tu código y tus notas en local con Gitea, bajo licencia MIT. Claro, práctico y listo para usar.",
-            "Guarda esta guía, comenta LOCAL y mira todos los enlaces en nuestra bio de 305 Open AI Lab.",
+            "Guarda esta guía, comenta LOCAL y mira todos los enlaces en nuestra bio de Jas305 AI Culture.",
         ],
     },
     "ht": {
@@ -138,9 +138,9 @@ PACK_01_LOCALIZED: dict[str, dict] = {
         # Note: edge-tts has no native ht-HT voice; Meta mms-tts-hat is CC-BY-NC-4.0 (non-commercial).
         # fr-FR-HenriNeural is used as a clearly documented phonetic demo voice alongside native Kreyòl text.
         "voice": "fr-FR-RemyMultilingualNeural",
-        "rate": "+18%",
+        "rate": "+50%",
         "pitch": "-6Hz",
-        "kicker": "MIAMI BEACH  •  305 OPEN AI LAB  •  KREYÒL AYISYEN",
+        "kicker": "MIAMI BEACH  •  JAS305 AI CULTURE  •  KREYÒL AYISYEN",
         "hook_title": "Sèvi ak IA Gratis sou Laptop Ou",
         "hook_highlight": "Lojisyèl Baz Gratis • Kòd Ouvè MIT",
         "card_title": "Plan IA Lokal pou Tout Moun",
@@ -160,15 +160,15 @@ PACK_01_LOCALIZED: dict[str, dict] = {
             "2. Sèvi ak Jan.ai / LM Studio (san kòd) oswa Ollama pou dev.",
             "3. Kouri Qwen 3, Llama ak Whisper lokal pou redwi frè entènèt.",
             "4. Kenbe kòd ak dokiman w yo sou Gitea (lisans MIT) lakay ou.",
-            "Anrejistre gid sa a epi kòmante \"LOCAL\" — lyen nan @305openai.",
+            "Anrejistre gid sa a epi kòmante \"LOCAL\" — lyen nan @jas305aiculture.",
         ],
         "voice_script": [
-            "Bonjou Miami — byenveni nan 305 Open AI Lab. Men kijan pou w kouri bon jan IA dirèkteman sou laptop ou, ak lojisyèl baz gratis.",
+            "Bonjou Miami — byenveni nan Jas305 AI Culture. Men kijan pou w kouri bon jan IA dirèkteman sou laptop ou, ak lojisyèl baz gratis.",
             "Premye etap: eksplore platfòm ouvè tankou GitHub, SourceForge, Codeberg, ak pwojè piblik xAI yo.",
             "Dezyèm etap: chwazi chemen pa w. San kòd, louvri Jan.ai oswa LM Studio. Pou devlopè, kòmanse vit ak Ollama.",
             "Twazyèm etap: telechaje modèl ouvè tankou Qwen 3, Llama, oswa Faster-Whisper pou travay lokalman epi redwi frè entènèt.",
             "Katriyèm etap: òganize pwòp kòd ak nòt ou yo ak Gitea, anba lisans MIT. Senp, klè, epi pratik.",
-            "Anrejistre gid sa a, kòmante LOCAL, epi gade tout lyen yo nan bio 305 Open AI Lab.",
+            "Anrejistre gid sa a, kòmante LOCAL, epi gade tout lyen yo nan bio Jas305 AI Culture.",
         ],
     },
 }
@@ -266,7 +266,7 @@ def _render_single_lang_frame(spec: dict, visible_steps: int, show_cta: bool, st
             draw,
             w // 2,
             1720 * SCALE,
-            "305 Open AI Lab  •  @aidynamicspro  •  @racepreview  •  @building.innovation  •  @305business",
+            "Jas305 AI Culture  •  @aidynamicspro  •  @racepreview  •  @building.innovation  •  @305business",
             _load_font(18 * SCALE, "semibold"),
             INK_MUTED,
         )

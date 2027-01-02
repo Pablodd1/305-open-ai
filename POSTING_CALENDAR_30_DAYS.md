@@ -1,6 +1,6 @@
-# 305 Open AI (`@305openai`) — 30-Day Account-Safe Trilingual Posting Calendar 🌴
+# Jas305 AI Culture (`@jas305aiculture`) — 30-Day Account-Safe Trilingual Posting Calendar 🌴
 
-> **Goal:** Safely warm up a brand-new Instagram & YouTube Shorts account (`@305openai`), build steady organic reach across Miami's **English • Español • Kreyòl Ayisyen** communities, and funnel backlinks cleanly to `https://github.com/Pablodd1/305-open-ai` and `https://pablodd1.github.io/305-open-ai/`.
+> **Goal:** Safely warm up a brand-new Instagram & YouTube Shorts account (`@jas305aiculture`), build steady organic reach across Miami's **English • Español • Kreyòl Ayisyen** communities, and funnel backlinks cleanly to `https://github.com/Pablodd1/305-open-ai` and `https://pablodd1.github.io/305-open-ai/`.
 
 ---
 
@@ -22,7 +22,7 @@
 | Day | Format | Pack Folder (`ready-to-post/`) | Keyword | Caption File | Ecosystem Spotlight |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Day 1** | Reel (`9:16`) | `01_free_local_ai_stack` | `LOCAL` | `caption_trilingual_305.txt` | `@jasmelacosta` + `@aidynamicspro` |
-| **Day 2** | Story Poll | *(EN/ES/HT poll: Mac or Windows?)* | — | Manual 1-slide poll | `@305openai` |
+| **Day 2** | Story Poll | *(EN/ES/HT poll: Mac or Windows?)* | — | Manual 1-slide poll | `@jas305aiculture` |
 | **Day 3** | Carousel (`3:4`) | `01_free_local_ai_stack` | `LOCAL` | `caption_01_english.txt` | GitHub + MIT hub intro |
 | **Day 4** | Rest / Engage | *(10 min genuine local replies)* | — | — | `#MiamiTech` `#MiamiBeach` |
 | **Day 5** | Reel (`9:16`) | `04_no_code_local_ai_apps` | `NOCODE` | `caption_trilingual_305.txt` | Everyday non-coder onboarding |
@@ -48,7 +48,7 @@
 | **Day 17** | Reel (`9:16`) | `07_private_healthcare_and_billing_ai` | `CLINIC` | `caption_trilingual_305.txt` | `@aiscribers` • `@cedexx` • `@medicalbillingmiami` |
 | **Day 18** | Carousel (`3:4`) | `06_local_ai_workflows_n8n_and_ollama` | `AUTO` | `caption_01_english.txt` | Self-hosted Umami MIT |
 | **Day 19** | Reel (`9:16`) | `08_3d_race_recon_and_building_ai` | `3D` | `caption_trilingual_305.txt` | `@racepreview` (RacePath3D) • `@apexstridelab` • `@building.innovation` |
-| **Day 20** | Rest / Engage | *(YouTube Shorts check: verify all 3 SRT tracks)* | — | — | YT `@305openai` & `@Cuasarx2` |
+| **Day 20** | Rest / Engage | *(YouTube Shorts check: verify all 3 SRT tracks)* | — | — | YT `@jas305aiculture` & `@Cuasarx2` |
 
 ---
 
@@ -64,7 +64,7 @@
 | **Day 25** | Carousel (`3:4`) | `09_xai_grok_build_and_open_weights` | `GROK` | `caption_01_english.txt` | Open-weights developer deep dive |
 | **Day 26** | Carousel (`3:4`) | `10_miami_hospitality_and_smb_ai_stack` | `305` | `caption_03_kreyol.txt` | Haitian Creole Miami SMB push |
 | **Day 27** | Story Collab | *(Reshare best-performing Reel to Story)* | — | Link sticker to GitHub Pages | `@aidynamicspro` + `@305business` |
-| **Day 28** | Carousel (`3:4`) | `01_free_local_ai_stack` *(Pinned Recap)* | `LOCAL` | `caption_trilingual_305.txt` | Pin to top of `@305openai` grid |
+| **Day 28** | Carousel (`3:4`) | `01_free_local_ai_stack` *(Pinned Recap)* | `LOCAL` | `caption_trilingual_305.txt` | Pin to top of `@jas305aiculture` grid |
 | **Day 29** | Carousel (`3:4`) | `08_3d_race_recon_and_building_ai` *(Recap)* | `3D` | `caption_02_espanol.txt` | Pin 3D showcase to grid |
 | **Day 30** | Monthly Audit | *(Review saves/shares by EN, ES, HT & plan Packs 11–20)* | — | Check Umami / GitHub traffic | Full 9-venture review |
 

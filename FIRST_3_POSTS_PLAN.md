@@ -1,17 +1,17 @@
-# 305 Open AI Lab (`@305openailab`) — First 3 Posts Launch Plan
+# Jas305 AI Culture (`@jas305aiculturelab`) — First 3 Posts Launch Plan
 
-> **Account Status:** Live on Instagram at `https://www.instagram.com/305openailab/` (`305 Open AI Lab • Miami Beach`).
+> **Account Status:** Live on Instagram at `https://www.instagram.com/jas305aiculture/` (`Jas305 AI Culture • Miami Beach`).
 > **YouTube Status:** **HARD HOLD** — Do NOT create or publish to any replacement YouTube channel (`https://support.google.com/youtube/answer/2802168`).
 > **Audio Style:** Deep, faster humanized male voice (`en-US-BrianMultilingualNeural`, `+14%`, `-6Hz`, SM7B broadcast warmth EQ) over a low-volume dramatic minor-key Latin pulse bed (`-22 dB` ducked under voice).
-> **MUSE Coordination:** Zero duplication with MUSE commercial campaigns (`LinkedIn ai-dynamics-miami-beach`, `@aidynamicspro`, GBP). Each post drives educational bio-hub traffic with `utm_source=305openailab` tracked in `aidynamic.pro` GA4 (`G-M1RHKRVS9M`).
+> **MUSE Coordination:** Zero duplication with MUSE commercial campaigns (`LinkedIn ai-dynamics-miami-beach`, `@aidynamicspro`, GBP). Each post drives educational bio-hub traffic with `utm_source=jas305aiculture` tracked in `aidynamic.pro` GA4 (`G-M1RHKRVS9M`).
 
 ---
 
 ## Pre-Flight (2 Minutes on Your Phone Before Post 1)
-1. Open Instagram mobile app logged into **`@305openailab`**.
+1. Open Instagram mobile app logged into **`@jas305aiculturelab`**.
 2. Upload Option 1 Avatar: `ready-to-post/brand-assets/avatar_305_open_ai_lab_1080x1080.png`.
 3. Add 1 clean Bio Link (mobile only):
-   `https://pablodd1.github.io/305-open-ai/?utm_source=ig_305openailab&utm_medium=bio&utm_campaign=first_3_launch`
+   `https://pablodd1.github.io/305-open-ai/?utm_source=ig_jas305aiculture&utm_medium=bio&utm_campaign=first_3_launch`
 
 ---
 
@@ -37,4 +37,4 @@
 - **Caption:** `ready-to-post/03_local_ai_for_miami_businesses/caption_trilingual_305.txt`
 - **Hook:** *"AI isn't just hype on a feed — Miami teams are using open-source models to solve real operational bottlenecks right now."*
 - **Ecosystem Spotlight:** `@racepreview` (`RacePath3D`), `@building.innovation`, `@aidynamicspro`, `@305business`.
-- **Day 6 Measurement Check:** Inspect IG Saves/Reach (`>= 3%` target), Shares/Reach (`>= 1.5%` target), `EN / ES / HT` comment ratio, and GA4 **`G-M1RHKRVS9M`** sessions under `utm_source=ig_305openailab` / `utm_source=305openailab`.
+- **Day 6 Measurement Check:** Inspect IG Saves/Reach (`>= 3%` target), Shares/Reach (`>= 1.5%` target), `EN / ES / HT` comment ratio, and GA4 **`G-M1RHKRVS9M`** sessions under `utm_source=ig_jas305aiculture` / `utm_source=jas305aiculture`.

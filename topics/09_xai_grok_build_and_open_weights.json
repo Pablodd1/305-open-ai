@@ -1,6 +1,6 @@
 {
   "slug": "xai-grok-build-and-open-weights",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • JAS305 AI CULTURE • EN / ES / HT",
   "keyword": "GROK",
   "cover": {
     "kicker": "XAI & OPEN-WEIGHT ECOSYSTEM • APACHE 2.0",
@@ -169,19 +169,19 @@
     "en": {
       "hook": "xAI Grok Build, Grok-1 & Free Local Weights — How to Actually Run Open AI Today.",
       "body": "You can audit xAI's Apache-2.0 Grok Build & Grok-1 releases on GitHub, run fast Qwen 3 & Llama 8B weights right on a 16GB laptop via Ollama/Jan.ai, and mirror your MIT code across GitHub, Codeberg, SourceForge & Gitea.",
-      "cta": "Save this map & comment \"GROK\" for the open-weights directory (bio @305openai).",
+      "cta": "Save this map & comment \"GROK\" for the open-weights directory (bio @jas305aiculture).",
       "hashtags": ["#OpenSourceAI", "#xAI", "#LocalLLM", "#MiamiTech", "#MiamiBeach"]
     },
     "es": {
       "hook": "xAI Grok Build, Grok-1 y modelos abiertos gratis — cómo correr IA libre hoy en tu laptop.",
       "body": "Audita los repos Apache-2.0 de xAI (Grok Build y Grok-1), corre Qwen 3 y Llama en una laptop de 16GB con Ollama o Jan.ai, y respalda tu código MIT en GitHub, Codeberg, SourceForge y Gitea desde Miami Beach.",
-      "cta": "Guarda este mapa y comenta \"GROK\" para el directorio abierto (bio @305openai).",
+      "cta": "Guarda este mapa y comenta \"GROK\" para el directorio abierto (bio @jas305aiculture).",
       "hashtags": ["#InteligenciaArtificial", "#CodigoAbierto", "#TecnologiaMiami", "#Programadores", "#MiamiBeach"]
     },
     "ht": {
       "hook": "xAI Grok Build, Grok-1 ak modèl ouvè gratis — kijan pou kouri IA lib sou laptop ou jodi a.",
       "body": "Verifye kòd Apache-2.0 xAI yo (Grok Build ak Grok-1), kouri Qwen 3 ak Llama sou yon laptop 16GB ak Ollama oswa Jan.ai, epi sove kòd MIT ou sou GitHub, Codeberg, SourceForge ak Gitea.",
-      "cta": "Anrejistre kat sa a epi kòmante \"GROK\" pou lis modèl ouvè yo (bio @305openai).",
+      "cta": "Anrejistre kat sa a epi kòmante \"GROK\" pou lis modèl ouvè yo (bio @jas305aiculture).",
       "hashtags": ["#Teknoloji", "#Devlope", "#BiznisMiami", "#Kreyol", "#MiamiBeach"]
     }
   },

@@ -1,26 +1,26 @@
-"""Generate minimalist 305 Open AI profile avatar (1080x1080) & YouTube banner (2048x1152),
-and stage ready-to-post carousels + 9:16 Latin-chill reels in ready-to-post/.
+"""Generate Style 2 (Miami Deco Magazine Poster) brand identity kit for Jas305 AI Culture:
+  - Avatar / Profile Logo (1080x1080 PNG, circular-crop safe for IG/Threads/TikTok/X/FB)
+  - Web Hub / OG Social Card Banner (2048x1152 PNG)
+  - X (Twitter) Header Banner (1500x500 PNG)
+  - Facebook Page Cover Banner (1640x624 PNG)
 """
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
-import shutil
 from PIL import Image, ImageDraw
 
 from diagram_studio import (
-    ACCENT_GOLD,
-    ACCENT_ORANGE,
     BG_CREAM,
-    CARD_DARK,
+    COBALT,
+    CORAL,
     INK_BLACK,
-    INK_MUTED,
-    PEACH_HIGHLIGHT,
     PILL_WHITE,
-    TEXT_LIGHT,
+    SUN_GOLD,
     _draw_centered_text,
+    _fit_font,
     _load_font,
-    _paste_shadow_box,
     _text_width,
 )
 
@@ -28,86 +28,159 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def render_avatar(out_path: Path) -> None:
+    """1080x1080 Miami Deco Magazine emblem designed to look razor-sharp in circular avatars."""
     s = 2
     w = h = 1080 * s
-    img = Image.new("RGBA", (w, h), (*BG_CREAM, 255))
-    _paste_shadow_box(img, (170 * s, 170 * s, 910 * s, 910 * s), 160 * s, CARD_DARK, blur=36, offset_y=22, shadow_alpha=75)
+    img = Image.new("RGB", (w, h), BG_CREAM)
     draw = ImageDraw.Draw(img)
 
-    # Top terracotta pill inside dark emblem
-    tag = "MIAMI BEACH"
-    f_tag = _load_font(34 * s, "bold")
-    tw = _text_width(draw, tag, f_tag) + 64 * s
-    tx0 = (w - tw) // 2
-    draw.rounded_rectangle((tx0, 275 * s, tx0 + tw, 338 * s), radius=30 * s, fill=ACCENT_ORANGE)
-    _draw_centered_text(draw, w // 2, 285 * s, tag, f_tag, PILL_WHITE)
+    cx, cy = w // 2, h // 2
+    # Outer Deco cobalt circle + crisp coral inner ring
+    r_outer = 468 * s
+    draw.ellipse((cx - r_outer, cy - r_outer, cx + r_outer, cy + r_outer), fill=COBALT, outline=INK_BLACK, width=10 * s)
+    r_inner = 428 * s
+    draw.ellipse((cx - r_inner, cy - r_inner, cx + r_inner, cy + r_inner), outline=CORAL, width=10 * s)
 
-    # Giant "305" + "OPEN AI LAB" (Option 1 Editorial Sand & Obsidian)
-    _draw_centered_text(draw, w // 2, 340 * s, "305", _load_font(232 * s, "bold"), TEXT_LIGHT)
-    draw.rounded_rectangle((310 * s, 602 * s, 770 * s, 610 * s), radius=4 * s, fill=ACCENT_ORANGE)
-    _draw_centered_text(draw, w // 2, 642 * s, "OPEN AI LAB", _load_font(68 * s, "bold"), ACCENT_GOLD)
-    _draw_centered_text(draw, w // 2, 748 * s, "MIT  •  EN  •  ES  •  HT", _load_font(29 * s, "mono"), (188, 182, 172))
+    # Top gold issue label
+    _draw_centered_text(draw, cx, 224 * s, "MIAMI BEACH", _load_font(34 * s, "bold"), SUN_GOLD)
+    draw.line((cx - 190 * s, 278 * s, cx + 190 * s, 278 * s), fill=CORAL, width=6 * s)
+
+    # Serif Masthead Wordmark (crisp breathing gap above coral ribbon)
+    _draw_centered_text(draw, cx, 302 * s, "Jas", _load_font(164 * s, "serif_italic"), BG_CREAM)
+    _draw_centered_text(draw, cx, 466 * s, "305", _load_font(184 * s, "serif_bold"), SUN_GOLD)
+
+    # Coral ribbon bar
+    draw.rectangle((cx - 296 * s, 704 * s, cx + 296 * s, 776 * s), fill=CORAL)
+    _draw_centered_text(draw, cx, 718 * s, "AI CULTURE", _load_font(48 * s, "bold"), BG_CREAM)
+
+    # Clean bottom language micro-tag
+    _draw_centered_text(draw, cx, 814 * s, "EN  •  ES  •  KREYÒL", _load_font(28 * s, "bold"), BG_CREAM)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    img.convert("RGB").resize((1080, 1080), Image.Resampling.LANCZOS).save(out_path, quality=95)
+    img.resize((1080, 1080), Image.Resampling.LANCZOS).save(out_path, quality=95)
 
 
 def render_youtube_banner(out_path: Path) -> None:
-    # YouTube safe area for all devices is centered 1546x423 inside 2048x1152
+    """2048x1152 Style 2 OG/Hub Banner (kept under legacy function name for compatibility)."""
     w, h = 2048, 1152
-    img = Image.new("RGBA", (w, h), (*BG_CREAM, 255))
-    _paste_shadow_box(img, (290, 385, w - 290, 767), 36, CARD_DARK, blur=24, offset_y=12, shadow_alpha=65)
+    img = Image.new("RGB", (w, h), BG_CREAM)
     draw = ImageDraw.Draw(img)
 
-    _draw_centered_text(draw, w // 2, 430, "MIAMI BEACH  •  INDEPENDENT MIT OPEN-SOURCE GUIDE", _load_font(22, "bold"), ACCENT_ORANGE)
-    _draw_centered_text(draw, w // 2, 474, "305 Open AI Lab", _load_font(90, "bold"), TEXT_LIGHT)
+    # Top masthead + coral divider
+    draw.rectangle((0, 0, w, 170), fill=COBALT)
+    draw.text((104, 66), "MIAMI BEACH ISSUE  •  VOL. 01", font=_load_font(30, "bold"), fill=SUN_GOLD)
+    right_lbl = "EN  •  ES  •  KREYÒL AYISYEN"
+    draw.text((w - 104 - _text_width(draw, right_lbl, _load_font(30, "bold")), 66), right_lbl, font=_load_font(30, "bold"), fill=BG_CREAM)
+    draw.rectangle((0, 170, w, 190), fill=CORAL)
 
-    hl = "Simple AI Diagrams for Everyday People & Developers  •  Open-Source Local Guides"
-    f_sub = _load_font(26, "semibold")
-    hw = _text_width(draw, hl, f_sub) + 44
-    hx0 = (w - hw) // 2
-    draw.rounded_rectangle((hx0, 608, hx0 + hw, 656), radius=14, fill=PEACH_HIGHLIGHT)
-    _draw_centered_text(draw, w // 2, 614, hl, f_sub, INK_BLACK)
+    # Central framed editorial masthead card
+    draw.rectangle((148, 298, w - 148, 848), fill=PILL_WHITE, outline=INK_BLACK, width=6)
+    draw.rectangle((160, 310, w - 160, 836), outline=COBALT, width=3)
 
+    _draw_centered_text(draw, w // 2, 356, "INDEPENDENT AI & OPEN-SOURCE EDUCATION", _load_font(26, "bold"), CORAL)
+    _draw_centered_text(draw, w // 2, 404, "Jas305 AI Culture", _load_font(124, "serif_bold"), COBALT)
+    draw.line((320, 566, w - 320, 566), fill=INK_BLACK, width=5)
     _draw_centered_text(
         draw,
         w // 2,
-        686,
-        "pablodd1.github.io/305-open-ai  •  aidynamic.pro  •  @racepreview (RacePath3D)  •  buildingapp.us  •  305business.llc",
-        _load_font(20, "regular"),
-        (195, 189, 178),
+        594,
+        "Plain-language guides, local AI stacks & Q&A for everyday Miami builders.",
+        _load_font(38, "serif_italic"),
+        CORAL,
     )
     _draw_centered_text(
         draw,
         w // 2,
-        724,
-        "Independent educational community project — not affiliated with third-party tool or model vendors.",
-        _load_font(16, "regular"),
-        (146, 140, 132),
+        668,
+        "@jas305aiculture  •  pablodd1.github.io/305-open-ai  •  aidynamic.pro  •  @racepreview",
+        _load_font(26, "bold"),
+        INK_BLACK,
     )
+    _draw_centered_text(
+        draw,
+        w // 2,
+        742,
+        "MIT-licensed educational project — independent, not affiliated with OpenAI, xAI, or third-party vendors.",
+        _load_font(22, "serif"),
+        (78, 82, 92),
+    )
+
+    # Bottom cobalt stripe
+    draw.rectangle((0, h - 148, w, h), fill=COBALT)
+    _draw_centered_text(draw, w // 2, h - 98, "MIAMI BEACH (305)  •  SAVE, LEARN & BUILD IN YOUR LANGUAGE", _load_font(28, "bold"), SUN_GOLD)
+
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    img.convert("RGB").save(out_path, quality=95)
+    img.save(out_path, quality=95)
 
 
-def stage_ready_to_post() -> None:
+def render_x_banner(out_path: Path) -> None:
+    """1500x500 Style 2 X (Twitter) header keeping bottom-left avatar area clear."""
+    w, h = 1500, 500
+    img = Image.new("RGB", (w, h), BG_CREAM)
+    draw = ImageDraw.Draw(img)
+
+    draw.rectangle((0, 0, w, 72), fill=COBALT)
+    draw.rectangle((0, 72, w, 84), fill=CORAL)
+    draw.rectangle((0, h - 54, w, h), fill=COBALT)
+
+    draw.text((w - 500, 22), "MIAMI BEACH  •  EN  •  ES  •  KREYÒL", font=_load_font(21, "bold"), fill=SUN_GOLD)
+
+    # Shift primary lockup slightly right so X avatar circle never covers text
+    tx = 320
+    draw.text((tx, 134), "Jas305 AI Culture", font=_load_font(86, "serif_bold"), fill=COBALT)
+    draw.line((tx, 248, w - 90, 248), fill=INK_BLACK, width=4)
+    draw.text((tx, 270), "Local AI, Open-Source Guides & Daily AI/LLM Q&A.", font=_load_font(32, "serif_italic"), fill=CORAL)
+    draw.text((tx, 332), "@jas305aiculture  •  MIT Licensed  •  pablodd1.github.io/305-open-ai", font=_load_font(23, "bold"), fill=INK_BLACK)
+
+    draw.text((tx, h - 38), "Independent educational project — not affiliated with third-party AI vendors.", font=_load_font(17, "serif"), fill=BG_CREAM)
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path, quality=95)
+
+
+def render_fb_banner(out_path: Path) -> None:
+    """1640x624 Style 2 Facebook Page cover banner (centered safe zone)."""
+    w, h = 1640, 624
+    img = Image.new("RGB", (w, h), BG_CREAM)
+    draw = ImageDraw.Draw(img)
+
+    draw.rectangle((0, 0, w, 92), fill=COBALT)
+    draw.rectangle((0, 92, w, 108), fill=CORAL)
+    draw.rectangle((0, h - 78, w, h), fill=COBALT)
+
+    _draw_centered_text(draw, w // 2, 32, "MIAMI BEACH ISSUE  •  VOL. 01  •  EN / ES / KREYÒL AYISYEN", _load_font(24, "bold"), SUN_GOLD)
+    _draw_centered_text(draw, w // 2, 168, "Jas305 AI Culture", _load_font(104, "serif_bold"), COBALT)
+    draw.line((250, 304, w - 250, 304), fill=INK_BLACK, width=4)
+    _draw_centered_text(draw, w // 2, 328, "Simple local AI guides & Q&A for everyday Miami builders.", _load_font(36, "serif_italic"), CORAL)
+    _draw_centered_text(draw, w // 2, 404, "@jas305aiculture  •  github.com/Pablodd1/305-open-ai", _load_font(25, "bold"), INK_BLACK)
+    _draw_centered_text(draw, w // 2, h - 52, "Independent educational project — not affiliated with OpenAI, xAI, or listed vendors.", _load_font(19, "serif"), BG_CREAM)
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path, quality=95)
+
+
+def stage_ready_to_post() -> dict[str, str]:
     ready = ROOT / "ready-to-post"
     brand_dir = ready / "brand-assets"
     brand_dir.mkdir(parents=True, exist_ok=True)
-    render_avatar(brand_dir / "avatar_305_open_ai_1080x1080.png")
-    render_avatar(brand_dir / "avatar_305_open_ai_lab_1080x1080.png")
-    render_youtube_banner(brand_dir / "youtube_banner_305_open_ai_2048x1152.png")
-    render_youtube_banner(brand_dir / "banner_305_open_ai_lab_2048x1152.png")
 
-    outputs = ROOT / "outputs"
-    for pack_dir in sorted(outputs.iterdir()):
-        if not pack_dir.is_dir() or pack_dir.name.startswith("_"):
-            continue
-        dest = ready / pack_dir.name
-        if dest.exists():
-            shutil.rmtree(dest)
-        shutil.copytree(pack_dir, dest)
+    paths = {
+        "avatar_jas305": brand_dir / "avatar_jas305_ai_culture_1080x1080.png",
+        "og_banner": brand_dir / "banner_jas305_ai_culture_2048x1152.png",
+        "x_banner": brand_dir / "x_banner_jas305_ai_culture_1500x500.png",
+        "fb_banner": brand_dir / "fb_banner_jas305_ai_culture_1640x624.png",
+    }
+    render_avatar(paths["avatar_jas305"])
+    render_youtube_banner(paths["og_banner"])
+    render_x_banner(paths["x_banner"])
+    render_fb_banner(paths["fb_banner"])
+
+    # Update live GitHub Pages social preview card
+    docs_og = ROOT / "docs" / "og-card.png"
+    render_youtube_banner(docs_og)
+    paths["docs_og"] = docs_og
+    return {k: str(v) for k, v in paths.items()}
 
 
 if __name__ == "__main__":
-    stage_ready_to_post()
-    print("Staged brand assets and 3 ready-to-post packs in ready-to-post/")
+    print(json.dumps(stage_ready_to_post(), indent=2))

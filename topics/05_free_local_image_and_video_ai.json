@@ -1,6 +1,6 @@
 {
   "slug": "free-local-image-and-video-ai",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • JAS305 AI CULTURE • EN / ES / HT",
   "keyword": "VISUAL",
   "cover": {
     "kicker": "OPEN CREATIVE STACK • LOCAL STUDIO",
@@ -159,7 +159,7 @@
         { "label": "Agencies", "color": "#7BAE7F", "pos": "top_left" },
         { "label": "Developers", "color": "#E05A2B", "pos": "top_right" },
         { "label": "Batch Scale", "color": "#E9C46A", "pos": "bottom_right" },
-        { "label": "305 Open AI", "color": "#5B9BD5", "pos": "bottom_left" }
+        { "label": "Jas305 AI Culture", "color": "#5B9BD5", "pos": "bottom_left" }
       ],
       "everyday_path": "Clone our MIT repo & edit 1 JSON file to render",
       "dev_path": "GitHub: github.com/Pablodd1/305-open-ai"
@@ -169,19 +169,19 @@
     "en": {
       "hook": "4 Free Local Visual & 3D AI Tools — Zero Monthly Credits, Zero Watermarks.",
       "body": "Build studio images, 3D building & race flythroughs, and automated 9:16 reels right on your own PC using Flux.1 Schnell (Apache 2.0), ComfyUI, Blender 3D, and our MIT FFmpeg + Pillow diagram studio from Miami Beach.",
-      "cta": "Save this stack & comment \"VISUAL\" for our free MIT repo (bio @305openai).",
+      "cta": "Save this stack & comment \"VISUAL\" for our free MIT repo (bio @jas305aiculture).",
       "hashtags": ["#OpenSourceAI", "#ComfyUI", "#Blender3D", "#MiamiTech", "#MiamiBeach"]
     },
     "es": {
       "hook": "4 herramientas locales gratis de imagen, video y 3D — sin créditos mensuales ni marcas de agua.",
       "body": "Crea imágenes, recorridos 3D de edificios y maratones, y reels 9:16 en tu propia PC con Flux.1 Schnell (Apache 2.0), ComfyUI, Blender 3D y nuestro estudio MIT con FFmpeg desde Miami Beach.",
-      "cta": "Guarda esta guía y comenta \"VISUAL\" para el repo MIT (bio @305openai).",
+      "cta": "Guarda esta guía y comenta \"VISUAL\" para el repo MIT (bio @jas305aiculture).",
       "hashtags": ["#InteligenciaArtificial", "#Diseno3D", "#CodigoAbierto", "#TecnologiaMiami", "#MiamiBeach"]
     },
     "ht": {
       "hook": "4 zouti imaj, videyo ak 3D lokal gratis — san kredi chak mwa epi san mak dlo.",
       "body": "Kreye imaj, videyo 3D pou bilding ak kous, ak reels 9:16 sou pwòp PC w ak Flux.1 Schnell (Apache 2.0), ComfyUI, Blender 3D ak estidyo MIT FFmpeg nou an depi Miami Beach.",
-      "cta": "Anrejistre gid sa a epi kòmante \"VISUAL\" pou kòd MIT a (bio @305openai).",
+      "cta": "Anrejistre gid sa a epi kòmante \"VISUAL\" pou kòd MIT a (bio @jas305aiculture).",
       "hashtags": ["#Teknoloji", "#Kreyate", "#BiznisMiami", "#Kreyol", "#MiamiBeach"]
     }
   },

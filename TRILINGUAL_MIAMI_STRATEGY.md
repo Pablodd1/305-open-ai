@@ -3,15 +3,15 @@
 ## 1. The Verdict: 1 Unified Trilingual Video vs. 3 Separate Language Videos
 
 ### ❌ Do NOT upload 3 separate copies of the same video (`1 EN`, `1 ES`, `1 Creole`) on ONE account
-1. **The Early Swipe-Away Penalty:** On a single account (`@305openai`), if Post A is English-only, Post B is Spanish-only, and Post C is Haitian-Creole-only, ~65–85% of your existing followers will immediately scroll past the two posts not in their primary language. Both Instagram Reels and YouTube Shorts treat <2-second swipe-aways from your seed audience as a strong negative retention signal and throttle distribution.
+1. **The Early Swipe-Away Penalty:** On a single account (`@jas305aiculture`), if Post A is English-only, Post B is Spanish-only, and Post C is Haitian-Creole-only, ~65–85% of your existing followers will immediately scroll past the two posts not in their primary language. Both Instagram Reels and YouTube Shorts treat <2-second swipe-aways from your seed audience as a strong negative retention signal and throttle distribution.
 2. **Duplicate Visual Suppression:** Uploading the same visual timeline three times back-to-back triggers repetitive-content suppression and clutters your profile grid with triplicate thumbnails.
 3. *(When separate videos DO make sense: Only if you run paid Meta Geo-Ads segmented by language, or 3 separate regional accounts—which divides follower authority.)*
 
 ### ✅ The Winning "305 Trilingual Ribbon" Formula (1 Unified Video + Built-In `EN / ES / HT` Sub-Strip + 3 Generated Captions)
-Because **305 Open AI** uses **silent minimalist visual diagrams + mild instrumental Miami Latin bossa guitar** (with **zero spoken voiceover**), there is **zero spoken-language clash**!
+Because **Jas305 AI Culture** uses **silent minimalist visual diagrams + mild instrumental Miami Latin bossa guitar** (with **zero spoken voiceover**), there is **zero spoken-language clash**!
 - **Inside the Diagram:** Universal visual icons, numbers (`$0.00`, `Offline-Capable`, `MIT`), and clean technical names (`Ollama`, `SourceForge`, `Gitea`, `xAI Grok Build`, `RacePath3D`).
 - **Synced 305 Trilingual Subtitle Card (`EN` + `ES` + `HT`):** At the bottom of every `9:16` animated stage (and as a clean micro-ribbon on every `3:4` carousel slide), three color-coded lines (`EN` crisp white, `ES` warm gold, `HT` coastal teal) deliver the takeaway simultaneously in **English, Miami Spanish, and Haitian Creole**.
-- **Cultural Differentiation ("Only in 305"):** Miami / Miami Beach is the **only tech hub in the Americas** whose civic DNA is trilingual (`English • Español • Kreyòl Ayisyen`). Turning that civic signature into sleek minimalist AI blueprints makes `@305openai` immediately recognizable and impossible to copy generically.
+- **Cultural Differentiation ("Only in 305"):** Miami / Miami Beach is the **only tech hub in the Americas** whose civic DNA is trilingual (`English • Español • Kreyòl Ayisyen`). Turning that civic signature into sleek minimalist AI blueprints makes `@jas305aiculture` immediately recognizable and impossible to copy generically.
 - **YouTube Native Multi-Language Indexing:** Attach the 3 auto-generated `.srt` files (`subtitles_en.srt`, `subtitles_es.srt`, `subtitles_ht.srt`) in YouTube Studio's **Subtitles** tab on your single Short so YouTube indexes all three languages in search.
 
 ---

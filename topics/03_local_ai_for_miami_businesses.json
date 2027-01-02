@@ -1,6 +1,6 @@
 {
   "slug": "miami-local-ai-use-cases",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI LAB • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • JAS305 AI CULTURE • EN / ES / HT",
   "keyword": "MIAMI",
   "cover": {
     "kicker": "REAL MIAMI WORKFLOWS • MIT & FREE LOCAL AI",
@@ -28,7 +28,7 @@
       "Two: private document search. Drop PDFs and manuals into Jan.ai or Meilisearch and pull cited answers fast.",
       "Three: three-D spatial previews — from marathon course reconnaissance on RacePath3D to structural models at Building Innovation AI.",
       "Four: local workflow prototypes pairing Ollama with self-hosted scripts that run on your own schedule.",
-      "Save this playbook before your next project. Drop MIAMI below, and explore the links in our bio at 305 Open AI Lab."
+      "Save this playbook before your next project. Drop MIAMI below, and explore the links in our bio at Jas305 AI Culture."
     ],
     "hook_subs": {
       "en": "4 real ways Miami businesses & creators build locally with open-source AI.",
@@ -126,7 +126,7 @@
       "icon_letters": "DS",
       "name": "Private Document Brain",
       "badge": "MIT Stack • Ollama + Meilisearch",
-      "subtitle": "Chat with local PDFs, SOPs, invoices, and manuals on your own machine on your own machine.",
+      "subtitle": "Chat with local PDFs, SOPs, invoices, and manuals on your own machine.",
       "sub_es": "ES: Consulta local PDFs, facturas y manuales en tu propia computadora en milisegundos.",
       "sub_ht": "HT: Chèche repons nan plis pase 1,000 PDF, fakti ak dokiman sou pwòp òdinatè w.",
       "window_status": "local vector + keyword index active",
@@ -178,19 +178,19 @@
     "en": {
       "hook": "4 Practical Ways Miami Businesses, Athletes & Creators Explore Local Open-Source AI.",
       "body": "From offline meeting & clinical transcription to private PDF search, 3D marathon course reconnaissance (@racepreview / RacePath3D), and 3D structural inspection (@building.innovation), open-source AI lets you build real tools in Miami Beach without monthly cloud lock-in.",
-      "cta": "Save this playbook & comment \"MIAMI\" for the free MIT blueprints (link in @305openai bio).",
+      "cta": "Save this playbook & comment \"MIAMI\" for the free MIT blueprints (link in @jas305aiculture bio).",
       "hashtags": ["#MiamiTech", "#MiamiBusiness", "#RacePath3D", "#OpenSourceAI", "#MiamiBeach"]
     },
     "es": {
       "hook": "4 formas reales en que negocios, atletas y creadores en Miami reducen costos recurrentes con IA local.",
       "body": "Desde notas de voz privadas sin internet y búsqueda en PDFs hasta reconocimiento 3D de maratones (@racepreview / RacePath3D) e inspección estructural 3D (@building.innovation), la IA abierta te da control total desde Miami Beach.",
-      "cta": "Guarda esta guía y comenta \"MIAMI\" para guardar la guía — plantillas en bio (link en bio @305openai).",
+      "cta": "Guarda esta guía y comenta \"MIAMI\" para guardar la guía — plantillas en bio (link en bio @jas305aiculture).",
       "hashtags": ["#NegociosMiami", "#EmprendedoresMiami", "#InteligenciaArtificial", "#RacePreview", "#MiamiBeach"]
     },
     "ht": {
       "hook": "4 fason reyèl biznis, atlèt ak kreyatè nan Miami redwi frè lojisyèl ak IA lokal gratis.",
       "body": "Soti nan nòt vokal prive san entènèt ak rechèch nan PDF rive nan rekonesans kous 3D (@racepreview / RacePath3D) ak enspeksyon bilding 3D (@building.innovation), IA kòd ouvè ba ou kontwòl total depi Miami Beach.",
-      "cta": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou sove gid la — modèl yo nan bio (lyen nan bio @305openai).",
+      "cta": "Anrejistre gid sa a epi kòmante \"MIAMI\" pou sove gid la — modèl yo nan bio (lyen nan bio @jas305aiculture).",
       "hashtags": ["#BiznisMiami", "#Teknoloji", "#Antreprene", "#RacePath3D", "#MiamiBeach"]
     }
   },

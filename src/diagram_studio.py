@@ -1,9 +1,10 @@
-"""MIT-licensed Minimalist Diagram Carousel (3:4) & Animated Explanation Reel (9:16) Studio.
+"""MIT-licensed Style 2 (Miami Deco Magazine Poster) Carousel (3:4) & Reel (9:16) Studio.
 
-Features the Miami Beach "305 Trilingual Ribbon" (English • Español • Kreyòl Ayisyen):
-one unified visual diagram video/carousel with synced trilingual subtitles, 3 standalone
-localized captions + 1 unified trilingual Miami caption (using 2026 5-hashtag SEO rules),
-and time-synced EN/ES/HT .srt closed-caption tracks.
+Brand: Jas305 AI Culture (@jas305aiculture) — Miami Beach (305)
+Aesthetic: Sunlit bone paper, deep cobalt mastheads, bold coral rules & italics,
+high-contrast Georgia editorial serif headlines, sun-gold issue numbers, and
+synced EN / ES / Kreyòl Ayisyen trilingual blocks with 1.5x deep human male voiceover
+and low-volume dramatic minor-key Latin pulse audio.
 """
 
 from __future__ import annotations
@@ -24,34 +25,38 @@ from voiceover import (
     synthesize_voiceover_segments,
 )
 
-# Palette (Miami Sand + Editorial Charcoal + Sunset Terracotta + Coastal Teal)
-BG_CREAM = (239, 236, 228)
-INK_BLACK = (20, 20, 20)
-INK_MUTED = (88, 84, 78)
-PEACH_HIGHLIGHT = (247, 197, 168)
-CARD_DARK = (22, 21, 19)
-CARD_INNER = (33, 31, 28)
-CARD_BORDER = (58, 54, 49)
-PILL_WHITE = (252, 250, 245)
-ACCENT_ORANGE = (224, 90, 43)
-INK_ORANGE_AA = (181, 61, 21)  # 5.2:1 WCAG AA contrast on PILL_WHITE
-ACCENT_GOLD = (233, 196, 106)
-ACCENT_TEAL = (110, 198, 202)
-INK_TEAL_DARK = (31, 106, 112)
-TEXT_LIGHT = (245, 242, 235)
-TEXT_DIM = (156, 150, 141)
+# Style 2 — Miami Deco Magazine Poster Palette
+BG_CREAM = (250, 245, 235)       # Sunlit editorial bone paper
+COBALT = (24, 52, 94)            # Deep Deco navy masthead & primary blocks
+CORAL = (230, 57, 70)            # Bold Miami coral accent & italics
+SUN_GOLD = (244, 162, 97)        # Warm coastal sun gold
+INK_BLACK = (18, 22, 28)         # Editorial ink
+INK_MUTED = (68, 72, 82)         # Secondary serif caption ink
+RULE_LIGHT = (212, 204, 190)     # Soft hairline border on bone paper
+PILL_WHITE = (255, 252, 246)     # Clean card paper
+CARD_DARK = COBALT               # Mapped for backwards compatibility
+CARD_INNER = (18, 40, 74)        # Slightly deeper cobalt inner box
+CARD_BORDER = (56, 86, 130)      # Crisp cobalt hairline
+PEACH_HIGHLIGHT = (252, 222, 206)
+ACCENT_ORANGE = CORAL
+INK_ORANGE_AA = (176, 36, 48)    # High-contrast coral-red (>= 5.5:1 on cream)
+ACCENT_GOLD = SUN_GOLD
+ACCENT_TEAL = (118, 206, 202)
+INK_TEAL_DARK = (24, 88, 92)
+TEXT_LIGHT = (250, 245, 235)
+TEXT_DIM = (188, 198, 214)
 
 CAROUSEL_W, CAROUSEL_H = 1080, 1440  # 3:4 tall Instagram carousel
-REEL_W, REEL_H = 1080, 1920          # 9:16 vertical Reels & YouTube Shorts
-SCALE = 2                            # 2x supersampling for crisp typography & curves
+REEL_W, REEL_H = 1080, 1920          # 9:16 vertical Reels / TikTok / FB Reels
+SCALE = 2                            # 2x supersampling for crisp print-grade edges
 
 REEL_STAGES: list[tuple[int, bool, float]] = [
-    (0, False, 4.5),  # Hook + trilingual intro (WCAG/SRT <= 20 CPS)
-    (1, False, 4.5),  # Step 1
-    (2, False, 4.5),  # Step 2
-    (3, False, 4.5),  # Step 3
-    (4, False, 4.5),  # Step 4
-    (4, True, 4.8),   # Trilingual Save/Comment CTA
+    (0, False, 3.6),  # Hook + trilingual intro
+    (1, False, 3.6),  # Step 1
+    (2, False, 3.6),  # Step 2
+    (3, False, 3.6),  # Step 3
+    (4, False, 3.6),  # Step 4
+    (4, True, 4.0),   # Trilingual Save/Comment CTA
 ]
 
 
@@ -66,6 +71,9 @@ def _load_font(size: int, weight: str = "regular") -> ImageFont.FreeTypeFont:
         "semibold": ["C:/Windows/Fonts/seguisb.ttf", "C:/Windows/Fonts/segoeuib.ttf"],
         "mono": ["C:/Windows/Fonts/CascadiaMono.ttf", "C:/Windows/Fonts/consolab.ttf"],
         "regular": ["C:/Windows/Fonts/segoeui.ttf", "C:/Windows/Fonts/arial.ttf"],
+        "serif_bold": ["C:/Windows/Fonts/georgiab.ttf", "C:/Windows/Fonts/timesbd.ttf"],
+        "serif_italic": ["C:/Windows/Fonts/georgiaz.ttf", "C:/Windows/Fonts/georgiai.ttf"],
+        "serif": ["C:/Windows/Fonts/georgia.ttf", "C:/Windows/Fonts/times.ttf"],
     }.get(weight, ["C:/Windows/Fonts/segoeui.ttf"])
     for path in candidates:
         if Path(path).exists():
@@ -86,7 +94,6 @@ def _fit_font(
     max_width: int,
     min_size: int = 16,
 ) -> ImageFont.FreeTypeFont:
-    """Return the largest font <= base_size whose rendered width fits within max_width."""
     size = base_size
     min_scaled = min_size * SCALE
     step = max(2, 2 * SCALE)
@@ -138,9 +145,9 @@ def _paste_shadow_box(
     rect: tuple[int, int, int, int],
     radius: int,
     fill: tuple[int, int, int],
-    blur: int = 24,
-    offset_y: int = 14,
-    shadow_alpha: int = 52,
+    blur: int = 20,
+    offset_y: int = 10,
+    shadow_alpha: int = 44,
 ) -> None:
     x0, y0, x1, y1 = rect
     pad = blur * 3
@@ -149,7 +156,7 @@ def _paste_shadow_box(
     ldraw.rounded_rectangle(
         (pad, pad + offset_y, pad + (x1 - x0), pad + offset_y + (y1 - y0)),
         radius=radius,
-        fill=(0, 0, 0, shadow_alpha),
+        fill=(18, 22, 28, shadow_alpha),
     )
     layer = layer.filter(ImageFilter.GaussianBlur(blur))
     ldraw = ImageDraw.Draw(layer)
@@ -161,18 +168,18 @@ def _paste_shadow_box(
     canvas.alpha_composite(layer, (x0 - pad, y0 - pad))
 
 
-def _draw_sparkle(draw: ImageDraw.ImageDraw, cx: int, cy: int, r: int, color: tuple[int, int, int]) -> None:
-    pts = [
-        (cx, cy - r),
-        (cx + r // 4, cy - r // 4),
-        (cx + r, cy),
-        (cx + r // 4, cy + r // 4),
-        (cx, cy + r),
-        (cx - r // 4, cy + r // 4),
-        (cx - r, cy),
-        (cx - r // 4, cy - r // 4),
-    ]
-    draw.polygon(pts, fill=color)
+def _draw_masthead(draw: ImageDraw.ImageDraw, w: int, left_text: str, right_text: str = "JAS305 AI CULTURE", top_h: int = 112) -> int:
+    """Draw the signature Style 2 cobalt masthead + coral divider rule."""
+    mh = top_h * SCALE
+    draw.rectangle((0, 0, w, mh), fill=COBALT)
+    f_m = _load_font(22 * SCALE, "bold")
+    y_txt = (mh - 26 * SCALE) // 2
+    draw.text((70 * SCALE, y_txt), left_text, font=f_m, fill=SUN_GOLD)
+    rw = _text_width(draw, right_text, f_m)
+    draw.text((w - 70 * SCALE - rw, y_txt), right_text, font=f_m, fill=BG_CREAM)
+    rule_h = 14 * SCALE
+    draw.rectangle((0, mh, w, mh + rule_h), fill=CORAL)
+    return mh + rule_h
 
 
 def _draw_star5(draw: ImageDraw.ImageDraw, cx: int, cy: int, outer_r: int, color: tuple[int, int, int]) -> None:
@@ -210,23 +217,21 @@ def _draw_footer_dots(
     gap = 22 * SCALE
     total_w = (total_slides - 1) * gap
     start_x = (w - total_w) // 2
-    y = h - 72 * SCALE
+    y = h - 62 * SCALE
     for i in range(total_slides):
         cx = start_x + i * gap
-        if i <= current_idx:
-            draw.ellipse((cx - dot_r, y - dot_r, cx + dot_r, y + dot_r), fill=INK_BLACK)
+        if i == current_idx:
+            draw.ellipse((cx - dot_r, y - dot_r, cx + dot_r, y + dot_r), fill=CORAL)
+        elif i < current_idx:
+            draw.ellipse((cx - dot_r, y - dot_r, cx + dot_r, y + dot_r), fill=COBALT)
         else:
-            draw.ellipse(
-                (cx - dot_r, y - dot_r, cx + dot_r, y + dot_r),
-                outline=(150, 145, 136),
-                width=2 * SCALE,
-            )
+            draw.ellipse((cx - dot_r, y - dot_r, cx + dot_r, y + dot_r), outline=COBALT, width=2 * SCALE)
     if current_idx < total_slides - 1:
-        acx, acy, ar = w - 84 * SCALE, y, 26 * SCALE
-        draw.ellipse((acx - ar, acy - ar, acx + ar, acy + ar), outline=INK_BLACK, width=3 * SCALE)
-        draw.line((acx - 10 * SCALE, acy, acx + 10 * SCALE, acy), fill=INK_BLACK, width=3 * SCALE)
-        draw.line((acx + 3 * SCALE, acy - 8 * SCALE, acx + 11 * SCALE, acy), fill=INK_BLACK, width=3 * SCALE)
-        draw.line((acx + 3 * SCALE, acy + 8 * SCALE, acx + 11 * SCALE, acy), fill=INK_BLACK, width=3 * SCALE)
+        acx, acy, ar = w - 80 * SCALE, y, 24 * SCALE
+        draw.ellipse((acx - ar, acy - ar, acx + ar, acy + ar), outline=COBALT, width=3 * SCALE)
+        draw.line((acx - 9 * SCALE, acy, acx + 9 * SCALE, acy), fill=CORAL, width=3 * SCALE)
+        draw.line((acx + 2 * SCALE, acy - 7 * SCALE, acx + 10 * SCALE, acy), fill=CORAL, width=3 * SCALE)
+        draw.line((acx + 2 * SCALE, acy + 7 * SCALE, acx + 10 * SCALE, acy), fill=CORAL, width=3 * SCALE)
 
 
 def _draw_cursor_tag(
@@ -237,76 +242,58 @@ def _draw_cursor_tag(
     rgb: tuple[int, int, int],
     font: ImageFont.FreeTypeFont,
 ) -> None:
-    ptr = [(x, y), (x + 18 * SCALE, y + 7 * SCALE), (x + 7 * SCALE, y + 18 * SCALE)]
-    draw.polygon(ptr, fill=rgb)
     tw = _text_width(draw, label, font)
-    px0, py0 = x + 14 * SCALE, y + 12 * SCALE
-    px1, py1 = px0 + tw + 28 * SCALE, py0 + 38 * SCALE
-    draw.rounded_rectangle((px0, py0, px1, py1), radius=18 * SCALE, fill=rgb)
-    draw.text((px0 + 14 * SCALE, py0 + 6 * SCALE), label, font=font, fill=INK_BLACK)
+    px0, py0 = x, y
+    px1, py1 = px0 + tw + 26 * SCALE, py0 + 34 * SCALE
+    draw.rectangle((px0, py0, px1, py1), fill=rgb, outline=INK_BLACK, width=2 * SCALE)
+    lum = 0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2]
+    txt_col = INK_BLACK if lum > 145 else PILL_WHITE
+    draw.text((px0 + 13 * SCALE, py0 + 5 * SCALE), label, font=font, fill=txt_col)
 
 
 def render_cover_slide(topic: dict, total_slides: int) -> Image.Image:
     w, h = CAROUSEL_W * SCALE, CAROUSEL_H * SCALE
     img = Image.new("RGBA", (w, h), (*BG_CREAM, 255))
     draw = ImageDraw.Draw(img)
-    _draw_sparkle(draw, w - 135 * SCALE, h - 190 * SCALE, 44 * SCALE, (224, 219, 208))
 
-    f_kicker = _load_font(19 * SCALE, "bold")
-    f_title = _load_font(66 * SCALE, "bold")
-    f_sub = _load_font(33 * SCALE, "regular")
-    f_sub_b = _load_font(33 * SCALE, "bold")
-    f_tri = _load_font(19 * SCALE, "semibold")
-    f_badge = _load_font(22 * SCALE, "bold")
-    f_num = _load_font(22 * SCALE, "semibold")
-
-    brand = topic["brand_tag"]
-    bw = _text_width(draw, brand, f_kicker) + 46 * SCALE
-    bx0 = (w - bw) // 2
-    draw.rounded_rectangle((bx0, 74 * SCALE, bx0 + bw, 118 * SCALE), radius=22 * SCALE, fill=PILL_WHITE, outline=(214, 208, 198), width=2 * SCALE)
-    _draw_centered_text(draw, w // 2, 83 * SCALE, brand, f_kicker, ACCENT_ORANGE)
-
-    _paste_shadow_box(img, (w // 2 - 46 * SCALE, 146 * SCALE, w // 2 + 46 * SCALE, 238 * SCALE), 23 * SCALE, CARD_DARK)
-    draw = ImageDraw.Draw(img)
-    _draw_centered_text(draw, w // 2, 170 * SCALE, "</>", _load_font(35 * SCALE, "mono"), TEXT_LIGHT)
-
+    content_top = _draw_masthead(draw, w, f"MIAMI BEACH ISSUE  •  KW: {topic['keyword']}", "JAS305 AI CULTURE", top_h=96)
     cover = topic["cover"]
-    f_title_fit = _fit_font(draw, cover["title_line_1"], 66 * SCALE, "bold", 940 * SCALE)
-    f_sub_fit = _fit_font(draw, cover["subtitle_line_1"], 33 * SCALE, "regular", 940 * SCALE)
-    f_sub_b_fit = _fit_font(draw, cover["subtitle_highlight"], 33 * SCALE, "bold", 900 * SCALE)
-    _draw_centered_text(draw, w // 2, 262 * SCALE, cover["title_line_1"], f_title_fit, INK_BLACK)
-    _draw_centered_text(draw, w // 2, 356 * SCALE, cover["subtitle_line_1"], f_sub_fit, INK_MUTED)
+
+    # High-contrast magazine serif headline
+    f_title = _fit_font(draw, cover["title_line_1"], 76 * SCALE, "serif_bold", 940 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 48 * SCALE, cover["title_line_1"], f_title, INK_BLACK)
+
+    f_sub = _fit_font(draw, cover["subtitle_line_1"], 34 * SCALE, "serif", 940 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 152 * SCALE, cover["subtitle_line_1"], f_sub, INK_MUTED)
 
     hl_text = cover["subtitle_highlight"]
-    hl_w = _text_width(draw, hl_text, f_sub_b_fit)
-    hx0 = (w - hl_w) // 2 - 16 * SCALE
-    draw.rounded_rectangle((hx0, 406 * SCALE, hx0 + hl_w + 32 * SCALE, 456 * SCALE), radius=12 * SCALE, fill=PEACH_HIGHLIGHT)
-    _draw_centered_text(draw, w // 2, 406 * SCALE, hl_text, f_sub_b_fit, INK_BLACK)
+    f_hl = _fit_font(draw, hl_text, 40 * SCALE, "serif_italic", 900 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 204 * SCALE, hl_text, f_hl, CORAL)
 
-    # 305 Trilingual ES + HT micro-ribbon on Cover
+    draw.line((70 * SCALE, content_top + 278 * SCALE, w - 70 * SCALE, content_top + 278 * SCALE), fill=INK_BLACK, width=4 * SCALE)
+
     tri_tag = cover.get("trilingual_tag", "")
     if tri_tag:
-        f_tri_fit = _fit_font(draw, tri_tag, 19 * SCALE, "semibold", 878 * SCALE, min_size=13)
-        tw = min(920 * SCALE, _text_width(draw, tri_tag, f_tri_fit) + 42 * SCALE)
-        tx0 = (w - tw) // 2
-        draw.rounded_rectangle((tx0, 476 * SCALE, tx0 + tw, 518 * SCALE), radius=18 * SCALE, fill=PILL_WHITE, outline=(215, 209, 198), width=2 * SCALE)
-        _draw_centered_text(draw, w // 2, 484 * SCALE, tri_tag, f_tri_fit, INK_TEAL_DARK)
+        f_tri = _fit_font(draw, tri_tag, 20 * SCALE, "semibold", 900 * SCALE, min_size=13)
+        draw.rectangle((70 * SCALE, content_top + 300 * SCALE, w - 70 * SCALE, content_top + 348 * SCALE), fill=COBALT)
+        _draw_centered_text(draw, w // 2, content_top + 310 * SCALE, tri_tag, f_tri, SUN_GOLD)
 
+    # Editorial ranked bar chart in cobalt / coral / ink magazine palette
     bars = cover["bars"]
     n = len(bars)
-    chart_left, chart_right = 110 * SCALE, w - 110 * SCALE
-    base_y = 1185 * SCALE
-    max_bar_h = 480 * SCALE
+    chart_left, chart_right = 94 * SCALE, w - 94 * SCALE
+    base_y = 1176 * SCALE
+    max_bar_h = 540 * SCALE
     slot_w = (chart_right - chart_left) // n
     bar_w = int(slot_w * 0.68)
 
     bar_tones = [
-        (211, 203, 190),
-        (190, 180, 166),
-        (158, 147, 134),
-        (114, 105, 95),
-        (68, 63, 58),
-        ACCENT_ORANGE,
+        (206, 198, 184),
+        (162, 168, 180),
+        (92, 114, 146),
+        (46, 76, 120),
+        COBALT,
+        CORAL,
     ]
 
     for idx, bar in enumerate(bars):
@@ -315,17 +302,23 @@ def render_cover_slide(topic: dict, total_slides: int) -> Image.Image:
         bx0, bx1 = cx - bar_w // 2, cx + bar_w // 2
         by0 = base_y - bh
         tone = bar_tones[min(idx, len(bar_tones) - 1)]
-        draw.rounded_rectangle((bx0, by0, bx1, base_y), radius=18 * SCALE, fill=tone)
+        draw.rectangle((bx0, by0, bx1, base_y), fill=tone, outline=INK_BLACK, width=3 * SCALE)
 
-        icon_s = 72 * SCALE
-        iy0 = by0 - icon_s - 18 * SCALE
-        _paste_shadow_box(img, (cx - icon_s // 2, iy0, cx + icon_s // 2, iy0 + icon_s), 18 * SCALE, CARD_DARK, blur=12, offset_y=8)
-        draw = ImageDraw.Draw(img)
-        _draw_centered_text(draw, cx, iy0 + 19 * SCALE, bar["short"], f_badge, TEXT_LIGHT)
-        _draw_centered_text(draw, cx, base_y + 16 * SCALE, str(bar["rank"]), f_num, INK_BLACK)
-        _draw_centered_text(draw, cx, base_y + 50 * SCALE, bar["label"], _load_font(17 * SCALE, "regular"), INK_MUTED)
+        # Crisp white serif monogram badge sitting above each bar
+        bs = 66 * SCALE
+        iy0 = by0 - bs - 14 * SCALE
+        draw.rectangle((cx - bs // 2, iy0, cx + bs // 2, iy0 + bs), fill=PILL_WHITE, outline=INK_BLACK, width=3 * SCALE)
+        _draw_centered_text(draw, cx, iy0 + 16 * SCALE, bar["short"], _load_font(23 * SCALE, "serif_bold"), CORAL if idx == n - 1 else COBALT)
 
-    draw.line((chart_left - 16 * SCALE, base_y, chart_right + 16 * SCALE, base_y), fill=INK_BLACK, width=3 * SCALE)
+        _draw_centered_text(draw, cx, base_y + 14 * SCALE, f"0{bar['rank']}", _load_font(22 * SCALE, "serif_bold"), CORAL if idx == n - 1 else COBALT)
+        _draw_centered_text(draw, cx, base_y + 46 * SCALE, bar["label"], _load_font(17 * SCALE, "semibold"), INK_MUTED)
+
+    draw.line((chart_left - 16 * SCALE, base_y, chart_right + 16 * SCALE, base_y), fill=INK_BLACK, width=5 * SCALE)
+
+    # Bottom issue ribbon
+    draw.rectangle((0, h - 148 * SCALE, w, h - 98 * SCALE), fill=COBALT)
+    _center_txt = "ENGLISH  •  ESPAÑOL  •  KREYÒL AYISYEN  |  @JAS305AICULTURE"
+    _draw_centered_text(draw, w // 2, h - 134 * SCALE, _center_txt, _load_font(19 * SCALE, "bold"), SUN_GOLD)
     _draw_footer_dots(draw, w, h, 0, total_slides)
     return img.convert("RGB").resize((CAROUSEL_W, CAROUSEL_H), Image.Resampling.LANCZOS)
 
@@ -334,60 +327,51 @@ def render_item_slide(topic: dict, item: dict, slide_idx: int, total_slides: int
     w, h = CAROUSEL_W * SCALE, CAROUSEL_H * SCALE
     img = Image.new("RGBA", (w, h), (*BG_CREAM, 255))
     draw = ImageDraw.Draw(img)
-    _draw_sparkle(draw, w - 120 * SCALE, h - 170 * SCALE, 40 * SCALE, (224, 219, 208))
 
-    f_icon = _load_font(36 * SCALE, "bold")
-    f_title = _load_font(56 * SCALE, "bold")
-    f_pill = _load_font(20 * SCALE, "bold")
-    f_sub = _load_font(26 * SCALE, "regular")
-    f_tri = _load_font(18 * SCALE, "semibold")
-    f_win_brand = _load_font(22 * SCALE, "bold")
-    f_win_small = _load_font(17 * SCALE, "regular")
-    f_center_h = _load_font(27 * SCALE, "bold")
-    f_metric_v = _load_font(29 * SCALE, "bold")
-    f_metric_l = _load_font(17 * SCALE, "regular")
-    f_mono = _load_font(19 * SCALE, "mono")
-    f_cursor = _load_font(18 * SCALE, "bold")
+    content_top = _draw_masthead(draw, w, f"FEATURE  0{item['rank']}  •  {topic['keyword']}", "JAS305 AI CULTURE", top_h=88)
 
-    _paste_shadow_box(img, (w // 2 - 50 * SCALE, 56 * SCALE, w // 2 + 50 * SCALE, 156 * SCALE), 24 * SCALE, CARD_DARK)
-    draw = ImageDraw.Draw(img)
-    _draw_centered_text(draw, w // 2, 82 * SCALE, item["icon_letters"], f_icon, TEXT_LIGHT)
-
-    f_title_fit = _fit_font(draw, item["name"], 56 * SCALE, "bold", 940 * SCALE)
-    _draw_centered_text(draw, w // 2, 172 * SCALE, item["name"], f_title_fit, INK_BLACK)
+    # Oversized editorial index numeral + serif title
+    draw.text((70 * SCALE, content_top + 28 * SCALE), f"0{item['rank']}", font=_load_font(96 * SCALE, "serif_bold"), fill=CORAL)
+    f_title = _fit_font(draw, item["name"], 54 * SCALE, "serif_bold", 730 * SCALE)
+    draw.text((228 * SCALE, content_top + 38 * SCALE), item["name"], font=f_title, fill=INK_BLACK)
 
     badge_txt = item["badge"]
-    tw = _text_width(draw, badge_txt, f_pill)
-    pw = tw + 80 * SCALE
-    px0 = (w - pw) // 2
-    draw.rounded_rectangle((px0, 254 * SCALE, px0 + pw, 300 * SCALE), radius=23 * SCALE, fill=PILL_WHITE, outline=(215, 209, 198), width=2 * SCALE)
-    _draw_star5(draw, px0 + 28 * SCALE, 277 * SCALE, 10 * SCALE, (218, 155, 28))
-    draw.text((px0 + 48 * SCALE, 263 * SCALE), badge_txt, font=f_pill, fill=INK_BLACK)
+    f_pill = _fit_font(draw, badge_txt, 19 * SCALE, "bold", 710 * SCALE)
+    pw = _text_width(draw, badge_txt, f_pill) + 52 * SCALE
+    draw.rectangle((228 * SCALE, content_top + 112 * SCALE, 228 * SCALE + pw, content_top + 150 * SCALE), fill=COBALT)
+    draw.text((254 * SCALE, content_top + 118 * SCALE), badge_txt, font=f_pill, fill=SUN_GOLD)
 
-    sub_lines = _wrap_lines(draw, item["subtitle"], f_sub, 880 * SCALE)
-    sy = 316 * SCALE
-    for line in sub_lines[:2]:
-        _draw_centered_text(draw, w // 2, sy, line, f_sub, INK_MUTED)
-        sy += 35 * SCALE
+    draw.line((70 * SCALE, content_top + 178 * SCALE, w - 70 * SCALE, content_top + 178 * SCALE), fill=INK_BLACK, width=4 * SCALE)
 
-    # Sleek 2-line Miami Trilingual Ribbon (Español + Kreyòl) above the dark architecture card
+    f_sub = _load_font(26 * SCALE, "serif")
+    sy = content_top + 196 * SCALE
+    for line in _wrap_lines(draw, item["subtitle"], f_sub, 930 * SCALE)[:2]:
+        draw.text((70 * SCALE, sy), line, font=f_sub, fill=INK_MUTED)
+        sy += 36 * SCALE
+
+    # Trilingual editorial callout bar
     if item.get("sub_es") or item.get("sub_ht"):
-        rx0, ry0, rx1, ry1 = 92 * SCALE, 398 * SCALE, w - 92 * SCALE, 474 * SCALE
-        draw.rounded_rectangle((rx0, ry0, rx1, ry1), radius=16 * SCALE, fill=PILL_WHITE, outline=(216, 210, 199), width=2 * SCALE)
+        rx0, ry0, rx1, ry1 = 70 * SCALE, content_top + 282 * SCALE, w - 70 * SCALE, content_top + 362 * SCALE
+        draw.rectangle((rx0, ry0, rx1, ry1), fill=PILL_WHITE, outline=INK_BLACK, width=3 * SCALE)
+        draw.rectangle((rx0, ry0, rx0 + 12 * SCALE, ry1), fill=CORAL)
         if item.get("sub_es"):
-            _draw_centered_text(draw, w // 2, ry0 + 10 * SCALE, item["sub_es"], f_tri, INK_ORANGE_AA)
+            f_es = _fit_font(draw, item["sub_es"], 19 * SCALE, "semibold", 890 * SCALE)
+            draw.text((rx0 + 28 * SCALE, ry0 + 12 * SCALE), item["sub_es"], font=f_es, fill=INK_ORANGE_AA)
         if item.get("sub_ht"):
-            _draw_centered_text(draw, w // 2, ry0 + 40 * SCALE, item["sub_ht"], f_tri, INK_TEAL_DARK)
+            f_ht = _fit_font(draw, item["sub_ht"], 19 * SCALE, "semibold", 890 * SCALE)
+            draw.text((rx0 + 28 * SCALE, ry0 + 42 * SCALE), item["sub_ht"], font=f_ht, fill=INK_TEAL_DARK)
 
-    # Dark-mode architecture window card
-    cx0, cy0, cx1, cy1 = 84 * SCALE, 496 * SCALE, w - 84 * SCALE, 1284 * SCALE
-    _paste_shadow_box(img, (cx0, cy0, cx1, cy1), 32 * SCALE, CARD_DARK, blur=28, offset_y=18, shadow_alpha=68)
-    draw = ImageDraw.Draw(img)
+    # Magazine Cobalt Feature Box (editorial architecture card)
+    cx0, cy0, cx1, cy1 = 70 * SCALE, content_top + 388 * SCALE, w - 70 * SCALE, 1296 * SCALE
+    draw.rectangle((cx0 + 10 * SCALE, cy0 + 10 * SCALE, cx1 + 10 * SCALE, cy1 + 10 * SCALE), fill=INK_BLACK)
+    draw.rectangle((cx0, cy0, cx1, cy1), fill=COBALT, outline=INK_BLACK, width=4 * SCALE)
+    draw.rectangle((cx0, cy0, cx1, cy0 + 10 * SCALE), fill=SUN_GOLD)
 
-    draw.text((cx0 + 36 * SCALE, cy0 + 26 * SCALE), f"#{item['rank']}  {item['name']}", font=f_win_brand, fill=TEXT_LIGHT)
-    status_w = _text_width(draw, item["window_status"], f_win_small)
-    draw.text((cx1 - 36 * SCALE - status_w, cy0 + 31 * SCALE), item["window_status"], font=f_win_small, fill=TEXT_DIM)
+    draw.text((cx0 + 36 * SCALE, cy0 + 28 * SCALE), f"0{item['rank']}  •  {item['name']}", font=_load_font(23 * SCALE, "bold"), fill=TEXT_LIGHT)
+    status_w = _text_width(draw, item["window_status"], _load_font(17 * SCALE, "regular"))
+    draw.text((cx1 - 36 * SCALE - status_w, cy0 + 33 * SCALE), item["window_status"], font=_load_font(17 * SCALE, "regular"), fill=SUN_GOLD)
 
+    # Pipeline nodes
     steps = item["pipeline"]
     n_steps = len(steps)
     sx_left, sx_right = cx0 + 74 * SCALE, cx1 - 74 * SCALE
@@ -398,52 +382,56 @@ def render_item_slide(topic: dict, item: dict, slide_idx: int, total_slides: int
     for i in range(n_steps - 1):
         x_a = sx_left + i * step_gap
         x_b = sx_left + (i + 1) * step_gap
-        line_col = ACCENT_ORANGE if i < active_idx else CARD_BORDER
-        draw.line((x_a, step_y, x_b, step_y), fill=line_col, width=4 * SCALE)
+        draw.line((x_a, step_y, x_b, step_y), fill=CORAL if i < active_idx else CARD_BORDER, width=5 * SCALE)
 
     for i, label in enumerate(steps):
         nx = sx_left + i * step_gap
         nr = 18 * SCALE
         if i < active_idx:
-            draw.ellipse((nx - nr, step_y - nr, nx + nr, step_y + nr), fill=ACCENT_ORANGE)
-            _draw_checkmark(draw, nx, step_y, 14 * SCALE, INK_BLACK, 3 * SCALE)
+            draw.ellipse((nx - nr, step_y - nr, nx + nr, step_y + nr), fill=CORAL)
+            _draw_checkmark(draw, nx, step_y, 14 * SCALE, BG_CREAM, 3 * SCALE)
         elif i == active_idx:
-            draw.ellipse((nx - nr, step_y - nr, nx + nr, step_y + nr), fill=CARD_DARK, outline=ACCENT_ORANGE, width=4 * SCALE)
-            draw.ellipse((nx - 7 * SCALE, step_y - 7 * SCALE, nx + 7 * SCALE, step_y + 7 * SCALE), fill=ACCENT_ORANGE)
+            draw.ellipse((nx - nr, step_y - nr, nx + nr, step_y + nr), fill=SUN_GOLD, outline=BG_CREAM, width=3 * SCALE)
         else:
             draw.ellipse((nx - nr, step_y - nr, nx + nr, step_y + nr), fill=CARD_INNER, outline=CARD_BORDER, width=3 * SCALE)
-        _draw_centered_text(draw, nx, step_y + 25 * SCALE, label, f_win_small, TEXT_LIGHT if i <= active_idx else TEXT_DIM)
+        _draw_centered_text(draw, nx, step_y + 26 * SCALE, label, _load_font(16 * SCALE, "semibold"), TEXT_LIGHT if i <= active_idx else TEXT_DIM)
 
-    bx0, by0, bx1, by1 = cx0 + 70 * SCALE, cy0 + 206 * SCALE, cx1 - 70 * SCALE, cy0 + 516 * SCALE
-    draw.rounded_rectangle((bx0, by0, bx1, by1), radius=22 * SCALE, fill=CARD_INNER, outline=ACCENT_ORANGE, width=3 * SCALE)
-    _draw_centered_text(draw, w // 2, by0 + 32 * SCALE, item["center_headline"], f_center_h, TEXT_LIGHT)
+    # Center highlighted editorial metrics box
+    bx0, by0, bx1, by1 = cx0 + 54 * SCALE, cy0 + 198 * SCALE, cx1 - 54 * SCALE, cy0 + 506 * SCALE
+    draw.rectangle((bx0, by0, bx1, by1), fill=PILL_WHITE, outline=SUN_GOLD, width=4 * SCALE)
+    f_ch = _fit_font(draw, item["center_headline"], 30 * SCALE, "serif_bold", bx1 - bx0 - 48 * SCALE)
+    _draw_centered_text(draw, w // 2, by0 + 34 * SCALE, item["center_headline"], f_ch, INK_BLACK)
 
     metrics = item["center_metrics"]
-    mw = (bx1 - bx0 - 96 * SCALE) // 3
+    mw = (bx1 - bx0 - 80 * SCALE) // 3
     for m_idx, metric in enumerate(metrics):
-        mx0 = bx0 + 24 * SCALE + m_idx * (mw + 24 * SCALE)
-        my0, my1 = by0 + 104 * SCALE, by1 - 34 * SCALE
-        draw.rounded_rectangle((mx0, my0, mx0 + mw, my1), radius=16 * SCALE, fill=CARD_DARK, outline=CARD_BORDER, width=2 * SCALE)
-        _draw_centered_text(draw, mx0 + mw // 2, my0 + 28 * SCALE, metric["value"], f_metric_v, ACCENT_GOLD if m_idx == 0 else TEXT_LIGHT)
-        _draw_centered_text(draw, mx0 + mw // 2, my0 + 82 * SCALE, metric["label"], f_metric_l, TEXT_DIM)
+        mx0 = bx0 + 20 * SCALE + m_idx * (mw + 20 * SCALE)
+        my0, my1 = by0 + 106 * SCALE, by1 - 32 * SCALE
+        box_bg = CORAL if m_idx == 0 else COBALT
+        draw.rectangle((mx0, my0, mx0 + mw, my1), fill=box_bg, outline=INK_BLACK, width=3 * SCALE)
+        f_mv = _fit_font(draw, metric["value"], 30 * SCALE, "serif_bold", mw - 24 * SCALE)
+        _draw_centered_text(draw, mx0 + mw // 2, my0 + 34 * SCALE, metric["value"], f_mv, BG_CREAM)
+        _draw_centered_text(draw, mx0 + mw // 2, my0 + 96 * SCALE, metric["label"], _load_font(17 * SCALE, "semibold"), SUN_GOLD if m_idx != 0 else BG_CREAM)
 
-    ty0 = cy0 + 566 * SCALE
-    draw.rounded_rectangle((cx0 + 44 * SCALE, ty0, cx1 - 44 * SCALE, ty0 + 82 * SCALE), radius=16 * SCALE, fill=CARD_INNER, outline=CARD_BORDER, width=2 * SCALE)
-    draw.text((cx0 + 68 * SCALE, ty0 + 26 * SCALE), item["everyday_path"], font=f_win_small, fill=TEXT_LIGHT)
+    # Everyday + Dev bars
+    ty0 = cy0 + 548 * SCALE
+    draw.rectangle((cx0 + 44 * SCALE, ty0, cx1 - 44 * SCALE, ty0 + 78 * SCALE), fill=CARD_INNER, outline=RULE_LIGHT, width=2 * SCALE)
+    draw.text((cx0 + 66 * SCALE, ty0 + 24 * SCALE), item["everyday_path"], font=_fit_font(draw, item["everyday_path"], 19 * SCALE, "semibold", cx1 - cx0 - 130 * SCALE), fill=TEXT_LIGHT)
 
-    dy0 = ty0 + 102 * SCALE
-    draw.rounded_rectangle((cx0 + 44 * SCALE, dy0, cx1 - 44 * SCALE, dy0 + 82 * SCALE), radius=16 * SCALE, fill=(15, 15, 14), outline=CARD_BORDER, width=2 * SCALE)
-    draw.text((cx0 + 68 * SCALE, dy0 + 26 * SCALE), f"$ {item['dev_path']}", font=f_mono, fill=ACCENT_GOLD)
+    dy0 = ty0 + 96 * SCALE
+    draw.rectangle((cx0 + 44 * SCALE, dy0, cx1 - 44 * SCALE, dy0 + 78 * SCALE), fill=INK_BLACK, outline=SUN_GOLD, width=2 * SCALE)
+    draw.text((cx0 + 66 * SCALE, dy0 + 24 * SCALE), f"$ {item['dev_path']}", font=_fit_font(draw, f"$ {item['dev_path']}", 19 * SCALE, "mono", cx1 - cx0 - 130 * SCALE), fill=SUN_GOLD)
 
+    # Subtle sticker callouts
     cursor_coords = {
-        "top_left": (bx0 - 38 * SCALE, by0 - 20 * SCALE),
-        "top_right": (bx1 - 150 * SCALE, by0 - 22 * SCALE),
-        "bottom_right": (bx1 - 160 * SCALE, by1 - 16 * SCALE),
-        "bottom_left": (bx0 - 24 * SCALE, by1 - 16 * SCALE),
+        "top_left": (bx0 - 12 * SCALE, by0 - 20 * SCALE),
+        "top_right": (bx1 - 156 * SCALE, by0 - 20 * SCALE),
+        "bottom_right": (bx1 - 156 * SCALE, by1 - 16 * SCALE),
+        "bottom_left": (bx0 - 12 * SCALE, by1 - 16 * SCALE),
     }
     for cur in item["cursors"]:
         px, py = cursor_coords.get(cur["pos"], (bx0, by0))
-        _draw_cursor_tag(draw, px, py, cur["label"], _hex_to_rgb(cur["color"]), f_cursor)
+        _draw_cursor_tag(draw, px, py, cur["label"], _hex_to_rgb(cur["color"]), _load_font(17 * SCALE, "bold"))
 
     _draw_footer_dots(draw, w, h, slide_idx, total_slides)
     return img.convert("RGB").resize((CAROUSEL_W, CAROUSEL_H), Image.Resampling.LANCZOS)
@@ -454,52 +442,57 @@ def render_cta_slide(topic: dict, total_slides: int) -> Image.Image:
     img = Image.new("RGBA", (w, h), (*BG_CREAM, 255))
     draw = ImageDraw.Draw(img)
 
+    content_top = _draw_masthead(draw, w, "TAKEAWAY & FREE LINKS", "JAS305 AI CULTURE", top_h=96)
     cta = topic["cta_slide"]
     kw = cta["keyword"]
-    f_kicker = _load_font(19 * SCALE, "bold")
-    f_title = _load_font(58 * SCALE, "bold")
-    f_sub = _load_font(28 * SCALE, "regular")
-    f_card_h = _load_font(31 * SCALE, "bold")
-    f_small = _load_font(20 * SCALE, "regular")
 
-    _draw_centered_text(draw, w // 2, 95 * SCALE, topic["brand_tag"], f_kicker, ACCENT_ORANGE)
-    f_cta_title_fit = _fit_font(draw, cta["title"], 58 * SCALE, "bold", 940 * SCALE)
-    _draw_centered_text(draw, w // 2, 155 * SCALE, cta["title"], f_cta_title_fit, INK_BLACK)
+    f_t = _fit_font(draw, cta["title"], 64 * SCALE, "serif_bold", 940 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 48 * SCALE, cta["title"], f_t, INK_BLACK)
 
-    hl = cta["highlight"]
-    f_cta_hl_fit = _fit_font(draw, hl, 32 * SCALE, "bold", 900 * SCALE)
-    hw = _text_width(draw, hl, f_cta_hl_fit)
-    hx0 = (w - hw) // 2 - 18 * SCALE
-    draw.rounded_rectangle((hx0, 248 * SCALE, hx0 + hw + 36 * SCALE, 300 * SCALE), radius=14 * SCALE, fill=PEACH_HIGHLIGHT)
-    _draw_centered_text(draw, w // 2, 250 * SCALE, hl, f_cta_hl_fit, INK_BLACK)
+    f_hl = _fit_font(draw, cta["highlight"], 32 * SCALE, "serif_italic", 900 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 138 * SCALE, cta["highlight"], f_hl, CORAL)
+    draw.line((70 * SCALE, content_top + 196 * SCALE, w - 70 * SCALE, content_top + 196 * SCALE), fill=INK_BLACK, width=4 * SCALE)
 
-    for idx, line in enumerate(_wrap_lines(draw, cta["subtitle"], f_sub, 860 * SCALE)[:2]):
-        _draw_centered_text(draw, w // 2, 326 * SCALE + idx * 38 * SCALE, line, f_sub, INK_MUTED)
+    for idx, line in enumerate(_wrap_lines(draw, cta["subtitle"], _load_font(28 * SCALE, "serif"), 880 * SCALE)[:2]):
+        _draw_centered_text(draw, w // 2, content_top + 216 * SCALE + idx * 38 * SCALE, line, _load_font(28 * SCALE, "serif"), INK_MUTED)
 
-    _paste_shadow_box(img, (86 * SCALE, 438 * SCALE, w - 86 * SCALE, 1254 * SCALE), 32 * SCALE, CARD_DARK)
-    draw = ImageDraw.Draw(img)
-    _draw_centered_text(draw, w // 2, 484 * SCALE, f'Comment • Comenta • Kòmante "{kw}"', f_card_h, TEXT_LIGHT)
-    _draw_centered_text(draw, w // 2, 540 * SCALE, "github.com/Pablodd1/305-open-ai  •  SourceForge  •  Codeberg  •  xAI", f_small, ACCENT_GOLD)
+    # Big Cobalt Editorial Card
+    cx0, cy0, cx1, cy1 = 70 * SCALE, content_top + 322 * SCALE, w - 70 * SCALE, 1270 * SCALE
+    draw.rectangle((cx0 + 10 * SCALE, cy0 + 10 * SCALE, cx1 + 10 * SCALE, cy1 + 10 * SCALE), fill=INK_BLACK)
+    draw.rectangle((cx0, cy0, cx1, cy1), fill=COBALT, outline=INK_BLACK, width=4 * SCALE)
+    draw.rectangle((cx0, cy0, cx1, cy0 + 14 * SCALE), fill=CORAL)
+
+    _draw_centered_text(draw, w // 2, cy0 + 48 * SCALE, f'Comment • Comenta • Kòmante "{kw}"', _load_font(34 * SCALE, "serif_bold"), BG_CREAM)
+    _draw_centered_text(draw, w // 2, cy0 + 104 * SCALE, "pablodd1.github.io/305-open-ai  •  @jas305aiculture", _load_font(21 * SCALE, "bold"), SUN_GOLD)
 
     tri_ctas = [
-        ("EN", PILL_WHITE, f'Save this guide & comment "{kw}" for every free MIT link.'),
-        ("ES", ACCENT_GOLD, f'Guarda esta guía y comenta "{kw}" para todos los enlaces gratis.'),
-        ("HT", ACCENT_TEAL, f'Anrejistre gid sa a epi kòmante "{kw}" pou tout lyen MIT gratis yo.'),
+        ("EN", BG_CREAM, f'Save this issue & comment "{kw}" for every free MIT link.'),
+        ("ES", SUN_GOLD, f'Guarda esta guía y comenta "{kw}" para todos los enlaces gratis.'),
+        ("HT", ACCENT_TEAL, f'Anrejistre gid sa a epi kòmante "{kw}" pou tout lyen gratis yo.'),
     ]
-    ty = 612 * SCALE
+    ty = cy0 + 178 * SCALE
     for code, col, sentence in tri_ctas:
-        draw.rounded_rectangle((132 * SCALE, ty, w - 132 * SCALE, ty + 82 * SCALE), radius=18 * SCALE, fill=CARD_INNER, outline=CARD_BORDER, width=2 * SCALE)
-        draw.rounded_rectangle((150 * SCALE, ty + 18 * SCALE, 214 * SCALE, ty + 64 * SCALE), radius=12 * SCALE, fill=col)
-        _draw_centered_text(draw, 182 * SCALE, ty + 27 * SCALE, code, _load_font(20 * SCALE, "bold"), INK_BLACK)
-        draw.text((234 * SCALE, ty + 26 * SCALE), sentence, font=_load_font(20 * SCALE, "semibold"), fill=TEXT_LIGHT)
-        ty += 102 * SCALE
+        draw.rectangle((cx0 + 48 * SCALE, ty, cx1 - 48 * SCALE, ty + 88 * SCALE), fill=CARD_INNER, outline=RULE_LIGHT, width=2 * SCALE)
+        draw.rectangle((cx0 + 66 * SCALE, ty + 20 * SCALE, cx0 + 132 * SCALE, ty + 68 * SCALE), fill=col)
+        _draw_centered_text(draw, cx0 + 99 * SCALE, ty + 29 * SCALE, code, _load_font(21 * SCALE, "bold"), INK_BLACK)
+        f_s = _fit_font(draw, sentence, 22 * SCALE, "semibold", cx1 - cx0 - 230 * SCALE)
+        draw.text((cx0 + 152 * SCALE, ty + 28 * SCALE), sentence, font=f_s, fill=BG_CREAM)
+        ty += 110 * SCALE
 
-    draw.rounded_rectangle((132 * SCALE, 944 * SCALE, w - 132 * SCALE, 1204 * SCALE), radius=20 * SCALE, fill=CARD_INNER, outline=ACCENT_ORANGE, width=2 * SCALE)
-    _draw_centered_text(draw, w // 2, 966 * SCALE, "Miami Beach 305 AI, 3D & Race Reconnaissance Ecosystem", _load_font(21 * SCALE, "bold"), ACCENT_GOLD)
-    ey = 1012 * SCALE
-    for line in _wrap_lines(draw, cta["ventures_line"], f_small, 740 * SCALE)[:4]:
-        _draw_centered_text(draw, w // 2, ey, line, f_small, TEXT_DIM)
-        ey += 36 * SCALE
+    draw.rectangle((cx0 + 48 * SCALE, cy0 + 528 * SCALE, cx1 - 48 * SCALE, cy1 - 52 * SCALE), fill=CORAL, outline=INK_BLACK, width=3 * SCALE)
+    _draw_centered_text(draw, w // 2, cy0 + 556 * SCALE, "MIAMI BEACH 305 ECOSYSTEM  •  @JAS305AICULTURE", _load_font(22 * SCALE, "bold"), BG_CREAM)
+    ey = cy0 + 606 * SCALE
+    for line in _wrap_lines(draw, cta["ventures_line"], _load_font(20 * SCALE, "serif"), 760 * SCALE)[:3]:
+        _draw_centered_text(draw, w // 2, ey, line, _load_font(20 * SCALE, "serif"), BG_CREAM)
+        ey += 34 * SCALE
+    _draw_centered_text(
+        draw,
+        w // 2,
+        cy1 - 92 * SCALE,
+        "Independent MIT education — not affiliated with third-party AI vendors.",
+        _load_font(16 * SCALE, "serif_italic"),
+        (252, 232, 226),
+    )
 
     _draw_footer_dots(draw, w, h, total_slides - 1, total_slides)
     return img.convert("RGB").resize((CAROUSEL_W, CAROUSEL_H), Image.Resampling.LANCZOS)
@@ -514,120 +507,109 @@ def _current_reel_subs(reel: dict, visible_steps: int, show_cta: bool) -> dict[s
 
 
 def render_reel_keyframe(topic: dict, visible_steps: int, show_cta: bool) -> Image.Image:
-    """Render a 1080x1920 (9:16) minimalist diagram keyframe with synced 305 Trilingual Subtitles."""
+    """Render a 1080x1920 (9:16) Style 2 Miami Deco Magazine Reel frame with synced EN/ES/HT subtitles."""
     w, h = REEL_W * SCALE, REEL_H * SCALE
     img = Image.new("RGBA", (w, h), (*BG_CREAM, 255))
     draw = ImageDraw.Draw(img)
     reel = topic["reel"]
 
-    f_kicker = _load_font(20 * SCALE, "bold")
-    f_title = _load_font(56 * SCALE, "bold")
-    f_hl = _load_font(29 * SCALE, "bold")
-    f_card_t = _load_font(30 * SCALE, "bold")
-    f_step_n = _load_font(26 * SCALE, "bold")
-    f_step_d = _load_font(21 * SCALE, "regular")
-    f_tag = _load_font(17 * SCALE, "bold")
-    f_cmd = _load_font(19 * SCALE, "mono")
+    content_top = _draw_masthead(draw, w, f"MIAMI BEACH ISSUE  •  {topic['keyword']}", "JAS305 AI CULTURE", top_h=126)
 
-    kw = _text_width(draw, reel["hook_kicker"], f_kicker) + 44 * SCALE
-    kx0 = (w - kw) // 2
-    draw.rounded_rectangle((kx0, 116 * SCALE, kx0 + kw, 160 * SCALE), radius=22 * SCALE, fill=PILL_WHITE, outline=(214, 208, 198), width=2 * SCALE)
-    _draw_centered_text(draw, w // 2, 125 * SCALE, reel["hook_kicker"], f_kicker, ACCENT_ORANGE)
+    # Editorial serif headline stack
+    f_title = _fit_font(draw, reel["hook_title"], 64 * SCALE, "serif_bold", 940 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 40 * SCALE, reel["hook_title"], f_title, INK_BLACK)
 
-    f_reel_title_fit = _fit_font(draw, reel["hook_title"], 56 * SCALE, "bold", 940 * SCALE)
-    _draw_centered_text(draw, w // 2, 178 * SCALE, reel["hook_title"], f_reel_title_fit, INK_BLACK)
+    f_hl = _fit_font(draw, reel["hook_highlight"], 36 * SCALE, "serif_italic", 920 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 128 * SCALE, reel["hook_highlight"], f_hl, CORAL)
+    draw.line((72 * SCALE, content_top + 190 * SCALE, w - 72 * SCALE, content_top + 190 * SCALE), fill=INK_BLACK, width=5 * SCALE)
 
-    hl = reel["hook_highlight"]
-    f_reel_hl_fit = _fit_font(draw, hl, 29 * SCALE, "bold", 900 * SCALE)
-    hw = _text_width(draw, hl, f_reel_hl_fit)
-    hx0 = (w - hw) // 2 - 18 * SCALE
-    draw.rounded_rectangle((hx0, 264 * SCALE, hx0 + hw + 36 * SCALE, 314 * SCALE), radius=14 * SCALE, fill=PEACH_HIGHLIGHT)
-    _draw_centered_text(draw, w // 2, 266 * SCALE, hl, f_reel_hl_fit, INK_BLACK)
+    # Subtle issue subtitle
+    f_card_t = _fit_font(draw, reel["card_title"], 30 * SCALE, "serif", 920 * SCALE)
+    _draw_centered_text(draw, w // 2, content_top + 206 * SCALE, reel["card_title"], f_card_t, INK_MUTED)
 
-    # Central dark minimalist diagram board
-    cx0, cy0, cx1, cy1 = 72 * SCALE, 344 * SCALE, w - 72 * SCALE, 1430 * SCALE
-    _paste_shadow_box(img, (cx0, cy0, cx1, cy1), 32 * SCALE, CARD_DARK, blur=24, offset_y=14, shadow_alpha=68)
-    draw = ImageDraw.Draw(img)
-
-    f_card_t_fit = _fit_font(draw, reel["card_title"], 30 * SCALE, "bold", 860 * SCALE)
-    _draw_centered_text(draw, w // 2, cy0 + 28 * SCALE, reel["card_title"], f_card_t_fit, TEXT_LIGHT)
-    f_badge_sub = _load_font(19 * SCALE, "semibold")
-    rb_w = _text_width(draw, reel["card_badge"], f_badge_sub)
-    rb_x = (w - (rb_w + 30 * SCALE)) // 2
-    _draw_star5(draw, rb_x + 10 * SCALE, cy0 + 88 * SCALE, 9 * SCALE, ACCENT_GOLD)
-    draw.text((rb_x + 28 * SCALE, cy0 + 74 * SCALE), reel["card_badge"], font=f_badge_sub, fill=ACCENT_GOLD)
-
+    # 4 Bold Color-Blocked Magazine Rows (Cobalt / Coral / Outlined Bone / Cobalt)
     steps = reel["steps"]
-    node_y0 = cy0 + 132 * SCALE
-    row_h = 178 * SCALE
+    row_styles = [
+        (COBALT, BG_CREAM, SUN_GOLD),
+        (CORAL, BG_CREAM, BG_CREAM),
+        (PILL_WHITE, INK_BLACK, CORAL),
+        (COBALT, BG_CREAM, SUN_GOLD),
+    ]
+    ry = content_top + 268 * SCALE
+    row_h = 196 * SCALE
+    row_gap = 24 * SCALE
     for idx, st in enumerate(steps):
-        ny = node_y0 + idx * row_h
         active = idx < visible_steps
-        box_fill = CARD_INNER if active else (26, 25, 23)
-        border_col = _hex_to_rgb(st["color"]) if active else CARD_BORDER
-
-        if idx < len(steps) - 1:
-            line_col = ACCENT_ORANGE if idx + 1 < visible_steps else CARD_BORDER
-            draw.line((cx0 + 84 * SCALE, ny + 124 * SCALE, cx0 + 84 * SCALE, ny + row_h + 10 * SCALE), fill=line_col, width=5 * SCALE)
-
-        draw.rounded_rectangle((cx0 + 40 * SCALE, ny, cx1 - 40 * SCALE, ny + 136 * SCALE), radius=20 * SCALE, fill=box_fill, outline=border_col, width=3 * SCALE)
-
-        ccx, ccy, cr = cx0 + 84 * SCALE, ny + 68 * SCALE, 25 * SCALE
-        draw.ellipse((ccx - cr, ccy - cr, ccx + cr, ccy + cr), fill=border_col if active else CARD_DARK, outline=border_col, width=3 * SCALE)
-        if active:
-            _draw_checkmark(draw, ccx, ccy, 18 * SCALE, INK_BLACK, 4 * SCALE)
+        fill_c, txt_c, num_c = row_styles[idx % len(row_styles)]
+        if not active:
+            # Inactive preview state: muted editorial outline so progressive reveal pops crisply!
+            fill_c = (242, 236, 224)
+            txt_c = (130, 130, 136)
+            num_c = (182, 174, 160)
+            outline_c = (198, 190, 176)
         else:
-            _draw_centered_text(draw, ccx, ccy - 15 * SCALE, st["step"], _load_font(21 * SCALE, "bold"), TEXT_DIM)
+            outline_c = INK_BLACK
 
-        draw.text((cx0 + 128 * SCALE, ny + 22 * SCALE), st["name"], font=f_step_n, fill=TEXT_LIGHT if active else TEXT_DIM)
-        draw.text((cx0 + 128 * SCALE, ny + 72 * SCALE), st["detail"], font=f_step_d, fill=TEXT_LIGHT if active else (105, 100, 94))
-
+        x0, x1 = 72 * SCALE, w - 72 * SCALE
+        y0, y1 = ry, ry + row_h
         if active:
-            _draw_cursor_tag(draw, cx1 - 238 * SCALE, ny - 14 * SCALE, st["tag"], _hex_to_rgb(st["color"]), f_tag)
+            draw.rectangle((x0 + 8 * SCALE, y0 + 8 * SCALE, x1 + 8 * SCALE, y1 + 8 * SCALE), fill=INK_BLACK)
+        draw.rectangle((x0, y0, x1, y1), fill=fill_c, outline=outline_c, width=4 * SCALE)
 
-    # Dual Everyday + Dev quick-start bar at bottom of dark diagram card
-    by0 = cy1 - 208 * SCALE
-    draw.rounded_rectangle((cx0 + 40 * SCALE, by0, cx1 - 40 * SCALE, by0 + 76 * SCALE), radius=15 * SCALE, fill=CARD_INNER, outline=CARD_BORDER, width=2 * SCALE)
-    draw.text((cx0 + 58 * SCALE, by0 + 23 * SCALE), reel["everyday_cmd"], font=_load_font(19 * SCALE, "semibold"), fill=TEXT_LIGHT)
+        # Oversized serif numeral
+        draw.text((x0 + 34 * SCALE, y0 + 26 * SCALE), st["step"], font=_load_font(84 * SCALE, "serif_bold"), fill=num_c)
 
-    dy0 = by0 + 92 * SCALE
-    draw.rounded_rectangle((cx0 + 40 * SCALE, dy0, cx1 - 40 * SCALE, dy0 + 76 * SCALE), radius=15 * SCALE, fill=(14, 14, 13), outline=CARD_BORDER, width=2 * SCALE)
-    draw.text((cx0 + 58 * SCALE, dy0 + 23 * SCALE), reel["dev_cmd"], font=f_cmd, fill=ACCENT_GOLD)
+        # Active checkmark badge or tag
+        if active:
+            draw.rectangle((x1 - 216 * SCALE, y0 + 18 * SCALE, x1 - 24 * SCALE, y0 + 54 * SCALE), fill=SUN_GOLD if fill_c != PILL_WHITE else COBALT)
+            tag_txt_c = INK_BLACK if fill_c != PILL_WHITE else BG_CREAM
+            _draw_centered_text(draw, x1 - 120 * SCALE, y0 + 24 * SCALE, st["tag"].upper(), _load_font(16 * SCALE, "bold"), tag_txt_c)
 
-    # Synced 305 Trilingual Subtitle Card (EN • ES • HT) — Signature Miami Beach Differentiation
+        f_st = _fit_font(draw, st["name"].upper(), 32 * SCALE, "bold", 550 * SCALE)
+        draw.text((x0 + 188 * SCALE, y0 + 36 * SCALE), st["name"].upper(), font=f_st, fill=txt_c)
+
+        f_sd = _load_font(25 * SCALE, "serif")
+        dy = y0 + 88 * SCALE
+        for line in _wrap_lines(draw, st["detail"], f_sd, 700 * SCALE)[:2]:
+            draw.text((x0 + 188 * SCALE, dy), line, font=f_sd, fill=txt_c)
+            dy += 34 * SCALE
+
+        ry += row_h + row_gap
+
+    # Compact Everyday + Dev path strip
+    cmd_y = ry + 4 * SCALE
+    draw.rectangle((72 * SCALE, cmd_y, w - 72 * SCALE, cmd_y + 124 * SCALE), fill=PILL_WHITE, outline=INK_BLACK, width=4 * SCALE)
+    draw.rectangle((72 * SCALE, cmd_y, 88 * SCALE, cmd_y + 124 * SCALE), fill=CORAL)
+    f_ec = _fit_font(draw, reel["everyday_cmd"], 21 * SCALE, "semibold", 870 * SCALE)
+    draw.text((112 * SCALE, cmd_y + 22 * SCALE), reel["everyday_cmd"], font=f_ec, fill=INK_BLACK)
+    f_dc = _fit_font(draw, reel["dev_cmd"], 20 * SCALE, "mono", 870 * SCALE)
+    draw.text((112 * SCALE, cmd_y + 68 * SCALE), reel["dev_cmd"], font=f_dc, fill=COBALT)
+
+    # Signature Cobalt Trilingual Subtitle Band (EN • ES • HT)
     subs = _current_reel_subs(reel, visible_steps, show_cta)
-    sx0, sy0, sx1, sy1 = 72 * SCALE, 1462 * SCALE, w - 72 * SCALE, 1694 * SCALE
-    border_sub = ACCENT_ORANGE if show_cta else CARD_BORDER
-    _paste_shadow_box(img, (sx0, sy0, sx1, sy1), 26 * SCALE, CARD_DARK, blur=16, offset_y=10, shadow_alpha=55)
-    draw = ImageDraw.Draw(img)
-    draw.rounded_rectangle((sx0, sy0, sx1, sy1), radius=26 * SCALE, outline=border_sub, width=3 * SCALE)
+    sy0, sy1 = 1480 * SCALE, 1712 * SCALE
+    draw.rectangle((0, sy0, w, sy1), fill=COBALT)
+    draw.rectangle((0, sy0, w, sy0 + 8 * SCALE), fill=CORAL if show_cta else SUN_GOLD)
 
     rows = [
-        ("EN", PILL_WHITE, TEXT_LIGHT, subs["en"]),
-        ("ES", ACCENT_GOLD, ACCENT_GOLD, subs["es"]),
+        ("EN", BG_CREAM, BG_CREAM, subs["en"]),
+        ("ES", SUN_GOLD, SUN_GOLD, subs["es"]),
         ("HT", ACCENT_TEAL, ACCENT_TEAL, subs["ht"]),
     ]
-    f_code = _load_font(17 * SCALE, "bold")
-    f_sub_line = _load_font(20 * SCALE, "semibold")
     for r_i, (code, badge_col, txt_col, line_txt) in enumerate(rows):
-        ry = sy0 + 22 * SCALE + r_i * 68 * SCALE
-        draw.rounded_rectangle((sx0 + 26 * SCALE, ry, sx0 + 82 * SCALE, ry + 42 * SCALE), radius=11 * SCALE, fill=badge_col)
-        _draw_centered_text(draw, sx0 + 54 * SCALE, ry + 8 * SCALE, code, f_code, INK_BLACK)
-        draw.text((sx0 + 100 * SCALE, ry + 6 * SCALE), line_txt, font=f_sub_line, fill=txt_col)
+        ly = sy0 + 28 * SCALE + r_i * 66 * SCALE
+        draw.rectangle((72 * SCALE, ly, 134 * SCALE, ly + 42 * SCALE), fill=badge_col)
+        _draw_centered_text(draw, 103 * SCALE, ly + 8 * SCALE, code, _load_font(18 * SCALE, "bold"), INK_BLACK)
+        f_sub_line = _fit_font(draw, line_txt, 22 * SCALE, "semibold", 856 * SCALE, min_size=14)
+        draw.text((156 * SCALE, ly + 6 * SCALE), line_txt, font=f_sub_line, fill=txt_col)
 
-    # Bottom safe-zone CTA or Venture Strip
+    # Bottom clean CTA bar (inside Reels safe zone above bottom icons)
     if show_cta:
-        draw.rounded_rectangle((72 * SCALE, 1718 * SCALE, w - 72 * SCALE, 1796 * SCALE), radius=22 * SCALE, fill=ACCENT_ORANGE)
-        _draw_centered_text(draw, w // 2, 1739 * SCALE, reel["cta_text"], _load_font(24 * SCALE, "bold"), PILL_WHITE)
+        draw.rectangle((72 * SCALE, 1738 * SCALE, w - 72 * SCALE, 1814 * SCALE), fill=CORAL, outline=INK_BLACK, width=3 * SCALE)
+        f_cta = _fit_font(draw, reel["cta_text"], 26 * SCALE, "bold", 880 * SCALE)
+        _draw_centered_text(draw, w // 2, 1758 * SCALE, reel["cta_text"], f_cta, BG_CREAM)
     else:
-        _draw_centered_text(
-            draw,
-            w // 2,
-            1735 * SCALE,
-            "@aidynamicspro • @racepreview • @building.innovation • @cedexx • @305business",
-            _load_font(19 * SCALE, "semibold"),
-            INK_MUTED,
-        )
+        _draw_centered_text(draw, w // 2, 1758 * SCALE, "SAVE THIS ISSUE  •  @JAS305AICULTURE", _load_font(25 * SCALE, "bold"), CORAL)
 
     return img.convert("RGB").resize((REEL_W, REEL_H), Image.Resampling.LANCZOS)
 
@@ -648,7 +630,6 @@ def write_trilingual_srt_files(
     out_dir: Path,
     stage_durations: list[float] | None = None,
 ) -> None:
-    """Write time-synced subtitles_en.srt, subtitles_es.srt, and subtitles_ht.srt for accessible captions."""
     reel = topic["reel"]
     durations = stage_durations if stage_durations else [d for _, _, d in REEL_STAGES]
     for lang in ("en", "es", "ht"):
@@ -671,7 +652,6 @@ def encode_animated_diagram_reel(
     rate: str = DEFAULT_RATE,
     pitch: str = DEFAULT_PITCH,
 ) -> Path:
-    """Render progressive cross-faded 9:16 diagram video + humanized voiceover + ducked Latin bossa."""
     keyframes = [render_reel_keyframe(topic, vis, cta) for vis, cta, _ in REEL_STAGES]
     base_durations = [d for _, _, d in REEL_STAGES]
 
@@ -693,7 +673,7 @@ def encode_animated_diagram_reel(
     total_duration = sum(stage_durations)
     music_wav_path = out_dir / f"dramatic_latin_{topic['slug']}.wav"
     if with_voice:
-        generate_dramatic_latin_pulse_wav(music_wav_path, duration_s=total_duration, bpm=96.0)
+        generate_dramatic_latin_pulse_wav(music_wav_path, duration_s=total_duration, bpm=102.0)
     else:
         generate_mild_latin_bossa_wav(music_wav_path, duration_s=total_duration, bpm=84.0)
     write_trilingual_srt_files(topic, out_dir, stage_durations=stage_durations)
@@ -743,7 +723,7 @@ def encode_animated_diagram_reel(
 
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     assert proc.stdin is not None
-    fade_frames = int(0.45 * fps)
+    fade_frames = int(0.32 * fps)
 
     try:
         for idx, dur_s in enumerate(stage_durations):
@@ -769,18 +749,15 @@ def encode_animated_diagram_reel(
 
 
 def write_social_captions(topic: dict, out_dir: Path) -> None:
-    """Write 3 standalone localized captions (EN, ES, HT) + 1 unified 305 Trilingual Miami caption."""
+    """Write 3 standalone localized captions (EN, ES, HT) + unified trilingual caption (5-hashtag cap)."""
     caps = topic["captions"]
     kw = topic.get("keyword", topic["cta_slide"]["keyword"])
 
-    ecosystem_block = """Miami Beach 305 AI, 3D & Race Reconnaissance Ecosystem (by @jasmelacosta):
-• AI Systems: @aidynamicspro
-• 3D Race Preview & Course Reconnaissance (RacePath3D): @racepreview • @apexstridelab • @miamiendurancetesting
-• 3D Structural & Building AI: @building.innovation
-• Healthcare & Clinical AI: @cedexx • @aiscribers • @medicalbillingmiami
-• Hospitality & Miami Business: @hotelrateintel • @305business"""
+    ecosystem_note = (
+        "Jas305 AI Culture — Independent Miami Beach AI & Open-Source Education "
+        "(by @aidynamicspro • not affiliated with OpenAI, xAI, or third-party vendors)."
+    )
 
-    # 1. Standalone English, Spanish, and Haitian Creole captions (each strictly 5 researched hashtags)
     file_map = [
         ("en", "caption_01_english.txt"),
         ("es", "caption_02_espanol.txt"),
@@ -789,52 +766,48 @@ def write_social_captions(topic: dict, out_dir: Path) -> None:
     for lang_key, filename in file_map:
         c = caps[lang_key]
         tags_5 = " ".join(c["hashtags"][:5])
-        single_text = f"""🌴 {c['hook']}
+        single_text = f"""{c['hook']}
 
 {c['body']}
 
-👇 {c['cta']} 📌
+{c['cta']}
 
-{ecosystem_block}
+{ecosystem_note}
 
-{tags_5}
-"""
+{tags_5}"""
         (out_dir / filename).write_text(single_text.strip() + "\n", encoding="utf-8")
 
-    # 2. Recommended Unified 305 Trilingual Miami Caption (1 video -> 3 Miami communities -> 5 optimal tags)
     tri_tags_5 = "#MiamiTech #OpenSourceAI #InteligenciaArtificial #Teknoloji #MiamiBeach"
-    unified_ig = f"""🌴 [EN] {caps['en']['hook']}
+    unified_ig = f"""[EN] {caps['en']['hook']}
 {caps['en']['body']}
 
-🌎 [ES] {caps['es']['hook']}
+[ES] {caps['es']['hook']}
 {caps['es']['body']}
 
-🇭🇹 [KREYÒL] {caps['ht']['hook']}
+[KREYÒL] {caps['ht']['hook']}
 {caps['ht']['body']}
 
-👇 Comment / Comenta / Kòmante "{kw}" — Free MIT Starter Pack in @305openai bio (github.com/Pablodd1/305-open-ai) 📌
+Comment / Comenta / Kòmante "{kw}" — Free MIT starter pack in @jas305aiculture bio (pablodd1.github.io/305-open-ai)
 
-{ecosystem_block}
+{ecosystem_note}
 
 {tri_tags_5}
 """
     (out_dir / "caption_trilingual_305.txt").write_text(unified_ig.strip() + "\n", encoding="utf-8")
     (out_dir / "caption_instagram.txt").write_text(unified_ig.strip() + "\n", encoding="utf-8")
 
-    # 3. Safe New-Channel YouTube Trilingual Description (1 single trusted GitHub hub URL + @YouTubeHandles)
-    yt_caption = f"""{caps['en']['hook']} | ESPAÑOL & KREYÒL 🌴
+    # Archive copy (YouTube channel permanently closed — do NOT upload to YouTube)
+    yt_caption = f"""[ARCHIVE ONLY — DO NOT UPLOAD TO YOUTUBE]
+{caps['en']['hook']} | ESPAÑOL & KREYÒL
 
 [EN] {caps['en']['body']}
 [ES] {caps['es']['hook']} {caps['es']['cta']}
 [HT] {caps['ht']['hook']} {caps['ht']['cta']}
 
-📦 Free MIT Open-Source Hub & All Project Links (305 Open AI):
-https://github.com/Pablodd1/305-open-ai
+Free MIT Open-Source Hub (Jas305 AI Culture):
+https://pablodd1.github.io/305-open-ai/
 
-🌴 Miami Beach AI, 3D & Race Reconnaissance Ecosystem (by Jasmel Acosta | @jasmelacosta3420):
-• RacePath3D (3D Race Preview & Course Recon): @Cuasarx2 | IG @racepreview & @apexstridelab
-• Healthcare & Operations AI: @Cedexx-bettercare | @MiamiBeachMB | IG @aiscribers
-• AI Systems, 3D Structural AI & Miami Business: IG @aidynamicspro • @building.innovation • @hotelrateintel • @305business
+{ecosystem_note}
 
 {tri_tags_5}
 """
@@ -846,6 +819,7 @@ def build_topic_pack(
     out_dir: Path,
     with_voice: bool = True,
     voice: str = DEFAULT_VOICE,
+    rate: str = DEFAULT_RATE,
 ) -> dict[str, str]:
     topic = json.loads(topic_path.read_text(encoding="utf-8"))
     carousel_dir = out_dir / "carousel"
@@ -864,7 +838,7 @@ def build_topic_pack(
     cta_path = carousel_dir / f"slide_{total_slides:02d}_cta.png"
     render_cta_slide(topic, total_slides).save(cta_path, quality=95)
 
-    mp4_path = encode_animated_diagram_reel(topic, out_dir, with_voice=with_voice, voice=voice)
+    mp4_path = encode_animated_diagram_reel(topic, out_dir, with_voice=with_voice, voice=voice, rate=rate)
     write_social_captions(topic, out_dir)
     return {
         "carousel_dir": str(carousel_dir),
@@ -872,18 +846,20 @@ def build_topic_pack(
         "reel_mp4": str(mp4_path),
         "voice_enabled": str(with_voice),
         "voice_name": voice if with_voice else "none",
+        "voice_rate": rate if with_voice else "none",
         "trilingual_caption": str(out_dir / "caption_trilingual_305.txt"),
     }
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Render 3:4 trilingual carousels & 9:16 voiced Latin-chill diagram reels.")
+    parser = argparse.ArgumentParser(description="Render Style 2 (Miami Deco Magazine) carousels & 1.5x voiced reels for Jas305 AI Culture.")
     parser.add_argument("--topic", type=Path, required=True, help="Path to topic JSON file.")
     parser.add_argument("--out", type=Path, required=True, help="Output folder for rendered assets.")
     parser.add_argument("--no-voice", action="store_true", help="Render pure instrumental mild Latin bossa audio.")
     parser.add_argument("--voice", default=DEFAULT_VOICE, help="Neural voice name for edge-tts narration.")
+    parser.add_argument("--rate", default=DEFAULT_RATE, help="edge-tts playback rate (default +50% = 1.5x).")
     args = parser.parse_args()
-    summary = build_topic_pack(args.topic, args.out, with_voice=not args.no_voice, voice=args.voice)
+    summary = build_topic_pack(args.topic, args.out, with_voice=not args.no_voice, voice=args.voice, rate=args.rate)
     print(json.dumps(summary, indent=2))
 
 

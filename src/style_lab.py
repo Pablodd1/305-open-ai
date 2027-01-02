@@ -1,5 +1,5 @@
-"""Generate 3 completely different visual style prototypes (1080x1920) plus a dedicated
-"AI & LLM Questions Only" (Q&A Series) prototype for 305 Open AI Lab.
+"""Generate 3 distinct visual style prototypes (1080x1920) plus a dedicated
+"AI & LLM Questions Only" (Q&A Series) prototype for Jas305 AI Culture.
 
 Styles:
   1. Neo-Terminal / Dev Cheat Sheet (Dark Navy, Monospace, Window Chrome, Tree Diagram)
@@ -108,7 +108,7 @@ def render_style_01_terminal(out_path: Path) -> None:
         draw.line((gx, 0, gx, h), fill=(15, 22, 32), width=1 * S)
 
     # Header terminal tag
-    draw.text((82 * S, 130 * S), "~/305-open-ai-lab $ explain --local", font=_font(26 * S, "mono_bold"), fill=lime)
+    draw.text((82 * S, 130 * S), "~/jas305-ai-culture $ explain --local", font=_font(26 * S, "mono_bold"), fill=lime)
     draw.line((82 * S, 182 * S, w - 82 * S, 182 * S), fill=border, width=3 * S)
 
     # Big asymmetric left-aligned headline
@@ -148,7 +148,7 @@ def render_style_01_terminal(out_path: Path) -> None:
     draw.text((112 * S, 1594 * S), "HT  Kouri modèl ouvè dirèkteman sou PC w.", font=_font(25 * S, "mono"), fill=lime)
 
     # Crisp footer prompt
-    draw.text((82 * S, 1716 * S), "> SAVE FOR YOUR NEXT BUILD  •  @305openailab", font=_font(26 * S, "mono_bold"), fill=cyan)
+    draw.text((82 * S, 1716 * S), "> SAVE FOR YOUR NEXT BUILD  •  @jas305aiculture", font=_font(26 * S, "mono_bold"), fill=cyan)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.resize((W, H), Image.Resampling.LANCZOS).save(out_path, quality=95)
 
@@ -170,7 +170,7 @@ def render_style_02_magazine(out_path: Path) -> None:
     # Top cobalt magazine masthead band
     draw.rectangle((0, 0, w, 176 * S), fill=cobalt)
     draw.text((74 * S, 76 * S), "MIAMI BEACH ISSUE  •  VOL. 01", font=_font(24 * S, "sans_bold"), fill=sun)
-    tag_r = "305 OPEN AI LAB"
+    tag_r = "JAS305 AI CULTURE"
     draw.text((w - 74 * S - _tw(draw, tag_r, _font(24 * S, "sans_bold")), 76 * S), tag_r, font=_font(24 * S, "sans_bold"), fill=bone)
 
     # Coral accent rule
@@ -206,7 +206,7 @@ def render_style_02_magazine(out_path: Path) -> None:
     draw.rectangle((0, 1528 * S, w, 1730 * S), fill=cobalt)
     _center(draw, w // 2, 1564 * S, "ENGLISH  •  ESPAÑOL  •  KREYÒL AYISYEN", _font(28 * S, "sans_bold"), sun)
     _center(draw, w // 2, 1626 * S, "One idea. Three communities. Read & share in your language.", _font(27 * S, "serif_italic"), bone)
-    _center(draw, w // 2, 1786 * S, "SAVE THIS ISSUE  •  @305OPENAILAB", _font(26 * S, "sans_bold"), coral)
+    _center(draw, w // 2, 1786 * S, "SAVE THIS ISSUE  •  @JAS305AICULTURE", _font(26 * S, "sans_bold"), coral)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.resize((W, H), Image.Resampling.LANCZOS).save(out_path, quality=95)
@@ -269,7 +269,7 @@ def render_style_03_whiteboard(out_path: Path) -> None:
     # Bottom simple takeaway pill
     draw.rounded_rectangle((88 * S, 1590 * S, 992 * S, 1732 * S), radius=28 * S, fill=forest)
     _center(draw, w // 2, 1620 * S, "SAVE THIS SKETCH  •  EN  |  ES  |  KREYÒL", _font(28 * S, "sans_bold"), butter)
-    _center(draw, w // 2, 1668 * S, "Simple diagrams anyone in Miami can understand  •  @305openailab", _font(23 * S, "sans"), paper)
+    _center(draw, w // 2, 1668 * S, "Simple diagrams anyone in Miami can understand  •  @jas305aiculture", _font(23 * S, "sans"), paper)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.resize((W, H), Image.Resampling.LANCZOS).save(out_path, quality=95)
@@ -297,7 +297,7 @@ def render_style_04_ai_qa_series(out_path: Path) -> None:
 
     # Series pill
     draw.rounded_rectangle((78 * S, 128 * S, 510 * S, 184 * S), radius=28 * S, fill=violet)
-    _center(draw, 294 * S, 140 * S, "305 AI Q&A  •  Q #01 OF 10", _font(22 * S, "sans_bold"), bg)
+    _center(draw, 294 * S, 140 * S, "JAS305 Q&A  •  Q #01 OF 10", _font(22 * S, "sans_bold"), bg)
 
     # Huge Question Headline
     q_lines = ["Can an AI LLM", "really run without", "the internet?"]
@@ -343,7 +343,7 @@ def render_style_04_ai_qa_series(out_path: Path) -> None:
     # CTA bar
     draw.rounded_rectangle((78 * S, 1612 * S, w - 78 * S, 1732 * S), radius=26 * S, fill=gold)
     _center(draw, w // 2, 1636 * S, "COMMENT A, B, OR C — WE ANSWER NEXT", _font(28 * S, "sans_bold"), bg)
-    _center(draw, w // 2, 1682 * S, "@305openailab  •  Independent AI & LLM Q&A Series", _font(22 * S, "sans_bold"), (58, 48, 12))
+    _center(draw, w // 2, 1682 * S, "@jas305aiculture  •  Independent AI & LLM Q&A Series", _font(22 * S, "sans_bold"), (58, 48, 12))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.resize((W, H), Image.Resampling.LANCZOS).save(out_path, quality=95)

@@ -1,6 +1,6 @@
 {
   "slug": "free-local-ai-stack",
-  "brand_tag": "MIAMI BEACH • 305 OPEN AI LAB • EN / ES / HT",
+  "brand_tag": "MIAMI BEACH • JAS305 AI CULTURE • EN / ES / HT",
   "keyword": "LOCAL",
   "cover": {
     "kicker": "GITHUB + OPEN-SOURCE ALTERNATIVES • CORE FREE",
@@ -29,7 +29,7 @@
       "Two: choose your lane. No code? Open Jan.ai or LM Studio in seconds. Builder? Launch Ollama straight from your terminal.",
       "Three: run open weights like Qwen 3, Llama, and Faster-Whisper locally — keeping drafts on your machine and cutting cloud dependence.",
       "Four: lock in full ownership of your code and notes with MIT-licensed Gitea. Fast. Local. Yours to inspect.",
-      "Save this blueprint right now. Drop LOCAL below, and grab the starter links in our bio at 305 Open AI Lab."
+      "Save this blueprint right now. Drop LOCAL below, and grab the starter links in our bio at Jas305 AI Culture."
     ],
     "hook_subs": {
       "en": "Want lower cloud bills? run private AI free on your laptop.",
@@ -101,7 +101,7 @@
       "icon_letters": "OL",
       "name": "Ollama + Open WebUI",
       "badge": "MIT License • Popular Open Project • Core Free",
-      "subtitle": "Run open-weight chat models privately on your own laptop with zero cloud bills on your own machine.",
+      "subtitle": "Run open-weight chat models locally on your own laptop with no required cloud subscription.",
       "sub_es": "ES: Tu propio asistente IA local en tu laptop sin internet ni pagos mensuales.",
       "sub_ht": "HT: Pwòp asistan IA lokal w sou laptop ou san entènèt epi san peye chak mwa.",
       "window_status": "local engine active • offline ready",
@@ -205,19 +205,19 @@
     "en": {
       "hook": "6 Free Local AI & Open-Source Tools. Free core software. Runs locally on your own laptop.",
       "body": "Open-source tools let you explore AI locally without a required core subscription (hardware and setup vary). Whether you want a 1-click desktop app with no coding (Jan.ai, LM Studio, Buzz) or full MIT & Apache-2.0 developer stacks (Ollama, Faster-Whisper, Gitea, Codeberg, SourceForge & xAI Grok Build), start with #1 today and own your stack from Miami Beach.",
-      "cta": "Save this blueprint & comment \"LOCAL\" for the free MIT starter pack (link in @305openai bio).",
+      "cta": "Save this blueprint & comment \"LOCAL\" for the free MIT starter pack (link in @jas305aiculture bio).",
       "hashtags": ["#MiamiTech", "#OpenSourceAI", "#LocalLLM", "#MiamiBeach", "#BuildWithAI"]
     },
     "es": {
       "hook": "6 herramientas de Inteligencia Artificial gratis en tu laptop. Software base sin costo y de uso local.",
       "body": "Las herramientas de código abierto te permiten probar IA de forma local sin suscripción obligatoria (el hardware y la configuración varían). Desde apps de 1 clic sin programar (Jan.ai, LM Studio, Buzz) hasta repositorios MIT y código abierto (Ollama, Faster-Whisper, Gitea, SourceForge, Codeberg y xAI Grok Build), empieza hoy con la #1 desde Miami Beach.",
-      "cta": "Guarda esta guía y comenta \"LOCAL\" para guardar la guía — enlaces en la bio (link en la bio de @305openai).",
+      "cta": "Guarda esta guía y comenta \"LOCAL\" para guardar la guía — enlaces en la bio (link en la bio de @jas305aiculture).",
       "hashtags": ["#InteligenciaArtificial", "#NegociosMiami", "#EmprendedoresMiami", "#CodigoAbierto", "#TecnologiaMiami"]
     },
     "ht": {
       "hook": "6 zouti Entèlijans Atifisyèl (IA) gratis sou laptop ou. Lojisyèl baz gratis pou itilizasyon lokal.",
       "body": "Zouti kòd ouvè pèmèt ou teste IA lokalman san abònman obligatwa (pri materyèl ak konfigirasyon varye). Kit ou vle yon aplikasyon 1 klik san kòd (Jan.ai, LM Studio, Buzz) oswa kòd ouvè MIT pou devlopè (Ollama, Faster-Whisper, Gitea, SourceForge, Codeberg ak xAI), kòmanse ak #1 jodi a depi Miami Beach.",
-      "cta": "Anrejistre gid sa a epi kòmante \"LOCAL\" pou sove gid la — lyen yo nan bio (lyen nan bio @305openai).",
+      "cta": "Anrejistre gid sa a epi kòmante \"LOCAL\" pou sove gid la — lyen yo nan bio (lyen nan bio @jas305aiculture).",
       "hashtags": ["#Teknoloji", "#BiznisMiami", "#Antreprene", "#Kreyol", "#MiamiBeach"]
     }
   },
